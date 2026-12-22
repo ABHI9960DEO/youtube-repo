@@ -42,11 +42,13 @@ Then look at frames from the finished file, and compare every number on screen a
 - Title, description and tags are in `out/upload.json`; the cover is `out/cover.jpg`.
 - **Put the MP4 online:** commit only `video.mp4` to a fresh orphan branch `outbox` and force-push it, so old videos do not pile up. The link is
   `https://raw.githubusercontent.com/ABHI9960DEO/youtube-repo/<commit sha>/video.mp4` (use the commit sha, not the branch name, so the uploader cannot get a cached older video). Open the link once and compare the size with the local file.
-- **Upload with Zapier:** app `YouTubeV4CLIAPI`, action `upload_video` (`execute_zapier_write_action`; call `inspect_zapier_actions` first). Send `title`, `description`, `tags`, `video` = the link, `made_for_kids` = false, `default_language` = `hi`, `default_audio_language` = `hi`, and `privacy_status`:
+- **Upload with Zapier:** app `YouTubeV4CLIAPI`, action `upload_video` (`execute_zapier_write_action`; call `inspect_zapier_actions` first; always pass `connection_id` = `channel.json` -> `zapier_connection_id`, because two other saved connections belong to a Google account with no channel). Send `title`, `description`, `tags`, `video` = the link, `category_id` = `27`, `made_for_kids` = false, `notify_subscribers` = false while private, `default_language` = `hi`, `default_audio_language` = `hi`, and `privacy_status`:
   `private` until the date in `channel.json` -> `auto_public_from`; while that is `null`, always `private`. From that date, `public`.
 - Made for kids: no. Altered-content label: not needed for cartoons; needed if a video ever shows realistic AI scenes.
-- The video belongs on the channel in `channel.json` -> `channel`. If the upload result names any other channel, stop and tell the owner.
+- The upload result must show `channelId` = `channel.json` -> `channel_id` and the privacy you asked for. If not, stop and tell the owner.
 - Upload once. If the result is unclear, ask the owner to look at the channel before trying again: a second try can post the video twice.
+- Commit the new episode folder (`episode.json`, `scenes.js`) to `main` and push.
+- In the two runs before `auto_public_from`, remind the owner that uploads become public on that date, and that setting it to `null` keeps them private.
 - Update the row: status (`Ready to review` or `Published`), date, link.
 - Send the owner the MP4, the link, and one line on anything they should look at twice.
 - If the upload fails, send the MP4 and the title and description anyway, and say what failed.
