@@ -45,6 +45,7 @@ Then look at frames from the finished file, and compare every number on screen a
 - **Upload with Zapier:** app `YouTubeV4CLIAPI`, action `upload_video` (`execute_zapier_write_action`; call `inspect_zapier_actions` first). Send `title`, `description`, `tags`, `video` = the link, `made_for_kids` = false, `default_language` = `hi`, `default_audio_language` = `hi`, and `privacy_status`:
   `private` until the date in `channel.json` -> `auto_public_from`; while that is `null`, always `private`. From that date, `public`.
 - Made for kids: no. Altered-content label: not needed for cartoons; needed if a video ever shows realistic AI scenes.
+- The video belongs on the channel in `channel.json` -> `channel`. If the upload result names any other channel, stop and tell the owner.
 - Upload once. If the result is unclear, ask the owner to look at the channel before trying again: a second try can post the video twice.
 - Update the row: status (`Ready to review` or `Published`), date, link.
 - Send the owner the MP4, the link, and one line on anything they should look at twice.
