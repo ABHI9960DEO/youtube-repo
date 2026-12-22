@@ -44,6 +44,20 @@ def load(folder):
     return ep
 
 
+def load_rig(ep):
+    """The two hosts, unless the episode says "hosts": false."""
+    f = ROOT / "engine/hosts/rig.json"
+    if ep.get("hosts") is False or not f.exists():
+        return None
+    rig = {k: v for k, v in json.loads(f.read_text()).items() if not k.startswith("_")}
+    bad = [l["id"] for l in ep["lines"] if l.get("who") not in rig]
+    if bad:
+        raise SystemExit(f"lines without a host: {', '.join(bad)}. Add \"who\": one of {', '.join(rig)}")
+    for k, v in rig.items():
+        v["src"] = "data:image/png;base64," + base64.b64encode((f.parent / f"{k}.png").read_bytes()).decode()
+    return rig
+
+
 class Page:
     """A Chrome tab that draws the episode."""
     def __init__(self, folder, ep, tm):
@@ -58,7 +72,7 @@ class Page:
         self.p.add_script_tag(path=str(folder / "scenes.js"))
         if self.errors:
             raise SystemExit("scenes.js error: " + self.errors[0])
-        self.p.evaluate("([e,t])=>setup(e,t)", [ep, tm])
+        self.p.evaluate("([e,t,r])=>setup(e,t,r)", [ep, tm, load_rig(ep)])
 
     def jpg(self, T, q=.92):
         return base64.b64decode(self.p.evaluate("([T,q])=>grab(T,q)", [T, q]))
@@ -84,7 +98,7 @@ def film(folder, ep, tm, out):
     """Each scene is its own file, so changing one scene re-renders only that scene."""
     import hashlib
     d = out / "scenes"; d.mkdir(parents=True, exist_ok=True)
-    stamp = (folder / "scenes.js").read_bytes() + (ROOT / "engine/stage.js").read_bytes()
+    stamp = (folder / "scenes.js").read_bytes() + (ROOT / "engine/stage.js").read_bytes() + b"".join(f.read_bytes() for f in sorted((ROOT / "engine/hosts").glob("*")))
     edges = [round(s["start"] * FPS) for s in tm["scenes"]] + [round(tm["total"] * FPS)]
     jobs = []
     for i, s in enumerate(tm["scenes"]):
@@ -156,7 +170,7 @@ def checks(ep, tm, final):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("folder", type=Path); ap.add_argument("--stills", action="store_true"); a = ap.parse_args()
     folder = a.folder.resolve(); ep = load(folder); out = folder / "out"; out.mkdir(exist_ok=True); t0 = time.time()
-    print("voice"); track, tm = voice.build(ep, out)
+    print("voice"); track, tm = voice.build(ep, out, load_rig(ep))
     (out / "timings.json").write_text(json.dumps(tm, ensure_ascii=False, indent=1), "utf-8")
     print(f"  {tm['total']:.1f}s, {len(tm['scenes'])} scenes")
     if a.stills:

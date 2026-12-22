@@ -36,11 +36,11 @@ function bowl(x,y,w,soft,t){                      // soft 0 = hard grains, 1 = c
   const b=new Path2D(); b.moveTo(x-w/2,y); b.quadraticCurveTo(x-w*.42,y+w*.42,x-w*.16,y+w*.44); b.lineTo(x+w*.16,y+w*.44); b.quadraticCurveTo(x+w*.42,y+w*.42,x+w/2,y); b.ellipse(x,y,w/2,w*.17,0,0,Math.PI); b.closePath(); shape(b,C.red,{off:6});
 }
 function mountains(shift=0){
-  const m=(pts,col,snow)=>{ const p=path([[-80,1290],...pts,[1160,1290]]); shape(p,col,{lw:8,off:0}); snow.forEach(([x,y,s])=>{ shape(path([[x,y],[x+s*.55,y+s*.62],[x+s*.26,y+s*.5],[x+s*.05,y+s*.74],[x-s*.2,y+s*.5],[x-s*.52,y+s*.62]]),C.white,{lw:7,off:0}); }); };
-  ctx.save(); ctx.translate(-shift*.4,0); m([[-80,760],[170,470],[420,760],[640,400],[930,760],[1160,560]],'#6E7FA3',[[170,470,190],[640,400,240]]); ctx.restore();
-  ctx.save(); ctx.translate(-shift,0); m([[-80,980],[120,850],[330,960],[620,800],[900,960],[1160,860]],C.brown,[]); ctx.restore();
+  const m=(pts,col,snow)=>{ const p=path([[-140,1290],...pts,[1240,1290]]); shape(p,col,{lw:8,off:0}); snow.forEach(([x,y,s])=>{ shape(path([[x,y],[x+s*.55,y+s*.62],[x+s*.26,y+s*.5],[x+s*.05,y+s*.74],[x-s*.2,y+s*.5],[x-s*.52,y+s*.62]]),C.white,{lw:7,off:0}); }); };
+  ctx.save(); ctx.translate(-shift*.4,0); m([[-140,820],[170,470],[420,760],[640,400],[930,760],[1240,500]],'#6E7FA3',[[170,470,190],[640,400,240]]); ctx.restore();
+  ctx.save(); ctx.translate(-shift,0); m([[-140,1010],[120,850],[330,960],[620,800],[900,960],[1240,820]],C.brown,[]); ctx.restore();
 }
-function flags(t,p){ const N=9; const pt=i=>{const u=i/N; return [lerp(-20,1100,u), 175+Math.sin(u*Math.PI)*95+Math.sin(t*3+i)*5];};
+function flags(t,p){ const N=9; const pt=i=>{const u=i/N; return [lerp(-110,1190,u), 175+Math.sin(u*Math.PI)*95+Math.sin(t*3+i)*5];};
   const q=[]; for(let i=0;i<=N*p;i++)q.push(pt(i)); if(q.length>1)stroke(q,{lw:6});
   for(let i=0;i<N*p-1;i++){ const [x,y]=pt(i+.5), k=Math.sin(t*5+i)*10; shape(path([[x-36,y],[x+36,y],[x+34+k,y+84],[x-34+k,y+84]]),[C.night,C.white,C.red,C.leaf,C.mustard][i%5],{lw:6,off:0}); } }
 
@@ -55,7 +55,7 @@ SCENES.race=s=>{
   else { const q=s.on('h1'); text('=',505,base-120,170*Math.max(0,ease.back(span(q,.1,.4))),{color:C.ink}); }
 };
 SCENES.open=s=>{
-  bg(C.teal); dots(C.white,{alpha:.1,dy:-s.t*20}); const t=s.T, hot=s.word('o1','100'), tez=s.word('o2','tez'), no=s.word('o2','nahi'), bh=s.word('o3','bhaap');
+  bg(C.teal); dots(C.white,{alpha:.1,dy:-s.t*20}); const t=s.T, hot=s.word('o1','100'), tez=s.word('o2','tez'), no=s.word('o3','nahi'), bh=s.word('o3','bhaap');
   const pow=1+1.0*ease.out(span(tez,0,.5)), boil=ease.io(span(hot,-.5,.5))*.75+.25*span(tez,0,.6), temp=lerp(28,100,ease.io(span(s.t,.1,s.t-hot+.05)));
   const vap=span(hot,0,.6)*.5+.5*span(bh,-.1,.5);
   steam(400,650,400,420,t,{amount:vap*1.25,r:58,speed:1+span(bh,0,.4)*.5});
@@ -79,9 +79,9 @@ SCENES.seal=s=>{
 };
 SCENES.push=s=>{
   const t=s.T, bu=s.word('p1','bulbule'), no=s.word('p1','nahi'), deg=s.word('p2','120'); bg(C.night); 
-  const surf=700; gas(0,240,1080,surf-250,t,46,{r:21,speed:.95,color:C.white});
-  const p=new Path2D(); p.moveTo(-20,surf); for(let i=0;i<=30;i++)p.lineTo(i*38,surf+Math.sin(i*.8+t*4)*6); p.lineTo(1110,1940); p.lineTo(-20,1940); p.closePath(); shape(p,C.water,{off:0});
-  const ht=ease.io(span(s.on('p2'),.1,s.on('p2')-deg+.2)); if(ht>0) for(const [c,top,k] of [[C.pink,830,0],[C.red,1040,2]]){ const y=lerp(1960,top,ht), q=new Path2D(); q.moveTo(-20,1960); for(let i=0;i<=30;i++)q.lineTo(i*38,y+Math.sin(i*.6+t*3+k)*26); q.lineTo(1120,1960); q.closePath(); shape(q,c,{lw:7,off:0}); }
+  const surf=700; gas(-90,200,1260,surf-210,t,56,{r:21,speed:.95,color:C.white});
+  const p=new Path2D(); p.moveTo(-140,surf); for(let i=-3;i<=33;i++)p.lineTo(i*38,surf+Math.sin(i*.8+t*4)*6); p.lineTo(1260,2400); p.lineTo(-140,2400); p.closePath(); shape(p,C.water,{off:0});
+  const ht=ease.io(span(s.on('p2'),.1,s.on('p2')-deg+.2)); if(ht>0) for(const [c,top,k] of [[C.pink,830,0],[C.red,1040,2]]){ const y=lerp(2400,top,ht), q=new Path2D(); q.moveTo(-140,2440); for(let i=-4;i<=33;i++)q.lineTo(i*38,y+Math.sin(i*.6+t*3+k)*26); q.lineTo(1260,2440); q.closePath(); shape(q,c,{lw:7,off:0}); }
   /* bubble tries to grow, gets squeezed */
   const g=ease.out(span(bu,-.25,.35)), q=ease.in(span(no,-.12,.1)), wob=Math.sin(t*26)*.05*(1-q);
   if(s.on('p2')<.2){ const R=175*g*(1-q)+(q>0?14*(1-span(no,.1,.4)):0);
@@ -93,7 +93,7 @@ SCENES.push=s=>{
     for(let i=0;i<5;i++){ const y=((t*.5+i/5)%1); arrow(150+i%2*90,1240-y*420,150+i%2*90,1180-y*420,1,{color:C.white,lw:16}); } }
 };
 SCENES.result=s=>{
-  bg(C.cream); dots(C.red,{alpha:.12}); const t=s.T, d=s.word('r1','20'), g=s.word('r1','gal'), tt=s.t, done=span(tt,.2,tt-g), full=done/3;
+  bg(C.cream); dots(C.red,{alpha:.12}); const t=s.T, d=s.word('r1','20'), g=s.word('r2','gal'), tt=s.t, done=span(tt,.2,tt-g), full=done/3;
   tag('+20°',540,320,124,{fill:C.mustard,s:pop(d,-.05),r:-.04});
   bowl(285,690,370,full*.5,t); bowl(795,690,370*(1+(g>0?.08*Math.exp(-g*5):0)),ease.io(done),t);
   const bar=(y,label,p,L,col)=>{ text(label,90,y-58,48,{align:'left'}); shape(rrect(90,y-26,L,58,29),C.white,{off:0}); if(p>.02){ ctx.save(); ctx.clip(rrect(90,y-26,L,58,29)); ctx.fillStyle=col; ctx.fillRect(90,y-26,L*p,58); ctx.restore(); shape(rrect(90,y-26,L,58,29),null); } };
@@ -108,17 +108,18 @@ SCENES.whistle=s=>{
   if(on>0) for(const d of [-1,1]) for(let i=0;i<16;i++){ const q=((t*1.7+rnd(i,31+d))%1); ctx.save(); ctx.globalAlpha=on*(1-q)*.95; shape(circle(540+d*(110+q*430),880-q*q*150+(rnd(i,33+d)-.5)*120*q-lift*.4,24+q*78),C.white,{lw:6,off:0}); ctx.restore(); }
   /* vent, lid, weight */
   shape(rrect(478,850,124,170,10),C.steel); 
-  const l=new Path2D(); l.moveTo(-60,1340); l.quadraticCurveTo(120,1010,540,1000); l.quadraticCurveTo(960,1010,1140,1340); l.closePath(); shape(l,C.steelDark); shape(rrect(-60,1330,1200,700,0),C.steel,{off:0});
+  const l=new Path2D(); l.moveTo(-140,1340); l.quadraticCurveTo(90,1010,540,1000); l.quadraticCurveTo(990,1010,1220,1340); l.closePath(); shape(l,C.steelDark); shape(rrect(-140,1330,1360,1100,0),C.steel,{off:0});
   for(let i=0;i<3;i++){ const q=((t*1.3+i/3)%1); arrow(540,1290-q*160,540,1230-q*160,1,{color:C.red,lw:30}); }
   at(540,880-lift,{s:pop(s.t+.28,0),r:on*Math.sin(t*44)*.05},()=>{ shape(rrect(-150,-270,300,280,34),C.ink,{lw:0,off:0}); shape(rrect(-150,-150,300,54,0),C.red,{off:0}); shape(rrect(-64,-350,128,90,20),C.steelDark); stroke([[-108,-236],[-108,-176]],{lw:16,color:C.white}); });
-  if(s.word('w1','controller')>0&&s.on('w2')<0) tag('CONTROLLER',540,330,92,{fill:C.mustard,s:pop(s.word('w1','controller'),0),r:-.03});
-  else if(s.on('w1')>.1&&s.on('w2')<0) text('?',830,470,300*pop(s.word('w1','seeti'),0),{color:C.red,outline:C.ink,olw:.09});
-  if(s.on('w2')>-.05) at(850,390,{s:pop(s.on('w2'),.04)},()=>gauge(0,0,150,clamp(pr,0,1),{labels:['OK','MAX']}));
+  const co=s.word('w2','controller');
+  if(co>0&&lim<.02) tag('CONTROLLER',540,330,92,{fill:C.mustard,s:pop(co,0),r:-.03});
+  else if(co<=0&&s.word('w1','seeti')>-.1) text('?',830,470,300*pop(s.word('w1','seeti'),-.1),{color:C.red,outline:C.ink,olw:.09});
+  if(lim>.04) at(850,390,{s:pop(lim,.04)},()=>gauge(0,0,150,clamp(pr,0,1),{labels:['OK','MAX']}));
   if(ct>0) tag('SAFE',300,390,92,{fill:C.leaf,color:C.white,s:pop(ct,0),r:-.05});
 };
 SCENES.leh=s=>{
   const t=s.T, d=s.word('l1','88'), kam=s.word('l1','kam'), ka=s.word('l2','kachche'); bg(C.sky); mountains(s.t*7); flags(t,ease.out(span(s.word('l1','Leh'),-.2,.5)));
-  shape(rrect(-20,1230,1130,760,0),C.leaf,{off:0}); if(s.on('l2')<0){
+  shape(rrect(-140,1230,1380,1400,0),C.leaf,{off:0}); if(s.on('l2')<0){
   steam(370,800,300,260,t,{amount:span(d,0,.5)*.9,r:44}); burner(370,1236,440); flame(370,1238,70,t); cut(370,1100,380,280,t,{level:.62,boil:ease.io(span(d,-.4,.3))});
   thermometer(880,520,500,lerp(20,88,ease.io(span(s.word('l1','toh'),-.2,s.word('l1','toh')-d+.05))),{min:0,max:120,marks:[{v:88,side:-1,color:C.red,size:112,alpha:d>-.05?1:0}]});
   if(kam>-.3&&d<-.05) tag('HAWA KA PRESSURE KAM',400,690,52,{fill:C.white,s:pop(kam,-.3)});
@@ -130,7 +131,7 @@ function bowlRice(x,y,w,t){ const top=new Path2D(); top.ellipse(x,y,w/2,w*.17,0,
   const b=new Path2D(); b.moveTo(x-w/2,y); b.quadraticCurveTo(x-w*.42,y+w*.4,x-w*.16,y+w*.42); b.lineTo(x+w*.16,y+w*.42); b.quadraticCurveTo(x+w*.42,y+w*.4,x+w/2,y); b.ellipse(x,y,w/2,w*.17,0,0,Math.PI); b.closePath(); shape(b,C.night,{off:6}); }
 SCENES.end=s=>{
   bg(C.mustard); rays(540,860,C.red,{rot:s.T*.05,alpha:.28}); const t=s.T, sh=s.word('e1','shauk'), z=s.word('e1','zaroorat');
-  ctx.save(); ctx.translate(0,60); mountains(0); ctx.restore(); shape(rrect(-20,1230,1130,760,0),C.leaf,{off:0}); burner(500,1216,480); flame(500,1218,70,t);
+  ctx.save(); ctx.translate(0,60); mountains(0); ctx.restore(); shape(rrect(-140,1230,1380,1400,0),C.leaf,{off:0}); burner(500,1216,480); flame(500,1218,70,t);
   steam(500,690,60,330,t,{amount:span(z,.1,.5),r:40,speed:1.4}); at(500,1130,{s:1.22*pop(s.t+.2,0)},()=>cookerOut(z>0?14+Math.sin(t*40)*6:0));
   if(sh>0&&z<0) at(540,400,{s:pop(sh,0)},()=>{ tag('SHAUK',0,0,120,{fill:C.white}); const x=span(s.word('e1','nahi'),-.05,.2); if(x>0) stroke([[-230,40],[lerp(-230,230,x),lerp(40,-40,x)]],{lw:24,color:C.red}); });
   if(z>0) tag('ZAROORAT',540,400,150,{fill:C.red,color:C.white,s:pop(z,0),r:-.04});

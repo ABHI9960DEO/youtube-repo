@@ -14,9 +14,10 @@ Needs Python 3.10 to 3.13, ffmpeg on the PATH, and Chrome or Chromium. The first
 | `make.py` | runs everything, then checks the result |
 | `engine/voice.py` | Hindi/English voice and exact word timing |
 | `engine/stage.js` | drawing kit and captions |
+| `engine/hosts/` | the two hosts: cut-out pictures and `rig.json` (voice, pitch, mouth and eye positions) |
 | `engine/sound.py` | original music and sound effects |
 | `ROUTINE.md` | what Claude does each day |
-| `channel.json` | voice, weekly video day, auto-publish date |
+| `channel.json` | channel, weekly video day, auto-publish date |
 
-Voices: `hm_omega`, `hm_psi` (male), `hf_alpha`, `hf_beta` (female). Set `voice` in the episode.
+Voices: `hm_omega`, `hm_psi` (male), `hf_alpha`, `hf_beta` (female). Each host's voice and pitch are in `engine/hosts/rig.json`. For a video without hosts, put `"hosts": false` and `"voice"` in the episode.
 Licences: Kokoro voice model Apache-2.0, Baloo 2 font OFL 1.1.

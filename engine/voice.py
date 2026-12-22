@@ -24,31 +24,53 @@ def ensure_models():
         part.rename(f)
 
 
-def speak(text, voice, speed, lang, cache: Path):
-    """Audio plus [start, end] of every spoken word. Cached, so only changed lines are voiced again."""
+# how open (0-1) and how wide (0-1) the mouth is for each sound
+MOUTH = {**{c: (1, .8) for c in "aɑ"}, **{c: (.7, .8) for c in "ʌɐæ"}, "ə": (.45, .75), **{c: (.55, 1) for c in "eɛ"}, **{c: (.3, 1) for c in "iɪj"},
+         **{c: (.65, .5) for c in "oɔ"}, **{c: (.35, .4) for c in "uʊw"}, **{c: (0, .8) for c in "mbp"}, **{c: (.12, .8) for c in "fvʋ"}}
+
+
+def _repitch(a, p):
+    """Play faster/slower by p (changes pitch); the caller speaks slower/faster first, so length stays the same."""
+    n, m = len(a), int(round(len(a) / p))
+    f = np.fft.rfft(a)
+    g = np.zeros(m // 2 + 1, complex)
+    k = min(len(f), len(g))
+    g[:k] = f[:k]
+    return (np.fft.irfft(g, m) * m / n).astype("float32")
+
+
+def speak(text, voice, speed, lang, cache: Path, pitch=1.0):
+    """Audio, [start, end] of every spoken word, and mouth shapes. Cached, so only changed lines are voiced again."""
     global _k
     text = text.replace("।", ".").replace("_", " ")   # the voice drops the Hindi full stop, so it would not pause
-    key = hashlib.sha1(f"2|{text}|{voice}|{speed}|{lang}".encode()).hexdigest()[:16]
+    key = hashlib.sha1(f"3|{text}|{voice}|{speed}|{lang}|{pitch}".encode()).hexdigest()[:16]
     f = cache / f"{key}.wav"
     if not f.exists():
         if _k is None:
             from kokoro_onnx import Kokoro
             ensure_models()
             _k = Kokoro(str(MODELS / "kokoro-v1.0.onnx"), str(MODELS / "voices-v1.0.bin"))
-        a, sr, marks = _k.create_timed(text, voice=voice, speed=speed, lang=lang, sentence_pause=.2, clause_pause=.08)
+        a, sr, marks = _k.create_timed(text, voice=voice, speed=speed / pitch, lang=lang, sentence_pause=.2, clause_pause=.08)
         assert sr == SR and marks, "voice model gave no timings; delete the models folder and run again"
-        words, cur = [], None
+        words, mouth, cur = [], [], None
+        if pitch != 1:
+            a = _repitch(a, pitch)
         for m in marks:
+            t0, t1 = m.start / pitch, m.end / pitch
+            if m.phoneme in "ːˈˌ" and mouth:
+                mouth[-1][1] = t1                     # length and stress marks hold the shape
+            elif m.phoneme not in "ˈˌ":
+                mouth.append([t0, t1, *(MOUTH.get(m.phoneme, (.2, .8)) if m.phoneme not in " .,!?;:" else (0, .8))])
             if m.phoneme == " ":
                 cur = None
             elif m.phoneme not in ".,!?;:":
                 if cur is None:
-                    cur = [m.start, m.end]; words.append(cur)
-                cur[1] = m.end
+                    cur = [t0, t1]; words.append(cur)
+                cur[1] = t1
         cache.mkdir(parents=True, exist_ok=True)
-        f.with_suffix(".json").write_text(json.dumps(words))
+        f.with_suffix(".json").write_text(json.dumps([words, mouth]))
         sf.write(f, a, SR)
-    return sf.read(f, dtype="float32")[0], json.loads(f.with_suffix(".json").read_text())
+    return sf.read(f, dtype="float32")[0], *json.loads(f.with_suffix(".json").read_text())
 
 
 def word_times(say, cap, spoken):
@@ -71,19 +93,21 @@ def word_times(say, cap, spoken):
     return out
 
 
-def build(ep, out: Path):
+def build(ep, out: Path, rig=None):
     """Voice every line. Returns the voice track and the timings the animation follows."""
     voice, speed, lang = ep.get("voice", "hm_omega"), ep.get("speed", 1.0), ep.get("lang", "hi")
     T, lines, scenes, bits = ep.get("lead", 0.12), [], [], []
     for ln in ep["lines"]:
-        a, spoken = speak(ln["say"], voice, ln.get("speed", speed), lang, out / "voice")
+        h = (rig or {}).get(ln.get("who"), {})
+        a, spoken, mouth = speak(ln["say"], h.get("voice", voice), ln.get("speed", speed), lang, out / "voice", h.get("pitch", 1.0))
         d = len(a) / SR
         ws = [{**w, "start": round(w["start"] + T, 3), "end": round(w["end"] + T, 3)} for w in word_times(ln["say"], ln["cap"], spoken)]
         if not scenes or scenes[-1]["name"] != ln["scene"]:
             if scenes:
                 scenes[-1]["end"] = round(T - .06, 3)
             scenes.append({"name": ln["scene"], "start": 0.0 if not scenes else round(T - .06, 3)})
-        lines.append({"id": ln["id"], "scene": ln["scene"], "start": round(T, 3), "end": round(T + d, 3), "words": ws, "sfx": ln.get("sfx", [])})
+        lines.append({"id": ln["id"], "scene": ln["scene"], "start": round(T, 3), "end": round(T + d, 3), "words": ws, "sfx": ln.get("sfx", []), "who": ln.get("who"),
+                      "mouth": [[round(m[0] + T, 3), round(m[1] + T, 3), m[2], m[3]] for m in mouth] if h else []})
         bits.append((T, a))
         T += d + ln.get("gap", 0.16)
     total = round((T + ep.get("tail", 0.7)) * 30) / 30

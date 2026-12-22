@@ -1,8 +1,8 @@
 {
+  "name": "Vigyaan",
   "channel": "@abhishekdeo1231",
   "channel_id": "UC4D-xjWqUx67m02ieP_cn3g",
   "zapier_connection_id": "027c59dd-a402-8bcd-ad63-c299d2722695",
-  "voice": "hm_omega",
   "long_video_day": "Sunday",
   "auto_public_from": "2027-01-06",
   "_note": "Uploads are private before auto_public_from and public from that date. Set it to null to keep every upload private."
