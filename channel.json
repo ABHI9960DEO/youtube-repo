@@ -1,0 +1,6 @@
+{
+  "voice": "hm_omega",
+  "long_video_day": "Sunday",
+  "auto_public_from": null,
+  "_note": "Set auto_public_from to 14 days after the first upload, e.g. 2027-01-10. null keeps every upload private."
+}

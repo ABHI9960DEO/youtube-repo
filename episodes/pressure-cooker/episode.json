@@ -1,0 +1,25 @@
+{
+ "slug": "pressure-cooker",
+ "format": "short",
+ "title": "Pressure cooker mein daal 3x jaldi kyun pakti hai? 🤯 #shorts",
+ "description": "Gas wahi, daal wahi, phir bhi cooker mein khana itni jaldi kaise pak jaata hai? Asli khel pressure ka hai: pressure badhta hai toh paani 100° ke badle 120° tak garam ho paata hai. Aur Leh mein bilkul ulta hota hai!\n\nVoiceover: AI voice\n\n#science #hinglish #pressurecooker",
+ "tags": ["science in hindi", "hinglish science", "pressure cooker", "how things work", "boiling point", "kitchen science", "leh", "shorts"],
+ "sources": ["https://hyperphysics.gsu.edu/hbase/thermo/precook.html", "https://en.wikipedia.org/wiki/Pressure_cooking", "https://en.wikipedia.org/wiki/High-altitude_cooking"],
+ "voice": "hm_omega", "speed": 1.18,
+ "lines": [
+  {"id":"h1","scene":"race","say":"गैस वही। दाल वही। फिर कुकर में दाल तीन गुना जल्दी क्यों पकती है?","cap":"Gas wahi. Daal wahi. Phir cooker mein daal teen guna jaldi kyun pakti hai?","sfx":[{"name":"pop","word":"wahi"},{"name":"whoosh","word":"cooker"},{"name":"thud","word":"teen"}],"gap":0.2},
+  {"id":"o1","scene":"open","say":"खुले बर्तन में पानी सौ डिग्री पर उबलता है।","cap":"Khule bartan mein paani 100 degree par ubalta hai.","sfx":[{"name":"bubble","word":"100","gain":0.4}]},
+  {"id":"o2","scene":"open","say":"उसके बाद गैस कितनी भी तेज़ कर लो, पानी सौ से ऊपर जाता ही नहीं।","cap":"Uske baad gas kitni bhi tez kar lo, paani 100 se upar jaata hi nahi.","sfx":[{"name":"whoosh","word":"tez"},{"name":"thud","word":"nahi"}]},
+  {"id":"o3","scene":"open","say":"सारी एक्स्ट्रा गर्मी बस भाप बनाने में चली जाती है।","cap":"Saari extra garmi bas bhaap banane mein chali jaati hai.","sfx":[{"name":"hiss","word":"bhaap","gain":0.35}],"gap":0.22},
+  {"id":"s1","scene":"seal","say":"अब ढक्कन लॉक करो।","cap":"Ab dhakkan lock karo.","sfx":[{"name":"clank","word":"lock","gain":0.9}]},
+  {"id":"s2","scene":"seal","say":"भाप अंदर फँस गई, और प्रेशर लगभग डबल हो गया।","cap":"Bhaap andar phans gayi, aur pressure lagbhag double ho gaya.","sfx":[{"name":"ding","word":"double","gain":0.35}],"gap":0.22},
+  {"id":"p1","scene":"push","say":"ये प्रेशर पानी के बुलबुले बनने ही नहीं देता।","cap":"Yeh pressure paani ke bulbule banne hi nahi deta.","sfx":[{"name":"pop","word":"bulbule"},{"name":"thud","word":"nahi"}]},
+  {"id":"p2","scene":"push","say":"तो पानी बिना उबले और गरम होता जाता है, एक_सौ_बीस डिग्री तक!","cap":"Toh paani bina uble aur garam hota jaata hai, 120 degree tak!","sfx":[{"name":"ding","word":"120","gain":0.4}],"gap":0.22},
+  {"id":"r1","scene":"result","say":"बस बीस डिग्री का फ़र्क, और दाल तीन गुना जल्दी गल गई।","cap":"Bas 20 degree ka farak, aur daal teen guna jaldi gal gayi.","sfx":[{"name":"tick","at":0.3},{"name":"tick","at":0.7},{"name":"tick","at":1.1},{"name":"tick","at":1.5},{"name":"ding","word":"gal","gain":0.5}],"gap":0.24},
+  {"id":"w1","scene":"whistle","say":"और सीटी? वो प्रेशर का कंट्रोलर है।","cap":"Aur seeti? Woh pressure ka controller hai.","sfx":[{"name":"pop","word":"controller"}]},
+  {"id":"w2","scene":"whistle","say":"लिमिट पार हुई, तो वज़न उठता है, भाप निकलती है, और प्रेशर वापस कंट्रोल में।","cap":"Limit paar hui, toh weight uthta hai, bhaap nikalti hai, aur pressure waapas control mein.","sfx":[{"name":"whistle","word":"uthta","gain":0.42,"dur":2.2}],"gap":0.24},
+  {"id":"l1","scene":"leh","say":"अब लेह चलो। वहाँ हवा का प्रेशर कम है, तो पानी अट्ठासी डिग्री पर ही उबल जाता है।","cap":"Ab Leh chalo. Wahan hawa ka pressure kam hai, toh paani 88 degree par hi ubal jaata hai.","sfx":[{"name":"whoosh","word":"Leh"},{"name":"bubble","word":"88","gain":0.4}]},
+  {"id":"l2","scene":"leh","say":"चावल देर तक कच्चे रहते हैं।","cap":"Chawal der tak kachche rehte hain.","sfx":[{"name":"pop","word":"kachche"}],"gap":0.24},
+  {"id":"e1","scene":"end","say":"इसलिए पहाड़ों में कुकर शौक नहीं, ज़रूरत है।","cap":"Isliye pahadon mein cooker shauk nahi, zaroorat hai.","sfx":[{"name":"thud","word":"zaroorat"},{"name":"whistle","word":"hai","gain":0.3,"dur":0.9}]}
+ ]
+}
