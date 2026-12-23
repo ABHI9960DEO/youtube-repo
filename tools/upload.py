@@ -95,6 +95,16 @@ def recent_uploads(auth, want):
     return seen
 
 
+def ours(seen):
+    """Which episodes of this repo are already on the channel (only our own titles: logs of a public repo are public)."""
+    out = {}
+    for f in sorted(ROOT.glob("episodes/*/episode.json")):
+        t = json.loads(f.read_text("utf-8")).get("title", "").strip()
+        if t in seen:
+            out[f.parent.name] = f"https://youtu.be/{seen[t]}"
+    return out
+
+
 def privacy(asked, public_from, today=None):
     """Public only when asked for and the owner's date has come."""
     today = today or dt.datetime.now(IST).date()
@@ -155,7 +165,7 @@ def send(auth, req, priv, mp4):
                 raise Stop(f"YouTube stopped the upload ({st}: {why(b)}). Look in YouTube Studio before trying again")
 
 
-def publish(folder, auth, ch, seen, dry):
+def publish(folder, auth, ch, seen, there, dry):
     req = json.loads((folder / "publish.json").read_text("utf-8"))
     miss = [k for k in ("title", "description", "video_url", "sha256", "privacy_status") if not req.get(k)]
     if miss:
@@ -175,6 +185,7 @@ def publish(folder, auth, ch, seen, dry):
     seen[title] = v["id"]
     res = {"video_id": v["id"], "link": f"https://youtu.be/{v['id']}", "title": v["snippet"]["title"], "channel_id": v["snippet"]["channelId"],
            "privacy_status": v["status"]["privacyStatus"], "uploaded_at": dt.datetime.now(IST).isoformat(timespec="seconds")}
+    res["already_on_channel"] = there
     res["ok"] = res["channel_id"] == ch["channel_id"] and res["privacy_status"] == priv
     (folder / "result.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", "utf-8")
     (folder / "upload_error.json").unlink(missing_ok=True)
@@ -189,21 +200,21 @@ def main():
     if not todo and not dry:
         print("nothing to upload"); return 0
     ch = json.loads((ROOT / "channel.json").read_text("utf-8"))
-    bad = 0
+    bad, there = 0, None
     try:
-        auth = sign_in(); seen = recent_uploads(auth, ch["channel_id"])
-        print(f"  signed in to {ch['channel']}, {len(seen)} recent uploads found")
+        auth = sign_in(); seen = recent_uploads(auth, ch["channel_id"]); there = ours(seen)
+        print(f"  signed in to {ch['channel']}, {len(seen)} recent uploads found; our episodes among them: {there or 'none'}")
     except Stop as e:
         auth, first = None, e
     for f in todo:
         try:
             if auth is None:
                 raise first
-            publish(f, auth, ch, seen, dry)
+            publish(f, auth, ch, seen, there, dry)
         except Stop as e:
             bad += 1; print(f"  {f.name}: STOPPED. {e}")
             if not dry:
-                (f / "upload_error.json").write_text(json.dumps({"error": str(e), "at": dt.datetime.now(IST).isoformat(timespec="seconds")}, ensure_ascii=False, indent=1) + "\n", "utf-8")
+                (f / "upload_error.json").write_text(json.dumps({"error": str(e), "already_on_channel": there, "at": dt.datetime.now(IST).isoformat(timespec="seconds")}, ensure_ascii=False, indent=1) + "\n", "utf-8")
     if auth is None and not todo:
         bad = 1; print(f"  STOPPED. {first}")
     return 1 if bad else 0

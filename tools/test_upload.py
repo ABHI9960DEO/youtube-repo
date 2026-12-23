@@ -110,6 +110,12 @@ class Upload(unittest.TestCase):
         code, res, err = self.run_it()
         self.assertEqual((code, res, self.s["sessions"]), (1, None, 0)); self.assertIn("youtu.be/old", err)
 
+    def test_says_which_episodes_are_there(self):
+        for n, t in (("old-one", "Cooker"), ("new-one", "Not there")):
+            d = self.root / "episodes" / n; d.mkdir(); (d / "episode.json").write_text(json.dumps({"title": t}))
+        self.s["videos"] = [{"id": "abc", "snippet": {"title": "Cooker", "channelId": CH}}]
+        self.assertEqual(self.run_it()[1]["already_on_channel"], {"old-one": "https://youtu.be/abc"})
+
     def test_wrong_channel(self):
         self.s["channel"] = "UCother"
         code, _, err = self.run_it(); self.assertEqual((code, self.s["sessions"]), (1, 0)); self.assertIn("not UCmine", err)
