@@ -111,11 +111,13 @@ def recent_uploads(auth, want):
 
 def ours(seen):
     """Which episodes of this repo are already on the channel (only our own titles: logs of a public repo are public)."""
+    old = ROOT / "tools/old_titles.json"                      # titles an episode was uploaded or prepared under before
+    old = json.loads(old.read_text("utf-8")) if old.exists() else {}
     out = {}
     for f in sorted(ROOT.glob("episodes/*/episode.json")):
-        t = json.loads(f.read_text("utf-8")).get("title", "").strip()
-        if t in seen:
-            out[f.parent.name] = f"https://youtu.be/{seen[t]}"
+        for t in [json.loads(f.read_text("utf-8")).get("title", ""), *old.get(f.parent.name, [])]:
+            if t.strip() in seen:
+                out[f.parent.name] = f"https://youtu.be/{seen[t.strip()]}"; break
     return out
 
 

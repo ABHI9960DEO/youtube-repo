@@ -114,7 +114,9 @@ class Upload(unittest.TestCase):
         for n, t in (("old-one", "Cooker"), ("new-one", "Not there")):
             d = self.root / "episodes" / n; d.mkdir(); (d / "episode.json").write_text(json.dumps({"title": t}))
         self.s["videos"] = [{"id": "abc", "snippet": {"title": "Cooker", "channelId": CH}}]
-        self.assertEqual(self.run_it()[1]["already_on_channel"], {"old-one": "https://youtu.be/abc"})
+        (self.root / "tools").mkdir(); (self.root / "tools/old_titles.json").write_text(json.dumps({"new-one": ["Earlier name"]}))
+        self.s["videos"].append({"id": "xyz", "snippet": {"title": "Earlier name", "channelId": CH}})
+        self.assertEqual(self.run_it()[1]["already_on_channel"], {"new-one": "https://youtu.be/xyz", "old-one": "https://youtu.be/abc"})
 
     def test_wrong_channel(self):
         self.s["channel"] = "UCother"
