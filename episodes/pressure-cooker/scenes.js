@@ -46,27 +46,27 @@ function flags(t,p){ const N=9; const pt=i=>{const u=i/N; return [lerp(-110,1190
 
 /* ----- scenes ----- */
 SCENES.race=s=>{
-  bg(C.mustard); rays(540,900,C.red,{rot:s.t*.05,alpha:.28}); const t=s.T, base=1005, k=pop(s.t+.3,0,.3), c=s.word('h1','cooker'), three=s.word('h1','teen');
+  bg(C.mustard); rays(540,900,C.red,{rot:s.t*.05,alpha:.28}); const t=s.T, base=1005, k=pop(s.t+.3,0,.3), c=s.word('h1','कुकर'), three=s.word('h1','तीन');
   [[265,'a'],[735,'b']].forEach(([x])=>{ burner(x,base+96,330); flame(x,base+98,70,t); });
   steam(265,base-250,250,360,t,{amount:.8,r:40});
   at(265,base,{s:k*.94},potOut); at(735+Math.sin(t*50)*(c>0?3:0),base,{s:k*.94*(c>0?1+.07*Math.exp(-c*4)*Math.sin(c*22):1)},()=>cookerOut(Math.max(0,Math.sin(t*16))*6));
-  tag('KHULA BARTAN',265,base+215,48,{fill:C.white,s:pop(s.t+.25,0)}); tag('COOKER',735,base+215,46,{fill:C.white,s:pop(s.t+.25,0)});
-  if(three>0){ at(735,420,{s:pop(three,0,.35),r:-.09},()=>{ shape(circle(0,0,178),C.red,{off:10,lw:11}); text('3×',4,-14,190,{color:C.white}); text('JALDI',4,100,58,{color:C.white}); }); }
+  tag('खुला बर्तन',265,base+215,48,{fill:C.white,s:pop(s.t+.25,0)}); tag('कुकर',735,base+215,46,{fill:C.white,s:pop(s.t+.25,0)});
+  if(three>0){ at(735,420,{s:pop(three,0,.35),r:-.09},()=>{ shape(circle(0,0,178),C.red,{off:10,lw:11}); text('3×',4,-14,190,{color:C.white}); text('जल्दी',4,100,58,{color:C.white}); }); }
   else { const q=s.on('h1'); text('=',505,base-120,170*Math.max(0,ease.back(span(q,.1,.4))),{color:C.ink}); }
 };
 SCENES.open=s=>{
-  bg(C.teal); dots(C.white,{alpha:.1,dy:-s.t*20}); const t=s.T, hot=s.word('o1','100'), tez=s.word('o2','tez'), no=s.word('o3','nahi'), bh=s.word('o3','bhaap');
+  bg(C.teal); dots(C.white,{alpha:.1,dy:-s.t*20}); const t=s.T, hot=s.word('o1','100'), tez=s.word('o2','बढ़ा'), no=s.word('o3','नहीं'), bh=s.word('o3','भाप');
   const pow=1+1.0*ease.out(span(tez,0,.5)), boil=ease.io(span(hot,-.5,.5))*.75+.25*span(tez,0,.6), temp=lerp(28,100,ease.io(span(s.t,.1,s.t-hot+.05)));
   const vap=span(hot,0,.6)*.5+.5*span(bh,-.1,.5);
   steam(400,650,400,420,t,{amount:vap*1.25,r:58,speed:1+span(bh,0,.4)*.5});
   burner(400,1210,560); flame(400,1212,92,t,pow); cut(400,1040,480,370,t,{level:.62,boil});
   const kick=tez>0&&no<0?Math.sin(t*60)*4:0;
   thermometer(880,360,620,temp+(tez>0?Math.abs(Math.sin(t*11))*1.2:0),{min:0,max:140,shake:kick,marks:[{v:100,side:-1,color:C.mustard,size:78}]});
-  if(no>-.3) at(880,300,{s:pop(no,-.3),r:.05},()=>{ shape(rrect(-150,-62,300,120,26),C.red,{off:8}); text('STOP',4,6,86,{color:C.white}); });
-  if(bh>0) tag('BHAAP',400,360,82,{fill:C.white,s:pop(bh,0),r:-.05});
+  if(no>-.3) at(880,300,{s:pop(no,-.3),r:.05},()=>{ shape(rrect(-150,-62,300,120,26),C.red,{off:8}); text('बस!',4,6,86,{color:C.white}); });
+  if(bh>0) tag('भाप',400,360,82,{fill:C.white,s:pop(bh,0),r:-.05});
 };
 SCENES.seal=s=>{
-  bg(C.red); rays(430,900,C.ink,{alpha:.1,rot:s.t*.03}); const t=s.T, lk=s.word('s1','lock'), dbl=s.word('s2','double'), f=ease.in(span(lk,-.32,.03)), hit=lk>0?Math.exp(-lk*7)*Math.sin(lk*50)*14:0;
+  bg(C.red); rays(430,900,C.ink,{alpha:.1,rot:s.t*.03}); const t=s.T, lk=s.word('s1','बंद'), dbl=s.word('s2','दोगुना'), f=ease.in(span(lk,-.32,.03)), hit=lk>0?Math.exp(-lk*7)*Math.sin(lk*50)*14:0;
   const rim=690, press=ease.io(span(s.on('s2'),0,s.on('s2')-dbl+.15));
   ctx.save(); ctx.translate(0,hit);
   burner(430,1210,600); flame(430,1212,84,t,1.2); 
@@ -75,10 +75,10 @@ SCENES.seal=s=>{
   if(lk>0) gas(165,rim-58,530,wy-rim+46,t,Math.round(lerp(8,34,press)),{r:19,speed:lerp(.7,1.5,press)});
   lidCut(430,lerp(rim-330,rim,f),540); ctx.restore();
   at(845,430,{s:pop(s.on('s2'),-.1)},()=>gauge(0,0,170,press+(press>.95?Math.sin(t*40)*.012:0)));
-  if(dbl>0) tag('2× PRESSURE',430,320,74,{fill:C.mustard,s:pop(dbl,0),r:-.04});
+  if(dbl>0) tag('2× दबाव',430,320,74,{fill:C.mustard,s:pop(dbl,0),r:-.04});
 };
 SCENES.push=s=>{
-  const t=s.T, bu=s.word('p1','bulbule'), no=s.word('p1','nahi'), deg=s.word('p2','120'); bg(C.night); 
+  const t=s.T, bu=s.word('p1','बुलबुले'), no=s.word('p1','नहीं'), deg=s.word('p2','120'); bg(C.night); 
   const surf=700; gas(-90,200,1260,surf-210,t,56,{r:21,speed:.95,color:C.white});
   const p=new Path2D(); p.moveTo(-140,surf); for(let i=-3;i<=33;i++)p.lineTo(i*38,surf+Math.sin(i*.8+t*4)*6); p.lineTo(1260,2400); p.lineTo(-140,2400); p.closePath(); shape(p,C.water,{off:0});
   const ht=ease.io(span(s.on('p2'),.1,s.on('p2')-deg+.2)); if(ht>0) for(const [c,top,k] of [[C.pink,830,0],[C.red,1040,2]]){ const y=lerp(2400,top,ht), q=new Path2D(); q.moveTo(-140,2440); for(let i=-4;i<=33;i++)q.lineTo(i*38,y+Math.sin(i*.6+t*3+k)*26); q.lineTo(1260,2440); q.closePath(); shape(q,c,{lw:7,off:0}); }
@@ -87,21 +87,21 @@ SCENES.push=s=>{
   if(s.on('p2')<.2){ const R=175*g*(1-q)+(q>0?14*(1-span(no,.1,.4)):0);
     if(R>2) at(390,980,{},()=>{ ctx.scale(1+wob,1-wob); shape(circle(0,0,R),C.white,{alpha:.95}); if(R>90){ stroke([[-R*.5,-R*.3],[-R*.25,-R*.58]],{lw:14,color:C.sky}); } });
     const ap=span(bu,.15,.55); for(let i=0;i<4;i++){ const x=120+i*180, d=q*50+Math.sin(t*14+i)*8; arrow(x,540+d,x,690+d,ap,{color:C.mustard,lw:26}); }
-    if(no>0) tag('BLOCKED',390,980,96,{fill:C.red,color:C.white,s:pop(no,0),r:-.07}); }
+    if(no>0) tag('रोक दिया',390,980,96,{fill:C.red,color:C.white,s:pop(no,0),r:-.07}); }
   const k=pop(s.on('p2'),0), temp=lerp(100,121,ease.io(span(s.on('p2'),.3,s.on('p2')-deg+.15)));
   if(k>0){ ctx.save(); ctx.translate(0,(1-Math.min(1,k))*300); thermometer(730,370,640,temp,{min:20,max:135,w:92,marks:[{v:100,side:-1,color:C.white,size:70},{v:120,side:-1,color:C.mustard,size:deg>0?118:76,alpha:deg>-.4?1:.0}]}); ctx.restore();
     for(let i=0;i<5;i++){ const y=((t*.5+i/5)%1); arrow(150+i%2*90,1240-y*420,150+i%2*90,1180-y*420,1,{color:C.white,lw:16}); } }
 };
 SCENES.result=s=>{
-  bg(C.cream); dots(C.red,{alpha:.12}); const t=s.T, d=s.word('r1','20'), g=s.word('r2','gal'), tt=s.t, done=span(tt,.2,tt-g), full=done/3;
+  bg(C.cream); dots(C.red,{alpha:.12}); const t=s.T, d=s.word('r1','20'), g=s.word('r2','गल'), tt=s.t, done=span(tt,.2,tt-g), full=done/3;
   tag('+20°',540,320,124,{fill:C.mustard,s:pop(d,-.05),r:-.04});
   bowl(285,690,370,full*.5,t); bowl(795,690,370*(1+(g>0?.08*Math.exp(-g*5):0)),ease.io(done),t);
   const bar=(y,label,p,L,col)=>{ text(label,90,y-58,48,{align:'left'}); shape(rrect(90,y-26,L,58,29),C.white,{off:0}); if(p>.02){ ctx.save(); ctx.clip(rrect(90,y-26,L,58,29)); ctx.fillStyle=col; ctx.fillRect(90,y-26,L*p,58); ctx.restore(); shape(rrect(90,y-26,L,58,29),null); } };
-  bar(1050,'KHULA BARTAN  100°',full,870,C.water); bar(1200,'COOKER  120°',done,290,C.red);
-  if(g>0) tag('READY!',560,1204,70,{fill:C.leaf,color:C.white,s:pop(g,0),r:-.03});
+  bar(1050,'खुला बर्तन  100°',full,870,C.water); bar(1200,'कुकर  120°',done,290,C.red);
+  if(g>0) tag('तैयार!',560,1204,70,{fill:C.leaf,color:C.white,s:pop(g,0),r:-.03});
 };
 SCENES.whistle=s=>{
-  const t=s.T, up=s.word('w2','uthta'), st=s.word('w2','bhaap'), ct=s.word('w2','control'), lim=s.word('w2','Limit'); bg(C.pink); rays(540,900,C.white,{alpha:.3,rot:-s.t*.04});
+  const t=s.T, up=s.word('w2','उठता'), st=s.word('w2','भाप'), ct=s.word('w2','घट'), lim=s.word('w2','सीमा'); bg(C.pink); rays(540,900,C.white,{alpha:.3,rot:-s.t*.04});
   const on=ease.out(span(up,0,.18))*(1-ease.io(span(ct,-.1,.25))), lift=on*(66+Math.sin(t*38)*16);
   const pr=lerp(.62,1,span(lim,0,.5))-.45*ease.io(span(st,.2,ct>0?1.4:1.6));
   /* steam jets */
@@ -111,28 +111,28 @@ SCENES.whistle=s=>{
   const l=new Path2D(); l.moveTo(-140,1340); l.quadraticCurveTo(90,1010,540,1000); l.quadraticCurveTo(990,1010,1220,1340); l.closePath(); shape(l,C.steelDark); shape(rrect(-140,1330,1360,1100,0),C.steel,{off:0});
   for(let i=0;i<3;i++){ const q=((t*1.3+i/3)%1); arrow(540,1290-q*160,540,1230-q*160,1,{color:C.red,lw:30}); }
   at(540,880-lift,{s:pop(s.t+.28,0),r:on*Math.sin(t*44)*.05},()=>{ shape(rrect(-150,-270,300,280,34),C.ink,{lw:0,off:0}); shape(rrect(-150,-150,300,54,0),C.red,{off:0}); shape(rrect(-64,-350,128,90,20),C.steelDark); stroke([[-108,-236],[-108,-176]],{lw:16,color:C.white}); });
-  const co=s.word('w2','controller');
-  if(co>0&&lim<.02) tag('CONTROLLER',540,330,92,{fill:C.mustard,s:pop(co,0),r:-.03});
-  else if(co<=0&&s.word('w1','seeti')>-.1) text('?',830,470,300*pop(s.word('w1','seeti'),-.1),{color:C.red,outline:C.ink,olw:.09});
-  if(lim>.04) at(850,390,{s:pop(lim,.04)},()=>gauge(0,0,150,clamp(pr,0,1),{labels:['OK','MAX']}));
-  if(ct>0) tag('SAFE',300,390,92,{fill:C.leaf,color:C.white,s:pop(ct,0),r:-.05});
+  const co=s.word('w2','काबू');
+  if(co>0&&lim<.02) tag('काबू में',540,330,92,{fill:C.mustard,s:pop(co,0),r:-.03});
+  else if(co<=0&&s.word('w1','सीटी')>-.1) text('?',830,470,300*pop(s.word('w1','सीटी'),-.1),{color:C.red,outline:C.ink,olw:.09});
+  if(lim>.04) at(850,390,{s:pop(lim,.04)},()=>gauge(0,0,150,clamp(pr,0,1),{labels:['कम','हद']}));
+  if(ct>0) tag('सुरक्षित',300,390,92,{fill:C.leaf,color:C.white,s:pop(ct,0),r:-.05});
 };
 SCENES.leh=s=>{
-  const t=s.T, d=s.word('l1','88'), kam=s.word('l1','kam'), ka=s.word('l2','kachche'); bg(C.sky); mountains(s.t*7); flags(t,ease.out(span(s.word('l1','Leh'),-.2,.5)));
+  const t=s.T, d=s.word('l1','88'), kam=s.word('l1','कम'), ka=s.word('l2','कच्चे'); bg(C.sky); mountains(s.t*7); flags(t,ease.out(span(s.word('l1','लेह'),-.2,.5)));
   shape(rrect(-140,1230,1380,1400,0),C.leaf,{off:0}); if(s.on('l2')<0){
   steam(370,800,300,260,t,{amount:span(d,0,.5)*.9,r:44}); burner(370,1236,440); flame(370,1238,70,t); cut(370,1100,380,280,t,{level:.62,boil:ease.io(span(d,-.4,.3))});
-  thermometer(880,520,500,lerp(20,88,ease.io(span(s.word('l1','toh'),-.2,s.word('l1','toh')-d+.05))),{min:0,max:120,marks:[{v:88,side:-1,color:C.red,size:112,alpha:d>-.05?1:0}]});
-  if(kam>-.3&&d<-.05) tag('HAWA KA PRESSURE KAM',400,690,52,{fill:C.white,s:pop(kam,-.3)});
-  } else { bowlRice(540,900,640,t); if(ka>0) tag('KACHCHE!',540,560,140,{fill:C.red,color:C.white,s:pop(ka,0),r:-.05}); }
-  if(s.word('l1','Leh')>0&&s.on('l2')<0) tag('LEH · 3,500 m',400,500,84,{fill:C.mustard,s:pop(s.word('l1','Leh'),0)});
+  thermometer(880,520,500,lerp(20,88,ease.io(span(s.word('l1','इसलिए'),-.2,s.word('l1','इसलिए')-d+.05))),{min:0,max:120,marks:[{v:88,side:-1,color:C.red,size:112,alpha:d>-.05?1:0}]});
+  if(kam>-.3&&d<-.05) tag('हवा का दबाव कम',400,690,52,{fill:C.white,s:pop(kam,-.3)});
+  } else { bowlRice(540,900,640,t); if(ka>0) tag('कच्चे!',540,560,140,{fill:C.red,color:C.white,s:pop(ka,0),r:-.05}); }
+  if(s.word('l1','लेह')>0&&s.on('l2')<0) tag('लेह · 3,500 मीटर',400,500,84,{fill:C.mustard,s:pop(s.word('l1','लेह'),0)});
 };
 function bowlRice(x,y,w,t){ const top=new Path2D(); top.ellipse(x,y,w/2,w*.17,0,0,7); shape(top,C.steel,{off:0});
   for(let i=0;i<120;i++){ const a=rnd(i,41)*6.28,r=Math.sqrt(rnd(i,42)),gx=x+Math.cos(a)*r*w*.44,gy=y-(1-r*r)*w*.13+Math.sin(a)*r*w*.13,e=new Path2D(); e.ellipse(gx,gy,w*.034,w*.012,rnd(i,43)*3.1,0,6.3); shape(e,C.white,{lw:4,off:0}); }
   const b=new Path2D(); b.moveTo(x-w/2,y); b.quadraticCurveTo(x-w*.42,y+w*.4,x-w*.16,y+w*.42); b.lineTo(x+w*.16,y+w*.42); b.quadraticCurveTo(x+w*.42,y+w*.4,x+w/2,y); b.ellipse(x,y,w/2,w*.17,0,0,Math.PI); b.closePath(); shape(b,C.night,{off:6}); }
 SCENES.end=s=>{
-  bg(C.mustard); rays(540,860,C.red,{rot:s.T*.05,alpha:.28}); const t=s.T, sh=s.word('e1','shauk'), z=s.word('e1','zaroorat');
+  bg(C.mustard); rays(540,860,C.red,{rot:s.T*.05,alpha:.28}); const t=s.T, sh=s.word('e1','शौक'), z=s.word('e1','ज़रूरत');
   ctx.save(); ctx.translate(0,60); mountains(0); ctx.restore(); shape(rrect(-140,1230,1380,1400,0),C.leaf,{off:0}); burner(500,1216,480); flame(500,1218,70,t);
   steam(500,690,60,330,t,{amount:span(z,.1,.5),r:40,speed:1.4}); at(500,1130,{s:1.22*pop(s.t+.2,0)},()=>cookerOut(z>0?14+Math.sin(t*40)*6:0));
-  if(sh>0&&z<0) at(540,400,{s:pop(sh,0)},()=>{ tag('SHAUK',0,0,120,{fill:C.white}); const x=span(s.word('e1','nahi'),-.05,.2); if(x>0) stroke([[-230,40],[lerp(-230,230,x),lerp(40,-40,x)]],{lw:24,color:C.red}); });
-  if(z>0) tag('ZAROORAT',540,400,150,{fill:C.red,color:C.white,s:pop(z,0),r:-.04});
+  if(sh>0&&z<0) at(540,400,{s:pop(sh,0)},()=>{ tag('शौक',0,0,120,{fill:C.white}); const x=span(s.word('e1','नहीं'),-.05,.2); if(x>0) stroke([[-230,40],[lerp(-230,230,x),lerp(40,-40,x)]],{lw:24,color:C.red}); });
+  if(z>0) tag('ज़रूरत',540,400,150,{fill:C.red,color:C.white,s:pop(z,0),r:-.04});
 };

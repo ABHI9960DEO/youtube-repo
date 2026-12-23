@@ -14,6 +14,8 @@ sys.path.insert(0, str(ROOT))
 from engine import sound, voice  # noqa: E402
 
 FPS = 30
+CHANNEL = json.loads((ROOT / "channel.json").read_text("utf-8"))
+AI_NOTE = "इस वीडियो की आवाज़ AI से बनी है।"          # the voice licence asks for this, so it is always added
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-g", "60"]
 # uploaders often stop at 100 MB, so long videos get a bitrate ceiling
 QUALITY = {"short": ["-crf", "20", "-maxrate", "9M", "-bufsize", "18M"], "long": ["-crf", "22", "-maxrate", "2200k", "-bufsize", "6M"]}
@@ -24,7 +26,7 @@ def ff(*a, **k):
 
 
 def load(folder):
-    ep = json.loads((folder / "episode.json").read_text("utf-8"))
+    ep = {**{k: CHANNEL[k] for k in ("voice", "speed")}, **json.loads((folder / "episode.json").read_text("utf-8"))}
     errs = [f"missing '{k}'" for k in ("slug", "title", "description", "tags", "lines", "sources") if not ep.get(k)]
     if len(ep.get("title", "")) > 100:
         errs.append("title is over 100 characters")
@@ -35,27 +37,17 @@ def load(folder):
         if l["scene"] in seen and seen[-1] != l["scene"]:
             errs.append(f"scene '{l['scene']}' comes back later; give it a new name")
         seen.append(l["scene"])
-        if re.search(r"[A-Za-z0-9]", l["say"]) and ep.get("lang", "hi") == "hi":
-            errs.append(f"line '{l['id']}': write 'say' fully in Devanagari (numbers and English words too)")
+        l.setdefault("cap", l["say"])
+        odd = set(re.sub(r"[\u0900-\u0964\s_,.!?-]", "", l["say"]))
+        if odd:
+            errs.append(f"line '{l['id']}': write 'say' fully in Devanagari, numbers too (found {' '.join(sorted(odd))})")
+        if "_" in l["cap"]:
+            errs.append(f"line '{l['id']}': 'say' joins words with _, so give 'cap' too, e.g. 120 for एक_सौ_बीस")
         if len(l["say"].split()) != len(l["cap"].split()):
             errs.append(f"line '{l['id']}': say has {len(l['say'].split())} words and cap has {len(l['cap'].split())}; join with _ in say, e.g. एक_सौ_बीस for 120")
     if errs:
         raise SystemExit("episode.json problems:\n  - " + "\n  - ".join(errs))
     return ep
-
-
-def load_rig(ep):
-    """The two hosts, unless the episode says "hosts": false."""
-    f = ROOT / "engine/hosts/rig.json"
-    if ep.get("hosts") is False or not f.exists():
-        return None
-    rig = {k: v for k, v in json.loads(f.read_text()).items() if not k.startswith("_")}
-    bad = [l["id"] for l in ep["lines"] if l.get("who") not in rig]
-    if bad:
-        raise SystemExit(f"lines without a host: {', '.join(bad)}. Add \"who\": one of {', '.join(rig)}")
-    for k, v in rig.items():
-        v["src"] = "data:image/png;base64," + base64.b64encode((f.parent / f"{k}.png").read_bytes()).decode()
-    return rig
 
 
 class Page:
@@ -72,7 +64,7 @@ class Page:
         self.p.add_script_tag(path=str(folder / "scenes.js"))
         if self.errors:
             raise SystemExit("scenes.js error: " + self.errors[0])
-        self.p.evaluate("([e,t,r])=>setup(e,t,r)", [ep, tm, load_rig(ep)])
+        self.p.evaluate("([e,t])=>setup(e,t)", [ep, tm])
 
     def jpg(self, T, q=.92):
         return base64.b64decode(self.p.evaluate("([T,q])=>grab(T,q)", [T, q]))
@@ -98,7 +90,7 @@ def film(folder, ep, tm, out):
     """Each scene is its own file, so changing one scene re-renders only that scene."""
     import hashlib
     d = out / "scenes"; d.mkdir(parents=True, exist_ok=True)
-    stamp = (folder / "scenes.js").read_bytes() + (ROOT / "engine/stage.js").read_bytes() + b"".join(f.read_bytes() for f in sorted((ROOT / "engine/hosts").glob("*")))
+    stamp = (folder / "scenes.js").read_bytes() + (ROOT / "engine/stage.js").read_bytes()
     edges = [round(s["start"] * FPS) for s in tm["scenes"]] + [round(tm["total"] * FPS)]
     jobs = []
     for i, s in enumerate(tm["scenes"]):
@@ -131,11 +123,11 @@ def film(folder, ep, tm, out):
 
 
 def mix(ep, tm, track, out):
-    n = len(track)
+    n = int(tm["total"] * sound.SR)
     seed = sum(map(ord, ep["slug"]))
     sf.write(out / "v.wav", track, voice.SR)
-    sf.write(out / "m.wav", sound.music(tm["total"], seed, ep.get("bpm", 100))[:n] * .5, voice.SR)
-    sf.write(out / "x.wav", np.clip(sound.effects(tm, tm["total"])[:n], -1, 1), voice.SR)
+    sf.write(out / "m.wav", sound.music(tm["total"], seed, ep.get("bpm", 100))[:n] * .5, sound.SR)
+    sf.write(out / "x.wav", np.clip(sound.effects(tm, tm["total"])[:n], -1, 1), sound.SR)
     g = (f"[0:a]highpass=f=75,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2,equalizer=f=3200:t=q:w=1:g=2.5,asplit[v][k];"
          f"[1:a]volume={ep.get('music', .34)}[m];[m][k]sidechaincompress=threshold=0.03:ratio=5:attack=20:release=320[md];"
          f"[2:a]volume={ep.get('sfx', .55)}[x];[v][md][x]amix=inputs=3:normalize=0,aresample=48000")
@@ -170,7 +162,7 @@ def checks(ep, tm, final):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("folder", type=Path); ap.add_argument("--stills", action="store_true"); a = ap.parse_args()
     folder = a.folder.resolve(); ep = load(folder); out = folder / "out"; out.mkdir(exist_ok=True); t0 = time.time()
-    print("voice"); track, tm = voice.build(ep, out, load_rig(ep))
+    print("voice"); track, tm = voice.build(ep, out)
     (out / "timings.json").write_text(json.dumps(tm, ensure_ascii=False, indent=1), "utf-8")
     print(f"  {tm['total']:.1f}s, {len(tm['scenes'])} scenes")
     if a.stills:
@@ -179,7 +171,7 @@ def main():
     print("sound"); final = mix(ep, tm, track, out)
     pg = Page(folder, ep, tm); (out / "cover.jpg").write_bytes(pg.jpg(ep.get("cover_at", tm["lines"][0]["end"] - .1), .95)); pg.close()
     src = "\n".join(f"- {s}" for s in ep["sources"])
-    (out / "upload.json").write_text(json.dumps({"title": ep["title"], "description": f"{ep['description']}\n\nSources:\n{src}", "tags": ep["tags"], "category": "Education",
+    (out / "upload.json").write_text(json.dumps({"title": ep["title"], "description": f"{ep['description']}\n\n{AI_NOTE}\n\nSources:\n{src}", "tags": ep["tags"], "category": "Education",
         "privacy_status": "private", "made_for_kids": False, "default_language": "hi", "file": final.name}, ensure_ascii=False, indent=1), "utf-8")
     print("checks"); ok = checks(ep, tm, final)
     print(f"done in {time.time() - t0:.0f}s -> {final}"); sys.exit(0 if ok else 1)

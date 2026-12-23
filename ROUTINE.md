@@ -1,6 +1,6 @@
 # Daily routine (for Claude)
 
-Make one finished video for the Hinglish science channel and hand it over.
+Make one finished video for the Hindi science channel and hand it over.
 Topic list: https://claude.ai/artifact/Adp1uDA3rZ6YqSX7diXCxt (a Claude Sheet). Settings: `channel.json`.
 
 ## 1. Pick
@@ -17,30 +17,32 @@ Topic list: https://claude.ai/artifact/Adp1uDA3rZ6YqSX7diXCxt (a Claude Sheet). 
 Copy the shape of `episodes/pressure-cooker/episode.json`.
 - **Short:** 90-120 words, 45-60 s. **Long:** 700-950 words, 5-8 min, `"format": "long"`, in 4-6 chapters that each answer one question.
 - First line (under 5 s) is a puzzle the viewer has seen at home. No "Hello doston", no "aaj hum jaanenge".
-- **Two hosts talk to each other in every video.** Every line needs `"who"`:
-  - `buddy` (blue shirt) is the curious friend. He opens with the puzzle, asks what the viewer is thinking, guesses wrong sometimes. Short lines, about a third of the words.
-  - `guide` (glasses, black hoodie) explains, and gets the last line. He says "tu" to buddy, warm and a bit cheeky.
-  - Switch speaker at least every 3 lines. Buddy's lines must move the story ("Toh gas tez kar doon?"), not just "Achha!" or "Wow!".
-  - Do not give them real names, jobs or opinions, and never have them say they tried or own something.
-- One idea per line, 4-16 words, spoken the way a friend talks. Then a turn ("aur Leh mein ulta hota hai") and a last line worth repeating.
-- `say` is all Devanagari, English words included (प्रेशर). `cap` is the same words in Roman Hinglish. Word counts must match: join with `_` where one caption word is several spoken ones (`एक_सौ_बीस` = `120`).
+- **One narrator, no characters.** Nobody appears on screen: no hosts, mascots or faces. (The owner removed them on 23 Dec 2026.)
+- **Proper, natural Hindi, not Hinglish.** The owner asked for this. Write it in Hindi from the start; do not translate an English script word for word.
+  - Use the Hindi word when people know it: दबाव not प्रेशर, आँच not गैस, सीमा not लिमिट, दोगुना not डबल, सुरक्षित not सेफ, इसलिए not सो.
+  - Keep an English word only when the Hindi one is never used at home: डिग्री, स्टील, कुकर, फ्रिज. No textbook words either (वाष्पीकरण, क्वथनांक): say भाप बनना, उबलना.
+  - Speak to the viewer politely: देखिए, कीजिए, आप. Never तू or tum, no slang ("भाई", "यार", "मस्त").
+  - Full, correct sentences with है/हैं in place. Short questions keep it lively ("तो क्या यह कहीं से टूटा हुआ है?").
+- One idea per line, 4-20 words, warm and clear, like a good teacher. Then a turn ("अब लेह चलिए") and a last line worth repeating.
+- `say` is all Devanagari, numbers in words. Captions show the same words. Add `cap` only to show digits, with the same word count: join with `_` where one caption word is several spoken ones (`say`: `एक_सौ_बीस`, `cap`: `120`).
 - End sentences with `.` or `।`; commas make small pauses.
-- Title under 70 characters, a real question. Description: 2-3 lines, then `Voiceover: AI voice`, then 3 hashtags.
+- Title, description and labels are in Hindi too. Title under 70 characters, a real question. Description: 2-3 lines, then 3 hashtags. The line saying the voice is AI is added automatically; leave it in, the voice licence asks for it. Tags can mix Hindi and English search words.
 
 ## 4. Draw `episodes/<slug>/scenes.js`
 - Draw this topic's own objects and mechanism from scratch. Do not reuse another episode's scenes with new words: YouTube stops monetisation for templated videos, and viewers notice too.
 - One function per scene: `SCENES.name = s => {...}`. Helpers are listed in `engine/stage.js`; the pressure-cooker episode shows how they are used.
-- Tie every change to speech with `s.word('lineId','word')`, which is seconds since that word is spoken (negative before it).
-- Show the cause happening: cutaways, particles, gauges, before and after. Text on screen is a 1-3 word label, never the narration.
+- Tie every change to speech with `s.word('lineId','शब्द')` (the word as it is in the caption), which is seconds since that word is spoken (negative before it).
+- Show the cause happening: cutaways, particles, gauges, before and after. Text on screen is a 1-3 word Hindi label, never the narration.
 - New background colour for each scene. Something new appears at least every 2-3 s.
-- The engine draws the hosts, their lip-sync and the captions. Never draw people in `scenes.js`.
-- **Short** canvas is 1080x1920: draw between y 230 and 1290 and x 60 to 1020. The engine then shrinks the drawing to sit above the captions and hosts, so anything that fills the width (ground, water, sky) must run from x -140 to 1220 and down to y 2400.
-- **Long** canvas is 1920x1080 and is not shrunk: hosts stand in the bottom corners. Draw between y 60 and 880, and below y 560 keep between x 420 and 1500. Captions are at about 990.
+- The engine draws the captions. Never draw people or characters in `scenes.js`.
+- **Short** canvas is 1080x1920: draw between y 230 and 1290 and x 60 to 1020. Captions sit at about y 1408, and YouTube's own buttons cover what is below. Ground, water and sky still fill the whole canvas.
+- **Long** canvas is 1920x1080: draw between y 60 and 880. Captions are at about 968.
 
 ## 5. Render
     pip install -r requirements.txt          # add --break-system-packages if asked
     python make.py episodes/<slug> --stills  # look at out/sheet.jpg and fix overlaps, clipped or hidden labels
     python make.py episodes/<slug>           # every check must say PASS
+The first run downloads two voice models (420 MB). Every line is listened to after it is spoken; if one is reported as unclear, reword it and run `--stills` again (a line with a number word can be ignored).
 A long video renders for about 10 minutes or more. If the run is cut off, run it again: finished scenes are kept.
 Then look at frames from the finished file, and compare every number on screen and in the script with the sources.
 **Never hand over a video with a FAIL or an unsupported claim.** Fix it, or say plainly that there is no video today.

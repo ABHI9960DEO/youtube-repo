@@ -1,15 +1,16 @@
 {
  "slug": "matka",
  "format": "short",
- "title": "Matke ka paani fridge ke bina thanda kaise hota hai? 🏺 #shorts",
- "description": "Na bijli, na baraf, phir bhi matke ka paani thanda! Mitti ke chhote chhedon se paani baahar aata hai, hawa use uda deti hai, aur udta hua paani andar ki garmi saath le jaata hai. Isliye barsaat mein matka kam thanda karta hai.\n\nVoiceover: AI voice\n\n#science #hinglish #matka",
+ "title": "मटके का पानी बिना बिजली के ठंडा कैसे रहता है? 🏺 #shorts",
+ "description": "न बिजली, न बर्फ़, फिर भी मटके का पानी ठंडा! मिट्टी के छोटे छेदों से पानी बाहर आता है, हवा उसे उड़ा देती है, और उड़ता हुआ पानी अंदर की गर्मी साथ ले जाता है। इसीलिए बरसात में मटका कम ठंडा करता है।\n\n#विज्ञान #मटका #science",
  "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
   "science in hindi",
-  "hinglish science",
-  "matka",
-  "matke ka paani",
+  "मटका",
+  "मटके का पानी",
+  "वाष्पीकरण",
   "evaporation",
-  "evaporative cooling",
   "clay pot",
   "how things work",
   "shorts"
@@ -21,280 +22,139 @@
   "https://hyperphysics.gsu.edu/hbase/thermo/sweat.html",
   "https://openbooks.lib.msu.edu/collegephysics1/chapter/phase-change-and-latent-heat-2"
  ],
- "speed": 1.2,
  "lines": [
   {
    "id": "h1",
-   "who": "buddy",
    "scene": "hook",
-   "say": "ना बिजली, ना बर्फ़। फिर मटके का पानी ठंडा कैसे?",
-   "cap": "Na bijli, na baraf. Phir matke ka paani thanda kaise?",
+   "say": "न बिजली, न बर्फ़। फिर भी मटके का पानी ठंडा कैसे रहता है?",
    "sfx": [
-    {
-     "name": "clank",
-     "word": "bijli",
-     "gain": 0.4
-    },
-    {
-     "name": "pop",
-     "word": "baraf"
-    },
-    {
-     "name": "thud",
-     "word": "matke"
-    },
-    {
-     "name": "ding",
-     "word": "thanda",
-     "gain": 0.35
-    }
+    {"name": "clank", "word": "बिजली", "gain": 0.4},
+    {"name": "pop", "word": "बर्फ़"},
+    {"name": "thud", "word": "मटके"},
+    {"name": "ding", "word": "ठंडा", "gain": 0.35}
    ],
    "gap": 0.2
   },
   {
    "id": "g1",
-   "who": "guide",
    "scene": "geela",
-   "say": "छू कर देख, मटका बाहर से गीला है।",
-   "cap": "Chhoo kar dekh, matka baahar se geela hai.",
+   "say": "ध्यान से देखिए, मटका बाहर से गीला है।",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "dekh",
-     "gain": 0.4
-    },
-    {
-     "name": "bubble",
-     "word": "geela",
-     "gain": 0.4,
-     "dur": 0.7
-    }
+    {"name": "whoosh", "word": "देखिए", "gain": 0.4},
+    {"name": "bubble", "word": "गीला", "gain": 0.4, "dur": 0.7}
    ],
    "gap": 0.14
   },
   {
    "id": "g2",
-   "who": "buddy",
    "scene": "geela",
-   "say": "लीक हो रहा है?",
-   "cap": "Leak ho raha hai?",
+   "say": "तो क्या यह कहीं से टूटा हुआ है?",
    "sfx": [
-    {
-     "name": "pop",
-     "word": "leak"
-    }
+    {"name": "pop", "word": "टूटा"}
    ],
    "gap": 0.18
   },
   {
    "id": "p1",
-   "who": "guide",
    "scene": "chhed",
-   "say": "नहीं! मिट्टी में अनगिनत छोटे छेद हैं, पानी उनसे रिसता है।",
-   "cap": "Nahi! Mitti mein anginat chhote chhed hain, paani unse rista hai.",
+   "say": "नहीं! मिट्टी में अनगिनत छोटे छेद होते हैं, और पानी उनसे रिसता है।",
    "sfx": [
-    {
-     "name": "thud",
-     "word": "nahi"
-    },
-    {
-     "name": "whoosh",
-     "word": "mitti",
-     "gain": 0.4
-    },
-    {
-     "name": "pop",
-     "word": "chhed"
-    },
-    {
-     "name": "bubble",
-     "word": "rista",
-     "gain": 0.35,
-     "dur": 0.8
-    }
+    {"name": "thud", "word": "नहीं"},
+    {"name": "whoosh", "word": "मिट्टी", "gain": 0.4},
+    {"name": "pop", "word": "छेद"},
+    {"name": "bubble", "word": "रिसता", "gain": 0.35, "dur": 0.8}
    ],
    "gap": 0.18
   },
   {
    "id": "u1",
-   "who": "guide",
    "scene": "udna",
-   "say": "बाहर हवा उसे भाप बना के उड़ा देती है।",
-   "cap": "Baahar hawa use bhaap bana ke uda deti hai.",
+   "say": "बाहर की हवा इस पानी को भाप बनाकर उड़ा देती है।",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "hawa",
-     "dur": 0.8,
-     "gain": 0.5
-    },
-    {
-     "name": "hiss",
-     "word": "bhaap",
-     "gain": 0.3
-    }
+    {"name": "whoosh", "word": "हवा", "gain": 0.5, "dur": 0.8},
+    {"name": "hiss", "word": "भाप", "gain": 0.3}
    ],
    "gap": 0.14
   },
   {
    "id": "u2",
-   "who": "buddy",
    "scene": "udna",
-   "say": "पर उड़ने से ठंडा कैसे?",
-   "cap": "Par udne se thanda kaise?",
+   "say": "पर इससे अंदर का पानी ठंडा कैसे होता है?",
    "sfx": [
-    {
-     "name": "pop",
-     "word": "thanda"
-    }
+    {"name": "pop", "word": "ठंडा"}
    ],
    "gap": 0.14
   },
   {
    "id": "u3",
-   "who": "guide",
    "scene": "garmi",
-   "say": "उड़ने को गर्मी चाहिए, और वो अंदर वाले पानी से निकलती है!",
-   "cap": "Udne ko garmi chahiye, aur woh andar waale paani se nikalti hai!",
+   "say": "भाप बनने के लिए गर्मी चाहिए, और वह गर्मी अंदर के पानी से निकलती है।",
    "sfx": [
-    {
-     "name": "tick",
-     "word": "garmi"
-    },
-    {
-     "name": "whoosh",
-     "word": "nikalti",
-     "gain": 0.5,
-     "dur": 0.7
-    }
+    {"name": "tick", "word": "गर्मी"},
+    {"name": "whoosh", "word": "निकलती", "gain": 0.5, "dur": 0.7}
    ],
    "gap": 0.2
   },
   {
    "id": "c1",
-   "who": "guide",
    "scene": "chammach",
-   "say": "एक चम्मच पानी उड़कर पचास चम्मच को दस डिग्री ठंडा कर सकता है!",
-   "cap": "Ek chammach paani udkar pachaas chammach ko 10 degree thanda kar sakta hai!",
+   "say": "एक चम्मच पानी उड़कर पचास चम्मच पानी को दस डिग्री तक ठंडा कर सकता है!",
+   "cap": "एक चम्मच पानी उड़कर पचास चम्मच पानी को 10 डिग्री तक ठंडा कर सकता है!",
    "sfx": [
-    {
-     "name": "clank",
-     "word": "chammach",
-     "gain": 0.35
-    },
-    {
-     "name": "hiss",
-     "word": "udkar",
-     "gain": 0.3
-    },
-    {
-     "name": "ding",
-     "word": "pachaas",
-     "gain": 0.35
-    },
-    {
-     "name": "thud",
-     "word": "10"
-    }
+    {"name": "clank", "word": "चम्मच", "gain": 0.35},
+    {"name": "hiss", "word": "उड़कर", "gain": 0.3},
+    {"name": "ding", "word": "पचास", "gain": 0.35},
+    {"name": "thud", "word": "10"}
    ],
    "gap": 0.18
   },
   {
    "id": "s0",
-   "who": "buddy",
    "scene": "steel",
-   "say": "एक चम्मच? तो स्टील का लोटा क्यों नहीं करता?",
-   "cap": "Ek chammach? Toh steel ka lota kyun nahi karta?",
+   "say": "तो स्टील के लोटे में ऐसा क्यों नहीं होता?",
    "sfx": [
-    {
-     "name": "clank",
-     "word": "steel",
-     "gain": 0.7
-    }
+    {"name": "clank", "word": "स्टील", "gain": 0.7}
    ],
    "gap": 0.14
   },
   {
    "id": "s1",
-   "who": "guide",
    "scene": "steel",
-   "say": "स्टील में छेद नहीं। पानी बाहर आएगा, तभी तो उड़ेगा!",
-   "cap": "Steel mein chhed nahi. Paani baahar aayega, tabhi toh udega!",
+   "say": "क्योंकि स्टील में छेद नहीं होते। पानी बाहर आएगा, तभी तो उड़ेगा।",
    "sfx": [
-    {
-     "name": "thud",
-     "word": "nahi"
-    },
-    {
-     "name": "tick",
-     "word": "baahar"
-    }
+    {"name": "thud", "word": "नहीं"},
+    {"name": "tick", "word": "बाहर"}
    ],
    "gap": 0.2
   },
   {
    "id": "b1",
-   "who": "guide",
    "scene": "barsaat",
-   "say": "और बरसात में हवा ख़ुद गीली है, पानी कम उड़ता है।",
-   "cap": "Aur barsaat mein hawa khud geeli hai, paani kam udta hai.",
+   "say": "और बरसात की हवा में पहले से नमी होती है, इसलिए पानी कम उड़ता है।",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "barsaat",
-     "gain": 0.4
-    },
-    {
-     "name": "bubble",
-     "word": "geeli",
-     "gain": 0.4,
-     "dur": 0.9
-    },
-    {
-     "name": "thud",
-     "word": "kam",
-     "gain": 0.4
-    }
+    {"name": "whoosh", "word": "बरसात", "gain": 0.4},
+    {"name": "bubble", "word": "नमी", "gain": 0.4, "dur": 0.9},
+    {"name": "thud", "word": "कम", "gain": 0.4}
    ],
    "gap": 0.14
   },
   {
    "id": "b2",
-   "who": "buddy",
    "scene": "barsaat",
-   "say": "मतलब मटका छुट्टी पर?",
-   "cap": "Matlab matka chhutti par?",
+   "say": "यानी मटके की लगभग छुट्टी!",
    "sfx": [
-    {
-     "name": "pop",
-     "word": "chhutti"
-    }
+    {"name": "pop", "word": "छुट्टी"}
    ],
    "gap": 0.18
   },
   {
    "id": "e1",
-   "who": "guide",
    "scene": "end",
-   "say": "लगभग! तो मटका खुली हवा में रख। थोड़ा पानी उड़ेगा, तभी बाकी ठंडा रहेगा।",
-   "cap": "Lagbhag! Toh matka khuli hawa mein rakh. Thoda paani udega, tabhi baaki thanda rahega.",
+   "say": "इसलिए मटका खुली हवा में रखिए। थोड़ा पानी उड़ेगा, तभी बाकी पानी ठंडा रहेगा।",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "khuli",
-     "dur": 0.8,
-     "gain": 0.45
-    },
-    {
-     "name": "hiss",
-     "word": "udega",
-     "gain": 0.3
-    },
-    {
-     "name": "ding",
-     "word": "thanda",
-     "gain": 0.45
-    }
+    {"name": "whoosh", "word": "खुली", "gain": 0.45, "dur": 0.8},
+    {"name": "hiss", "word": "उड़ेगा", "gain": 0.3},
+    {"name": "ding", "word": "ठंडा", "gain": 0.45}
    ],
    "gap": 0.16
   }

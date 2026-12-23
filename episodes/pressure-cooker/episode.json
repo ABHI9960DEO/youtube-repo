@@ -1,16 +1,18 @@
 {
  "slug": "pressure-cooker",
  "format": "short",
- "title": "Pressure cooker mein daal 3x jaldi kyun pakti hai? 🤯 #shorts",
- "description": "Gas wahi, daal wahi, phir bhi cooker mein khana itni jaldi kaise pak jaata hai? Asli khel pressure ka hai: pressure badhta hai toh paani 100° ke badle 120° tak garam ho paata hai. Aur Leh mein bilkul ulta hota hai!\n\nVoiceover: AI voice\n\n#science #hinglish #pressurecooker",
+ "title": "कुकर में दाल 3 गुना जल्दी क्यों पकती है? 🤯 #shorts",
+ "description": "आँच वही, दाल वही, फिर भी कुकर में खाना इतनी जल्दी कैसे पक जाता है? असली खेल दबाव का है: दबाव बढ़ने से पानी 100° के बजाय 120° तक गरम हो पाता है। और लेह में इसका ठीक उल्टा होता है!\n\n#विज्ञान #कुकर #science",
  "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
   "science in hindi",
-  "hinglish science",
+  "प्रेशर कुकर",
   "pressure cooker",
-  "how things work",
+  "क्वथनांक",
   "boiling point",
   "kitchen science",
-  "leh",
+  "लेह",
   "shorts"
  ],
  "sources": [
@@ -18,250 +20,150 @@
   "https://en.wikipedia.org/wiki/Pressure_cooking",
   "https://en.wikipedia.org/wiki/High-altitude_cooking"
  ],
- "speed": 1.2,
  "lines": [
   {
    "id": "h1",
-   "who": "buddy",
    "scene": "race",
-   "say": "गैस वही। दाल वही। फिर कुकर में दाल तीन गुना जल्दी क्यों पकती है?",
-   "cap": "Gas wahi. Daal wahi. Phir cooker mein daal teen guna jaldi kyun pakti hai?",
+   "say": "आँच वही, दाल वही। फिर कुकर में दाल तीन गुना जल्दी क्यों पकती है?",
    "sfx": [
-    {
-     "name": "pop",
-     "word": "wahi"
-    },
-    {
-     "name": "whoosh",
-     "word": "cooker"
-    },
-    {
-     "name": "thud",
-     "word": "teen"
-    }
+    {"name": "pop", "word": "वही"},
+    {"name": "whoosh", "word": "कुकर"},
+    {"name": "thud", "word": "तीन"}
    ],
    "gap": 0.2
   },
   {
    "id": "o1",
-   "who": "guide",
    "scene": "open",
-   "say": "देख, खुले बर्तन में पानी सौ डिग्री पर उबलता है।",
-   "cap": "Dekh, khule bartan mein paani 100 degree par ubalta hai.",
+   "say": "खुले बर्तन में पानी सौ डिग्री पर उबलता है।",
+   "cap": "खुले बर्तन में पानी 100 डिग्री पर उबलता है।",
    "sfx": [
-    {
-     "name": "bubble",
-     "word": "100",
-     "gain": 0.4
-    }
+    {"name": "bubble", "word": "100", "gain": 0.4}
    ],
    "gap": 0.14
   },
   {
    "id": "o2",
-   "who": "buddy",
    "scene": "open",
-   "say": "तो गैस तेज़ कर दूँ?",
-   "cap": "Toh gas tez kar doon?",
+   "say": "अब आँच बढ़ा दीजिए।",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "tez"
-    }
+    {"name": "whoosh", "word": "बढ़ा"}
    ],
    "gap": 0.14
   },
   {
    "id": "o3",
-   "who": "guide",
    "scene": "open",
-   "say": "कर ले! पानी सौ से ऊपर जाएगा ही नहीं। सारी एक्स्ट्रा गर्मी बस भाप बना देगी।",
-   "cap": "Kar le! Paani 100 se upar jaayega hi nahi. Saari extra garmi bas bhaap bana degi.",
+   "say": "फिर भी पानी सौ से ऊपर नहीं जाता। बाकी सारी गर्मी बस भाप बनाने में चली जाती है।",
+   "cap": "फिर भी पानी 100 से ऊपर नहीं जाता। बाकी सारी गर्मी बस भाप बनाने में चली जाती है।",
    "sfx": [
-    {
-     "name": "thud",
-     "word": "nahi"
-    },
-    {
-     "name": "hiss",
-     "word": "bhaap",
-     "gain": 0.35
-    }
+    {"name": "thud", "word": "नहीं"},
+    {"name": "hiss", "word": "भाप", "gain": 0.35}
    ],
    "gap": 0.22
   },
   {
    "id": "s1",
-   "who": "guide",
    "scene": "seal",
-   "say": "अब ढक्कन लॉक कर।",
-   "cap": "Ab dhakkan lock kar.",
+   "say": "अब ढक्कन बंद कीजिए।",
    "sfx": [
-    {
-     "name": "clank",
-     "word": "lock",
-     "gain": 0.9
-    }
+    {"name": "clank", "word": "बंद", "gain": 0.9}
    ],
    "gap": 0.14
   },
   {
    "id": "s2",
-   "who": "guide",
    "scene": "seal",
-   "say": "भाप अंदर फँस गई, और प्रेशर लगभग डबल!",
-   "cap": "Bhaap andar phans gayi, aur pressure lagbhag double!",
+   "say": "भाप अंदर फँस गई, और दबाव लगभग दोगुना हो गया।",
    "sfx": [
-    {
-     "name": "ding",
-     "word": "double",
-     "gain": 0.35
-    }
+    {"name": "ding", "word": "दोगुना", "gain": 0.35}
    ],
    "gap": 0.22
   },
   {
    "id": "p1",
-   "who": "guide",
    "scene": "push",
-   "say": "ये प्रेशर पानी के बुलबुले बनने ही नहीं देता।",
-   "cap": "Yeh pressure paani ke bulbule banne hi nahi deta.",
+   "say": "यह दबाव पानी के बुलबुले बनने ही नहीं देता।",
    "sfx": [
-    {
-     "name": "pop",
-     "word": "bulbule"
-    },
-    {
-     "name": "thud",
-     "word": "nahi"
-    }
+    {"name": "pop", "word": "बुलबुले"},
+    {"name": "thud", "word": "नहीं"}
    ],
    "gap": 0.14
   },
   {
    "id": "p2",
-   "who": "guide",
    "scene": "push",
-   "say": "तो पानी बिना उबले और गरम होता जाता है, एक_सौ_बीस डिग्री तक!",
-   "cap": "Toh paani bina uble aur garam hota jaata hai, 120 degree tak!",
+   "say": "इसलिए पानी बिना उबले और गरम होता जाता है, एक_सौ_बीस डिग्री तक!",
+   "cap": "इसलिए पानी बिना उबले और गरम होता जाता है, 120 डिग्री तक!",
    "sfx": [
-    {
-     "name": "ding",
-     "word": "120",
-     "gain": 0.4
-    }
+    {"name": "ding", "word": "120", "gain": 0.4}
    ],
    "gap": 0.22
   },
   {
    "id": "r1",
-   "who": "buddy",
    "scene": "result",
    "say": "बस बीस डिग्री से इतना फ़र्क?",
-   "cap": "Bas 20 degree se itna farak?",
+   "cap": "बस 20 डिग्री से इतना फ़र्क?",
    "sfx": [
-    {
-     "name": "pop",
-     "word": "20"
-    }
+    {"name": "pop", "word": "20"}
    ],
    "gap": 0.12
   },
   {
    "id": "r2",
-   "who": "guide",
    "scene": "result",
    "say": "हाँ! दाल लगभग तीन गुना जल्दी गल जाती है।",
-   "cap": "Haan! Daal lagbhag teen guna jaldi gal jaati hai.",
    "sfx": [
-    {
-     "name": "ding",
-     "word": "gal",
-     "gain": 0.5
-    }
+    {"name": "ding", "word": "गल", "gain": 0.5}
    ],
    "gap": 0.24
   },
   {
    "id": "w1",
-   "who": "buddy",
    "scene": "whistle",
-   "say": "और ये सीटी?",
-   "cap": "Aur yeh seeti?",
+   "say": "और यह सीटी क्यों बजती है?",
    "sfx": [
-    {
-     "name": "pop",
-     "word": "seeti"
-    }
+    {"name": "pop", "word": "सीटी"}
    ],
    "gap": 0.14
   },
   {
    "id": "w2",
-   "who": "guide",
    "scene": "whistle",
-   "say": "प्रेशर का कंट्रोलर! लिमिट पार हुई, तो वज़न उठता है, भाप निकलती है, और प्रेशर वापस कंट्रोल में।",
-   "cap": "Pressure ka controller! Limit paar hui, toh weight uthta hai, bhaap nikalti hai, aur pressure waapas control mein.",
+   "say": "यह दबाव को काबू में रखती है। सीमा पार होते ही वज़न उठता है, भाप निकलती है, और दबाव फिर घट जाता है।",
    "sfx": [
-    {
-     "name": "whistle",
-     "word": "uthta",
-     "gain": 0.42,
-     "dur": 2.2
-    }
+    {"name": "whistle", "word": "उठता", "gain": 0.42, "dur": 2.2}
    ],
    "gap": 0.24
   },
   {
    "id": "l1",
-   "who": "guide",
    "scene": "leh",
-   "say": "अब लेह चल। वहाँ हवा का प्रेशर कम है, तो पानी अट्ठासी डिग्री पर ही उबल जाता है।",
-   "cap": "Ab Leh chal. Wahan hawa ka pressure kam hai, toh paani 88 degree par hi ubal jaata hai.",
+   "say": "अब लेह चलिए। वहाँ हवा का दबाव कम है, इसलिए पानी अट्ठासी डिग्री पर ही उबल जाता है।",
+   "cap": "अब लेह चलिए। वहाँ हवा का दबाव कम है, इसलिए पानी 88 डिग्री पर ही उबल जाता है।",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "Leh"
-    },
-    {
-     "name": "bubble",
-     "word": "88",
-     "gain": 0.4
-    }
+    {"name": "whoosh", "word": "लेह"},
+    {"name": "bubble", "word": "88", "gain": 0.4}
    ],
    "gap": 0.14
   },
   {
    "id": "l2",
-   "who": "buddy",
    "scene": "leh",
-   "say": "मतलब चावल कच्चे?",
-   "cap": "Matlab chawal kachche?",
+   "say": "और चावल देर तक कच्चे रह जाते हैं।",
    "sfx": [
-    {
-     "name": "pop",
-     "word": "kachche"
-    }
+    {"name": "pop", "word": "कच्चे"}
    ],
    "gap": 0.16
   },
   {
    "id": "e1",
-   "who": "guide",
    "scene": "end",
-   "say": "हाँ, देर तक। इसलिए पहाड़ों में कुकर शौक नहीं, ज़रूरत है।",
-   "cap": "Haan, der tak. Isliye pahadon mein cooker shauk nahi, zaroorat hai.",
+   "say": "इसीलिए पहाड़ों में कुकर शौक नहीं, ज़रूरत है।",
    "sfx": [
-    {
-     "name": "thud",
-     "word": "zaroorat"
-    },
-    {
-     "name": "whistle",
-     "word": "hai",
-     "gain": 0.3,
-     "dur": 0.9
-    }
+    {"name": "thud", "word": "ज़रूरत"},
+    {"name": "whistle", "word": "है", "gain": 0.3, "dur": 0.9}
    ],
    "gap": 0.16
   }
