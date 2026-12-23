@@ -4,19 +4,19 @@
 
 Cost: nothing. GitHub runs it free because this repo is public, and YouTube allows 100 API uploads a day.
 
-## Set up once (about 15 minutes)
+## Set up once (about 10 minutes)
 
-Use the Google account that **owns the YouTube channel** for steps 1 to 3.
+On your own computer, with Python 3 installed, download `tools/login.py` and run it:
 
-1. **Make the app.** Open https://console.cloud.google.com/auth/overview/personal, choose application type **Desktop app**, accept the terms, press Continue, then **Download JSON**. Google shows the secret only once.
-2. **Switch on YouTube.** In the same project open https://console.cloud.google.com/apis/library/youtube.googleapis.com and press **Enable**.
-3. **Log in.** On your own computer run `python tools/login.py path/to/client_secret.json`. The browser opens; pick the channel and tick both YouTube boxes. Three values are printed.
-4. **Save them in GitHub.** Repo > Settings > Secrets and variables > Actions > New repository secret. Add `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and `YT_REFRESH_TOKEN`. Then delete the JSON file.
-5. **Test.** Repo > Actions > Upload to YouTube > Run workflow, with "Only test" ticked. A green tick means the login works. Nothing is uploaded.
+    python login.py
 
-The three values are keys to your channel. Put them only in GitHub secrets: not in a chat, not in a file in this repo.
+It opens each page and waits for you: make the Google login (type **Desktop app**, then Download JSON), press **Enable** for the YouTube API, log in with the account that owns the channel and tick both boxes, and paste three keys into GitHub secrets. It checks that the login is for the right channel, and it never shows the keys.
 
-If step 3 says the login is not allowed because the channel is a Brand Account, make a normal project instead: https://console.cloud.google.com/auth/overview, audience **External**, then **Publish app** (in "Testing" the login stops working after 7 days), and a Desktop app client.
+Then test: Repo > Actions > Upload to YouTube > Run workflow, with "Only test" ticked. A green tick means the login works. Nothing is uploaded.
+
+The keys open your channel. Put them only in GitHub secrets: not in a chat, not in a file in this repo.
+
+If Google says the login is not allowed because the channel is a Brand Account, make a normal project instead: https://console.cloud.google.com/auth/overview, audience **External**, then **Publish app** (in "Testing" the login stops working after 7 days), and a Desktop app client.
 
 ## Use
 
@@ -35,4 +35,4 @@ A few minutes later `git pull` brings `result.json` (link, channel, privacy) or 
 
 If the connection drops it asks YouTube how much arrived and carries on, so one upload never becomes two videos.
 
-Test without internet: `python tools/test_upload.py`
+Test without internet: `python tools/test_upload.py` and `python tools/test_login.py`
