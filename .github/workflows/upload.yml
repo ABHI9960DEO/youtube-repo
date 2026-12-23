@@ -1,0 +1,42 @@
+# Our own free "Zapier": when an episode's publish.json lands on main, upload that video to YouTube.
+name: Upload to YouTube
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/*/publish.json"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only test the login and the checks, upload nothing
+        type: boolean
+        default: true
+permissions:
+  contents: write            # only to save result.json next to the episode
+concurrency:
+  group: youtube-upload      # one at a time, so a video can never be sent by two runs together
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python3 tools/upload.py $DRY
+      - name: Save the result
+        if: always()
+        run: |
+          git config user.name "youtube-upload"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A episodes
+          git diff --cached --quiet && exit 0
+          git commit -m "Upload result"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase; done
+          exit 1
