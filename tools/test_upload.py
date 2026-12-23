@@ -69,7 +69,7 @@ class Upload(unittest.TestCase):
         base = f"http://127.0.0.1:{self.srv.server_port}"
         self.tmp = tempfile.TemporaryDirectory(); self.root = Path(self.tmp.name)
         os.environ.update(REPO_DIR=str(self.root), YT_API=base, YT_TOKEN_URL=base + "/token", VIDEO_HOST=base, YT_CHUNK=str(256 * 1024), YT_WAIT="0",
-                          YT_CLIENT_ID="i", YT_CLIENT_SECRET="s", YT_REFRESH_TOKEN="good")
+                          YT_CLIENT_ID="i", YT_CLIENT_SECRET="s", YT_REFRESH_TOKEN="good", YT_KEYS="")
         (self.root / "channel.json").write_text(json.dumps({"channel": "@me", "channel_id": CH, "auto_public_from": "2999-01-01"}))
         self.ep = self.root / "episodes/matka"; self.ep.mkdir(parents=True)
         self.req = dict(title="Matka 🏺", description="हिंदी", tags=["a"], video_url=base + "/video.mp4", sha256=hashlib.sha256(MP4).hexdigest(), privacy_status="private")
@@ -141,6 +141,14 @@ class Upload(unittest.TestCase):
     def test_expired_login(self):
         os.environ["YT_REFRESH_TOKEN"] = "old"
         code, _, err = self.run_it(); self.assertEqual((code, self.s["sessions"]), (1, 0)); self.assertIn("login.py", err); self.assertNotIn("old", err)
+
+    def test_one_secret_with_all_keys(self):
+        for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"): os.environ[k] = ""
+        code, _, err = self.run_it(); self.assertEqual(code, 1); self.assertIn("not in GitHub yet", err)
+        os.environ["YT_KEYS"] = "only-the-client-id.apps.googleusercontent.com"
+        code, _, err = self.run_it(); self.assertEqual((code, self.s["sessions"]), (1, 0)); self.assertIn("does not hold", err); self.assertNotIn("only-the", err)
+        os.environ["YT_KEYS"] = json.dumps(dict(client_id="i", client_secret="s", refresh_token="good")) + "\n"
+        self.assertEqual(self.run_it()[0], 0); self.assertEqual(len(self.s["videos"]), 1)
 
     def test_dry_run_uploads_nothing(self):
         code, res, _ = self.run_it("--dry-run"); self.assertEqual((code, res, self.s["sessions"]), (0, None, 0))

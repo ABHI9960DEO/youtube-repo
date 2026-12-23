@@ -10,7 +10,7 @@ On your own computer, with Python 3 installed, download `tools/login.py` and run
 
     python login.py
 
-It opens each page and waits for you: make the Google login (type **Desktop app**, then Download JSON), press **Enable** for the YouTube API, log in with the account that owns the channel and tick both boxes, and paste three keys into GitHub secrets. It checks that the login is for the right channel, and it never shows the keys.
+It opens each page and waits for you: make the Google login (type **Desktop app**, then Download JSON), log in with the account that owns the channel and tick both boxes, press **Enable** for the YouTube API if it asks, and paste the keys once into a GitHub secret called `YT_KEYS`. It checks that the login is for the right channel, and it never shows the keys.
 
 Then test: Repo > Actions > Upload to YouTube > Run workflow, with "Only test" ticked. A green tick means the login works. Nothing is uploaded.
 

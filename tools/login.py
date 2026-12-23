@@ -2,7 +2,7 @@
 """One-time YouTube setup. Run it on your own computer:  python login.py
 
 It opens each page for you, waits while you click, checks that the login really is for your channel, and
-helps you save the three keys as GitHub secrets. The keys are never shown on screen or sent anywhere else.
+copies the keys so you can paste them once into a GitHub secret. They are never shown on screen or sent anywhere else.
 (python login.py path/to/client_secret.json uses that file instead of looking in Downloads.)
 """
 import base64, hashlib, http.server, json, secrets, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, webbrowser
@@ -14,7 +14,7 @@ CONSOLE, DOWNLOADS = "https://console.cloud.google.com", Path.home() / "Download
 
 
 def step(n, title):
-    print(f"\n--- Step {n} of 4: {title} ---")
+    print(f"\n--- Step {n} of 3: {title} ---")
 
 
 def show(url):
@@ -85,7 +85,7 @@ def ask_google(c):
     return r
 
 
-def check_channel(token):
+def check_channel(token, project):
     """Stops here, not days later, if the API is off or it is another channel."""
     req = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=id,snippet&mine=true", headers={"Authorization": "Bearer " + token})
     while True:
@@ -96,6 +96,7 @@ def check_channel(token):
             msg = e.read().decode()
             if e.code != 403 or ("has not been used" not in msg and "disabled" not in msg):
                 raise SystemExit(f"YouTube refused: {msg}")
+            show(f"{CONSOLE}/apis/library/youtube.googleapis.com?" + urllib.parse.urlencode({"project": project}))
             input("The YouTube API is not switched on yet. Press Enable on that page, wait a minute, then press Enter here: ")
     if CHANNEL not in [i["id"] for i in items]:
         raise SystemExit(f"This login is for {[i['snippet']['title'] for i in items] or 'an account with no channel'}, not your channel. Run me again and pick the other account.")
@@ -112,19 +113,22 @@ def copy(text):
 
 def save(keys):
     if shutil.which("gh") and subprocess.run(["gh", "auth", "status"], capture_output=True).returncode == 0:
-        if all(subprocess.run(["gh", "secret", "set", k, "-R", REPO], input=v.encode(), capture_output=True).returncode == 0 for k, v in keys.items()):
-            return print("Saved all three with the GitHub app on this computer.")
-    print("Each key is copied for you; you only paste it. Do this three times:")
-    for i, (k, v) in enumerate(keys.items(), 1):
-        copy(v)
-        show(f"https://github.com/{REPO}/settings/secrets/actions/new")
-        print(f"\n  {i} of 3   Name:   {k}      (type it exactly)\n           Secret: press Ctrl+V   (Cmd+V on a Mac)\n           then 'Add secret'")
-        input("  Done? Press Enter here: ")
+        if subprocess.run(["gh", "secret", "set", "YT_KEYS", "-R", REPO], input=keys.encode(), capture_output=True).returncode == 0:
+            return print("Saved with the GitHub app on this computer.")
+    copy(keys)
+    show(f"https://github.com/{REPO}/settings/secrets/actions")
+    print("""
+  The keys are copied. Do not copy anything else now. On the GitHub page:
+    1. Click the PENCIL next to YT_NAME (or YT_KEYS).
+       If neither is there: 'New repository secret', and type the name YT_KEYS
+    2. Click in the big Secret box and press Ctrl+V   (Cmd+V on a Mac)
+    3. Click the green button""")
+    input("  Done? Press Enter here: ")
     copy(" ")
 
 
 def main():
-    step(1, "make the Google login")
+    step(1, "find the Google login file")
     if len(sys.argv) > 1:
         f = Path(sys.argv[1]); c = read_client(f)
         if not c:
@@ -132,17 +136,14 @@ def main():
     else:
         c, f = find_client()
     print(f"Found {f.name}")
-    step(2, "switch on YouTube")
-    show(f"{CONSOLE}/apis/library/youtube.googleapis.com?" + urllib.parse.urlencode({"project": c.get("project_id", "")}))
-    input("Press Enable there (skip if it says Manage), then press Enter here: ")
-    step(3, "log in")
-    print("Pick the same Google account and tick BOTH YouTube boxes.")
-    r = ask_google(c); check_channel(r["access_token"])
-    step(4, "save the keys in GitHub")
-    save({"YT_CLIENT_ID": c["client_id"], "YT_CLIENT_SECRET": c["client_secret"], "YT_REFRESH_TOKEN": r["refresh_token"]})
+    step(2, "sign in to YouTube")
+    print("Pick the Google account that owns the channel and tick BOTH YouTube boxes.")
+    r = ask_google(c); check_channel(r["access_token"], c.get("project_id", ""))
+    step(3, "save the keys in GitHub")
+    save(json.dumps({"client_id": c["client_id"], "client_secret": c["client_secret"], "refresh_token": r["refresh_token"]}))
     if input(f"\nDelete {f.name} now? It holds a key and is not needed any more (y/n): ").strip().lower() == "y":
         f.unlink(); print("Deleted.")
-    print("\nAll set. Go back to Claude and say: keys are saved")
+    print("\nAll set. Go back to Claude and say: done")
 
 
 if __name__ == "__main__":

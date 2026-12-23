@@ -53,8 +53,8 @@ class Login(unittest.TestCase):
 
     def test_all_steps(self):
         self.json.write_text(json.dumps(GOOD))
-        self.assertEqual(self.run_it(), "ok"); self.assertEqual(self.copied, ["CID", "CSECRET", "RTOKEN", " "])
-        self.assertIn("project=personal-mode-app", self.opened[0]); self.assertFalse(self.json.exists())
+        self.assertEqual(self.run_it(), "ok"); self.assertEqual(self.copied[1:], [" "]); self.assertFalse(self.json.exists())
+        self.assertEqual(json.loads(self.copied[0]), {"client_id": "CID", "client_secret": "CSECRET", "refresh_token": "RTOKEN"})
 
     def test_waits_for_the_download(self):
         self.late = True; self.assertEqual(self.run_it(), "ok"); self.assertIn("auth/overview/personal", self.opened[0])
@@ -62,6 +62,7 @@ class Login(unittest.TestCase):
     def test_api_switched_on_late(self):
         self.json.write_text(json.dumps(GOOD)); self.api_off = 2
         self.assertEqual(self.run_it(), "ok"); self.assertEqual(sum("not switched on" in a for a in self.asked), 2)
+        self.assertIn("project=personal-mode-app", self.opened[1])
 
     def test_stops_with_a_reason(self):
         self.json.write_text(json.dumps(GOOD))

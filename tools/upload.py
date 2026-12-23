@@ -4,8 +4,8 @@
   python tools/upload.py              upload every episode that has publish.json but no result.json
   python tools/upload.py --dry-run    sign in and run every check, upload nothing
 
-GitHub runs this (.github/workflows/upload.yml). It needs three secrets as environment variables:
-YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (see tools/README.md).
+GitHub runs this (.github/workflows/upload.yml). The login comes from one secret, YT_KEYS, made by tools/login.py
+(or from three: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN).
 
 It refuses to upload when: the login belongs to another channel, a video with the same title is already
 there, the MP4 is not the one that was checked, or the video would go public before auto_public_from.
@@ -54,15 +54,29 @@ def why(body):
         return body.decode("utf-8", "replace")[:300]
 
 
+def keys():
+    names = ("client_id", "client_secret", "refresh_token")
+    k = {n: os.environ.get("YT_" + n.upper(), "").strip() for n in names}
+    one = os.environ.get("YT_KEYS", "").strip()
+    if not all(k.values()):
+        if not one:
+            raise Stop("the YouTube keys are not in GitHub yet. Run tools/login.py (see tools/README.md)")
+        try:
+            d = json.loads(one)
+            k = {n: d[n] for n in names}
+        except (ValueError, KeyError, TypeError):
+            raise Stop("the YouTube secret in GitHub does not hold the keys. Run tools/login.py again and paste what it copies") from None
+    if os.environ.get("GITHUB_ACTIONS"):
+        for v in k.values():
+            print(f"::add-mask::{v}")                         # GitHub then hides the value in every log line
+    return k
+
+
 def sign_in():
-    miss = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
-    if miss:
-        raise Stop(f"missing GitHub secret: {', '.join(miss)}. See tools/README.md")
-    form = {"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-            "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}
+    form = {**keys(), "grant_type": "refresh_token"}
     st, _, b = http("POST", TOKEN_URL, {"Content-Type": "application/x-www-form-urlencoded"}, urllib.parse.urlencode(form).encode())
     if st != 200:
-        raise Stop(f"Google sign-in failed ({st}: {why(b)}). Run tools/login.py again and update the YT_REFRESH_TOKEN secret")
+        raise Stop(f"Google sign-in failed ({st}: {why(b)}). Run tools/login.py again and paste the new keys")
     return {"Authorization": "Bearer " + json.loads(b)["access_token"]}
 
 
