@@ -1,17 +1,19 @@
 {
  "slug": "rocket-aag",
  "format": "short",
- "title": "Bina hawa ke space mein rocket ki aag kaise jalti hai? 🚀 #shorts",
- "description": "Space mein na hawa, na oxygen. Phir bhi rocket ka engine jalta hai, kyunki rocket apni oxygen tank mein bhar ke saath le jaata hai. (Solid rockets mein oxygen dene wala chemical fuel mein hi mila hota hai.)\n\nVoiceover: AI voice\n\n#science #hinglish #rocket",
+ "title": "बिना हवा के अंतरिक्ष में रॉकेट की आग कैसे जलती है? 🚀 #shorts",
+ "description": "अंतरिक्ष में न हवा है, न ऑक्सीजन। फिर भी रॉकेट का इंजन जलता है, क्योंकि रॉकेट अपनी ऑक्सीजन टंकी में भरकर साथ ले जाता है। (ठोस ईंधन वाले रॉकेट में ऑक्सीजन देने वाला रसायन ईंधन में ही मिला होता है।)\n\n#विज्ञान #रॉकेट #science",
  "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
   "science in hindi",
-  "hinglish science",
+  "रॉकेट",
   "rocket",
+  "अंतरिक्ष",
   "space",
   "liquid oxygen",
   "rocket engine",
   "how rockets work",
-  "cryogenic engine",
   "shorts"
  ],
  "sources": [
@@ -23,293 +25,139 @@
   "https://science.nasa.gov/blogs/oco-2/2014/07/01/lox-loading-begins-2",
   "https://www.l3harris.com/sites/default/files/2023-10/AR-LHX_RS25_Car_Infographic_APPROVED_r3.pdf"
  ],
- "speed": 1.2,
  "lines": [
   {
    "id": "h1",
-   "who": "buddy",
    "scene": "diya",
-   "say": "बिना हवा के दीया बुझ जाता है। फिर स्पेस में रॉकेट की आग कैसे जलती है?",
-   "cap": "Bina hawa ke diya bujh jaata hai. Phir space mein rocket ki aag kaise jalti hai?",
+   "say": "बिना हवा के दीया बुझ जाता है। फिर अंतरिक्ष में रॉकेट की आग कैसे जलती है?",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "hawa",
-     "gain": 0.4
-    },
-    {
-     "name": "hiss",
-     "word": "bujh",
-     "gain": 0.35
-    },
-    {
-     "name": "thud",
-     "word": "space"
-    },
-    {
-     "name": "whoosh",
-     "word": "rocket",
-     "dur": 1.2,
-     "gain": 0.6
-    }
+    {"name": "whoosh", "word": "हवा", "gain": 0.4},
+    {"name": "hiss", "word": "बुझ", "gain": 0.35},
+    {"name": "thud", "word": "अंतरिक्ष"},
+    {"name": "whoosh", "word": "रॉकेट", "gain": 0.6, "dur": 1.2}
    ],
    "gap": 0.2
   },
   {
    "id": "g1",
-   "who": "guide",
    "scene": "oxygen",
    "say": "आग को हवा नहीं, ऑक्सीजन चाहिए।",
-   "cap": "Aag ko hawa nahi, oxygen chahiye.",
    "sfx": [
-    {
-     "name": "thud",
-     "word": "nahi",
-     "gain": 0.4
-    },
-    {
-     "name": "ding",
-     "word": "oxygen",
-     "gain": 0.4
-    }
+    {"name": "thud", "word": "नहीं", "gain": 0.4},
+    {"name": "ding", "word": "ऑक्सीजन", "gain": 0.4}
    ],
    "gap": 0.14
   },
   {
    "id": "b1",
-   "who": "buddy",
    "scene": "oxygen",
-   "say": "पर वहाँ ऑक्सीजन भी नहीं!",
-   "cap": "Par wahan oxygen bhi nahi!",
+   "say": "पर वहाँ तो ऑक्सीजन भी नहीं है!",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "oxygen",
-     "gain": 0.4
-    },
-    {
-     "name": "pop",
-     "word": "nahi"
-    }
+    {"name": "whoosh", "word": "ऑक्सीजन", "gain": 0.4},
+    {"name": "pop", "word": "नहीं"}
    ],
    "gap": 0.18
   },
   {
    "id": "g2",
-   "who": "guide",
    "scene": "saath",
-   "say": "इसलिए रॉकेट अपनी ऑक्सीजन साथ ले जाता है!",
-   "cap": "Isliye rocket apni oxygen saath le jaata hai!",
+   "say": "इसलिए रॉकेट अपनी ऑक्सीजन साथ लेकर जाता है!",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "rocket",
-     "dur": 0.8,
-     "gain": 0.45
-    },
-    {
-     "name": "clank",
-     "word": "saath",
-     "gain": 0.5
-    }
+    {"name": "whoosh", "word": "रॉकेट", "gain": 0.45, "dur": 0.8},
+    {"name": "clank", "word": "साथ", "gain": 0.5}
    ],
    "gap": 0.18
   },
   {
    "id": "g3",
-   "who": "guide",
    "scene": "tanks",
-   "say": "एक टैंक में फ्यूल, दूसरे में ऑक्सीजन, इतनी ठंडी कि लिक्विड बन गई।",
-   "cap": "Ek tank mein fuel, doosre mein oxygen, itni thandi ki liquid ban gayi.",
+   "say": "एक टंकी में ईंधन होता है, और दूसरी में ऑक्सीजन, इतनी ठंडी कि वह तरल बन जाती है।",
    "sfx": [
-    {
-     "name": "bubble",
-     "word": "fuel",
-     "gain": 0.35,
-     "dur": 0.6
-    },
-    {
-     "name": "bubble",
-     "word": "oxygen",
-     "gain": 0.35,
-     "dur": 0.6
-    },
-    {
-     "name": "hiss",
-     "word": "thandi",
-     "gain": 0.35
-    }
+    {"name": "bubble", "word": "ईंधन", "gain": 0.35, "dur": 0.6},
+    {"name": "bubble", "word": "ऑक्सीजन", "gain": 0.35, "dur": 0.6},
+    {"name": "hiss", "word": "ठंडी", "gain": 0.35}
    ],
    "gap": 0.14
   },
   {
    "id": "b2",
-   "who": "buddy",
    "scene": "tanks",
-   "say": "ठंडी चीज़ से आग?",
-   "cap": "Thandi cheez se aag?",
+   "say": "इतनी ठंडी चीज़ से आग कैसे लगेगी?",
    "sfx": [
-    {
-     "name": "pop",
-     "word": "aag"
-    }
+    {"name": "pop", "word": "आग"}
    ],
    "gap": 0.18
   },
   {
    "id": "g4",
-   "who": "guide",
    "scene": "engine",
-   "say": "इंजन में दोनों मिलते हैं, और आग तीन हज़ार डिग्री पार!",
-   "cap": "Engine mein dono milte hain, aur aag teen hazaar degree paar!",
+   "say": "इंजन में दोनों मिलते हैं, और आग तीन हज़ार डिग्री से ज़्यादा गरम हो जाती है!",
    "sfx": [
-    {
-     "name": "hiss",
-     "word": "dono",
-     "gain": 0.35
-    },
-    {
-     "name": "clank",
-     "word": "milte",
-     "gain": 0.35
-    },
-    {
-     "name": "thud",
-     "word": "aag",
-     "gain": 0.8
-    },
-    {
-     "name": "whoosh",
-     "word": "teen",
-     "dur": 1.4,
-     "gain": 0.7
-    }
+    {"name": "hiss", "word": "दोनों", "gain": 0.35},
+    {"name": "clank", "word": "मिलते", "gain": 0.35},
+    {"name": "thud", "word": "आग", "gain": 0.8},
+    {"name": "whoosh", "word": "तीन", "gain": 0.7, "dur": 1.4}
    ],
    "gap": 0.2
   },
   {
    "id": "g5",
-   "who": "guide",
    "scene": "taraazu",
-   "say": "ट्विस्ट सुन! रॉकेट में अक्सर फ्यूल से ज़्यादा वज़न ऑक्सीजन का होता है।",
-   "cap": "Twist sun! Rocket mein aksar fuel se zyada wazan oxygen ka hota hai.",
+   "say": "एक मज़ेदार बात सुनिए! रॉकेट में अक्सर ईंधन से ज़्यादा वज़न ऑक्सीजन का होता है।",
    "sfx": [
-    {
-     "name": "ding",
-     "word": "twist",
-     "gain": 0.4
-    },
-    {
-     "name": "tick",
-     "word": "fuel"
-    },
-    {
-     "name": "thud",
-     "word": "oxygen",
-     "gain": 0.8
-    }
+    {"name": "ding", "word": "मज़ेदार", "gain": 0.4},
+    {"name": "tick", "word": "ईंधन"},
+    {"name": "thud", "word": "ऑक्सीजन", "gain": 0.8}
    ],
    "gap": 0.18
   },
   {
    "id": "b3",
-   "who": "buddy",
    "scene": "plane",
-   "say": "तो प्लेन स्पेस क्यों नहीं जाता?",
-   "cap": "Toh plane space kyun nahi jaata?",
+   "say": "तो हवाई जहाज़ अंतरिक्ष में क्यों नहीं जाता?",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "plane",
-     "dur": 0.8,
-     "gain": 0.45
-    }
+    {"name": "whoosh", "word": "जहाज़", "gain": 0.45, "dur": 0.8}
    ],
    "gap": 0.14
   },
   {
    "id": "g6",
-   "who": "guide",
    "scene": "plane",
-   "say": "वो ऑक्सीजन हवा से लेता है। हवा ख़त्म, इंजन बंद।",
-   "cap": "Woh oxygen hawa se leta hai. Hawa khatam, engine band.",
+   "say": "क्योंकि वह ऑक्सीजन हवा से लेता है। हवा ख़त्म, तो इंजन बंद।",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "leta",
-     "gain": 0.4
-    },
-    {
-     "name": "hiss",
-     "word": "khatam",
-     "gain": 0.3
-    },
-    {
-     "name": "thud",
-     "word": "band"
-    }
+    {"name": "whoosh", "word": "लेता", "gain": 0.4},
+    {"name": "hiss", "word": "ख़त्म", "gain": 0.3},
+    {"name": "thud", "word": "बंद"}
    ],
    "gap": 0.18
   },
   {
    "id": "b4",
-   "who": "buddy",
    "scene": "dhakka",
-   "say": "और रॉकेट धक्का किसको देता है?",
-   "cap": "Aur rocket dhakka kisko deta hai?",
+   "say": "पर अंतरिक्ष में रॉकेट धक्का किसे देता है?",
    "sfx": [
-    {
-     "name": "pop",
-     "word": "kisko"
-    }
+    {"name": "pop", "word": "किसे"}
    ],
    "gap": 0.14
   },
   {
    "id": "g7",
-   "who": "guide",
    "scene": "dhakka",
-   "say": "अपनी ही गैस को। गैस पीछे, रॉकेट आगे!",
-   "cap": "Apni hi gas ko. Gas peeche, rocket aage!",
+   "say": "अपनी ही गैस को! गैस पीछे जाती है, और रॉकेट आगे बढ़ता है।",
    "sfx": [
-    {
-     "name": "hiss",
-     "word": "peeche",
-     "gain": 0.45
-    },
-    {
-     "name": "whoosh",
-     "word": "aage",
-     "gain": 0.6,
-     "dur": 0.7
-    }
+    {"name": "hiss", "word": "पीछे", "gain": 0.45},
+    {"name": "whoosh", "word": "आगे", "gain": 0.6, "dur": 0.7}
    ],
    "gap": 0.2
   },
   {
    "id": "e1",
-   "who": "guide",
    "scene": "end",
-   "say": "प्लेन हवा से साँस लेता है, रॉकेट अपनी साँस साथ ले जाता है।",
-   "cap": "Plane hawa se saans leta hai, rocket apni saans saath le jaata hai.",
+   "say": "हवाई जहाज़ हवा से साँस लेता है, और रॉकेट अपनी साँस साथ लेकर चलता है।",
    "sfx": [
-    {
-     "name": "whoosh",
-     "word": "hawa",
-     "gain": 0.4,
-     "dur": 0.7
-    },
-    {
-     "name": "whoosh",
-     "word": "rocket",
-     "gain": 0.55,
-     "dur": 1.0
-    },
-    {
-     "name": "ding",
-     "word": "saath",
-     "gain": 0.45
-    }
+    {"name": "whoosh", "word": "हवा", "gain": 0.4, "dur": 0.7},
+    {"name": "whoosh", "word": "रॉकेट", "gain": 0.55, "dur": 1.0},
+    {"name": "ding", "word": "साथ", "gain": 0.45}
    ],
    "gap": 0.16
   }
