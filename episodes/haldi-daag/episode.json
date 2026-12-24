@@ -1,0 +1,143 @@
+{
+ "slug": "haldi-daag",
+ "format": "short",
+ "title": "हल्दी का पीला दाग साबुन से लाल क्यों हो जाता है? 🧼 #shorts",
+ "description": "साबुन लगाते ही हल्दी का पीला दाग लाल हो जाता है, और नींबू लगाते ही फिर पीला! वजह है हल्दी का रंग करक्यूमिन, जो साबुन जैसी क्षारीय चीज़ों में लाल और खट्टी चीज़ों में पीला दिखता है।\n\n#विज्ञान #हल्दी #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "हल्दी का दाग",
+  "हल्दी",
+  "turmeric stain",
+  "haldi ka daag",
+  "curcumin",
+  "natural indicator",
+  "acid base indicator",
+  "kitchen science",
+  "shorts"
+ ],
+ "sources": [
+  "https://ncert.nic.in/textbook/pdf/gecu102.pdf",
+  "https://www.acs.org/content/dam/acsorg/education/outreach/kidszone/turmeric-twist.pdf",
+  "https://pubs.rsc.org/en/content/articlehtml/2025/cp/d5cp02049b",
+  "https://www.compoundchem.com/2016/11/30/turmeric/",
+  "https://chicagoacs.org/articles/205",
+  "https://www.mcgill.ca/oss/article/student-contributors-did-you-know-general-science/seeing-turmeric-new-light",
+  "https://soranews24.com/2014/08/16/cant-get-curry-in-your-belly-without-getting-it-on-your-clothes-kill-the-stain-with-the-sun/amp/"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "daag",
+   "say": "कपड़े पर हल्दी का पीला दाग था। साबुन लगाते ही वह लाल क्यों हो गया?",
+   "sfx": [
+    {"name": "pop", "word": "पीला"},
+    {"name": "whoosh", "word": "साबुन", "gain": 0.6},
+    {"name": "bubble", "word": "लगाते", "gain": 0.35, "dur": 0.8},
+    {"name": "thud", "word": "लाल"}
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "q1",
+   "scene": "andar",
+   "say": "क्या यह लाल रंग साबुन से आया? नहीं, यह हल्दी का कमाल है।",
+   "sfx": [
+    {"name": "whoosh", "word": "साबुन", "gain": 0.4},
+    {"name": "thud", "word": "नहीं"},
+    {"name": "ding", "word": "हल्दी", "gain": 0.4}
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "k1",
+   "scene": "ganth",
+   "say": "हल्दी में एक पीला रंग होता है, जिसका नाम है करक्यूमिन।",
+   "sfx": [
+    {"name": "tick", "word": "हल्दी"},
+    {"name": "whoosh", "word": "पीला", "gain": 0.4},
+    {"name": "ding", "word": "करक्यूमिन", "gain": 0.4}
+   ],
+   "gap": 0.18
+  },
+  {
+   "id": "k2",
+   "scene": "katori",
+   "say": "खट्टी चीज़ में यह पीला रहता है, पर साबुन में लाल हो जाता है।",
+   "sfx": [
+    {"name": "bubble", "word": "खट्टी", "gain": 0.35, "dur": 0.6},
+    {"name": "bubble", "word": "साबुन", "gain": 0.35, "dur": 0.6},
+    {"name": "thud", "word": "लाल", "gain": 0.7}
+   ],
+   "gap": 0.22
+  },
+  {
+   "id": "m1",
+   "scene": "kheench",
+   "say": "साबुन इसके कणों से हाइड्रोजन का एक छोटा टुकड़ा खींच लेता है।",
+   "sfx": [
+    {"name": "whoosh", "word": "साबुन", "gain": 0.4},
+    {"name": "tick", "word": "हाइड्रोजन"},
+    {"name": "pop", "word": "खींच"}
+   ],
+   "gap": 0.18
+  },
+  {
+   "id": "m2",
+   "scene": "roshni",
+   "say": "फिर ये कण रोशनी को अलग ढंग से सोखते हैं, और हमें लाल दिखते हैं।",
+   "sfx": [
+    {"name": "whoosh", "word": "रोशनी", "gain": 0.5},
+    {"name": "tick", "word": "सोखते"},
+    {"name": "ding", "word": "लाल", "gain": 0.45}
+   ],
+   "gap": 0.22
+  },
+  {
+   "id": "n1",
+   "scene": "nimbu",
+   "say": "अब इस पर नींबू निचोड़िए। खटास मिलते ही दाग फिर पीला हो जाता है!",
+   "sfx": [
+    {"name": "pop", "word": "नींबू"},
+    {"name": "bubble", "word": "निचोड़िए", "gain": 0.4, "dur": 0.8},
+    {"name": "ding", "word": "पीला", "gain": 0.45}
+   ],
+   "gap": 0.22
+  },
+  {
+   "id": "j1",
+   "scene": "jaanch",
+   "say": "स्कूल में भी इसी से जाँच होती है। हल्दी लगा काग़ज़ साबुन जैसी चीज़ छूते ही लाल हो जाता है।",
+   "sfx": [
+    {"name": "tick", "word": "जाँच"},
+    {"name": "whoosh", "word": "काग़ज़", "gain": 0.4},
+    {"name": "bubble", "word": "छूते", "gain": 0.35, "dur": 0.6},
+    {"name": "thud", "word": "लाल", "gain": 0.6}
+   ],
+   "gap": 0.24
+  },
+  {
+   "id": "d1",
+   "scene": "dhoop",
+   "say": "तो दाग जाएगा कैसे? धोकर धूप में सुखाइए। धूप इस रंग को धीरे धीरे तोड़ देती है।",
+   "sfx": [
+    {"name": "pop", "word": "कैसे"},
+    {"name": "whoosh", "word": "सुखाइए", "gain": 0.45, "dur": 0.8},
+    {"name": "tick", "word": "तोड़"}
+   ],
+   "gap": 0.22
+  },
+  {
+   "id": "e1",
+   "scene": "end",
+   "say": "यानी लाल दाग बिगड़ा नहीं है। हल्दी बस बता रही है कि यहाँ साबुन है।",
+   "sfx": [
+    {"name": "thud", "word": "नहीं", "gain": 0.5},
+    {"name": "pop", "word": "बता"},
+    {"name": "ding", "word": "साबुन", "gain": 0.45}
+   ],
+   "gap": 0.16
+  }
+ ]
+}
