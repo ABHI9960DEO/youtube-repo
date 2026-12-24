@@ -49,14 +49,17 @@ Then look at frames from the finished file, and compare every number on screen a
 
 ## 6. Hand over
 - Title, description and tags are in `out/upload.json`; the cover is `out/cover.jpg`.
-- **Put the MP4 online:** commit only `video.mp4` to a fresh orphan branch `outbox` and force-push it, so old videos do not pile up. The link is
-  `https://raw.githubusercontent.com/ABHI9960DEO/youtube-repo/<commit sha>/video.mp4` (use the commit sha, not the branch name, so the uploader cannot get a cached older video). Open the link once and compare the size with the local file.
-- **Upload with Zapier:** app `YouTubeV4CLIAPI`, action `upload_video` (`execute_zapier_write_action`; call `inspect_zapier_actions` first; always pass `connection_id` = `channel.json` -> `zapier_connection_id`, because two other saved connections belong to a Google account with no channel). Send `title`, `description`, `tags`, `video` = the link, `category_id` = `27`, `made_for_kids` = false, `notify_subscribers` = false while private, `default_language` = `hi`, `default_audio_language` = `hi`, and `privacy_status`:
-  `private` until the date in `channel.json` -> `auto_public_from`; while that is `null`, always `private`. From that date, `public`.
+- **Commit and push** the new episode folder (`episode.json`, `scenes.js`) to `main`.
+- **Upload with our own uploader** (`tools/README.md`). Do not use Zapier: it failed on 23 and 24 Dec 2026 with "429 Too Many Requests".
+
+      python tools/publish.py episodes/<slug>      # puts the MP4 online and writes publish.json; stays private
+      git add episodes/<slug>/publish.json && git commit -m "Publish <slug>" && git push
+
+  Add `--public` to `publish.py` only from the date in `channel.json` -> `auto_public_from`; while that is `null`, never.
+- Pushing `publish.json` starts the upload on GitHub. After 1-5 minutes `git pull` brings `episodes/<slug>/result.json` (link, channel, privacy, `"ok": true`) or `upload_error.json` (what went wrong). Wait for one of them, up to 15 minutes.
 - Made for kids: no. Altered-content label: not needed for cartoons; needed if a video ever shows realistic AI scenes.
-- The upload result must show `channelId` = `channel.json` -> `channel_id` and the privacy you asked for. If not, stop and tell the owner.
+- `result.json` must say `"ok": true`. If not, stop and tell the owner.
 - Upload once. If the result is unclear, ask the owner to look at the channel before trying again: a second try can post the video twice.
-- Commit the new episode folder (`episode.json`, `scenes.js`) to `main` and push.
 - In the two runs before `auto_public_from`, remind the owner that uploads become public on that date, and that setting it to `null` keeps them private.
 - Update the row: status (`Ready to review` or `Published`), date, link.
 - Send the owner the MP4, the link, and one line on anything they should look at twice.
