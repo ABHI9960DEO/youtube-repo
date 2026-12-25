@@ -1,0 +1,143 @@
+{
+ "slug": "induction-bartan",
+ "format": "short",
+ "title": "इंडक्शन पर एल्युमिनियम का बर्तन गरम क्यों नहीं होता? 🧲 #shorts",
+ "description": "लोहे का तवा इंडक्शन पर गरम हो जाता है, पर एल्युमिनियम का पतीला लगभग ठंडा रहता है। वजह है बिजली के भँवर: लोहे में वे बाल जितनी पतली परत में सिमटकर गर्मी बनाते हैं, और एल्युमिनियम में आसानी से बह जाते हैं।\n\n#विज्ञान #इंडक्शन #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "इंडक्शन चूल्हा",
+  "induction cooktop",
+  "induction stove hindi",
+  "एल्युमिनियम का बर्तन",
+  "aluminium on induction",
+  "eddy currents",
+  "चुंबक",
+  "kitchen science",
+  "shorts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Induction_cooking",
+  "https://mecs.org.uk/blog/not-all-induction-cookware-is-created-equal/",
+  "https://labs.randsim.com/blog/maxwell-induction/",
+  "https://explainthatstuff.com/induction-cooktops.html",
+  "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18294",
+  "https://products.geappliances.com/appliance/gea-support-search-content?contentId=34462",
+  "https://bosch-home.com/us/owner-support/get-support/how-does-induction-cooktop-work",
+  "https://hypertextbook.com/facts/1999/BrianLey.shtml"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "chulha",
+   "say": "इंडक्शन पर लोहे का तवा गरम हो गया, पर एल्युमिनियम का पतीला ठंडा क्यों है?",
+   "sfx": [
+    {"name": "thud", "at": 0.1, "gain": 0.7},
+    {"name": "clank", "at": 0.32, "gain": 0.4},
+    {"name": "pop", "word": "लोहे", "gain": 0.5},
+    {"name": "hiss", "word": "गरम", "gain": 0.4},
+    {"name": "pop", "word": "एल्युमिनियम", "gain": 0.5},
+    {"name": "pop", "word": "क्यों", "gain": 0.6}
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "k1",
+   "scene": "kundli",
+   "say": "इस चूल्हे में आग नहीं, ताँबे की कुंडली होती है।",
+   "sfx": [
+    {"name": "whoosh", "word": "आग", "gain": 0.45},
+    {"name": "thud", "word": "नहीं", "gain": 0.6},
+    {"name": "whoosh", "word": "ताँबे", "gain": 0.5},
+    {"name": "ding", "word": "कुंडली", "gain": 0.35}
+   ],
+   "gap": 0.16
+  },
+  {
+   "id": "k2",
+   "scene": "palat",
+   "say": "बिजली मिलते ही यह चुंबक बन जाती है, जो हर सेकंड बीस_हज़ार से ज़्यादा बार पलटता है।",
+   "cap": "बिजली मिलते ही यह चुंबक बन जाती है, जो हर सेकंड 20,000 से ज़्यादा बार पलटता है।",
+   "sfx": [
+    {"name": "tick", "word": "बिजली", "gain": 0.6},
+    {"name": "pop", "word": "चुंबक", "gain": 0.5},
+    {"name": "whoosh", "word": "हर", "gain": 0.45, "dur": 1.2},
+    {"name": "ding", "word": "20,000", "gain": 0.4}
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "b1",
+   "scene": "bhanwar",
+   "say": "यह पलटता चुंबक बर्तन के तले में बिजली के भँवर बनाता है।",
+   "sfx": [
+    {"name": "whoosh", "word": "पलटता", "gain": 0.35},
+    {"name": "pop", "word": "तले", "gain": 0.5},
+    {"name": "whoosh", "word": "भँवर", "gain": 0.5, "dur": 0.8}
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "l1",
+   "scene": "loha",
+   "say": "लोहे में ये भँवर बाल जितनी पतली परत में सिमट जाते हैं। वहाँ रुकावट ज़्यादा है, इसलिए तला गरम हो जाता है।",
+   "sfx": [
+    {"name": "whoosh", "word": "बाल", "gain": 0.4},
+    {"name": "thud", "word": "सिमट", "gain": 0.6},
+    {"name": "tick", "word": "रुकावट", "gain": 0.7},
+    {"name": "hiss", "word": "गरम", "gain": 0.45}
+   ],
+   "gap": 0.22
+  },
+  {
+   "id": "a1",
+   "scene": "alu",
+   "say": "एल्युमिनियम में इन्हें खुला रास्ता मिलता है। रुकावट कम है, इसलिए गर्मी भी बहुत कम बनती है।",
+   "sfx": [
+    {"name": "whoosh", "word": "खुला", "gain": 0.5, "dur": 0.7},
+    {"name": "pop", "word": "रुकावट", "gain": 0.5},
+    {"name": "tick", "word": "गर्मी", "gain": 0.6},
+    {"name": "pop", "word": "बहुत", "gain": 0.45}
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "p1",
+   "scene": "band",
+   "say": "कई चूल्हे ऐसा बर्तन पहचानकर बंद ही हो जाते हैं।",
+   "sfx": [
+    {"name": "tick", "word": "ऐसा", "gain": 0.5},
+    {"name": "tick", "word": "पहचानकर", "gain": 0.7},
+    {"name": "thud", "word": "बंद", "gain": 0.9}
+   ],
+   "gap": 0.22
+  },
+  {
+   "id": "j1",
+   "scene": "jaanch",
+   "say": "सही बर्तन कैसे चुनें? तले पर चुंबक लगाइए। कसकर चिपक जाए, तो बर्तन इंडक्शन पर चलेगा।",
+   "sfx": [
+    {"name": "pop", "word": "कैसे", "gain": 0.5},
+    {"name": "whoosh", "word": "चुंबक", "gain": 0.4},
+    {"name": "clank", "word": "चिपक", "gain": 0.6},
+    {"name": "whoosh", "word": "तो", "gain": 0.4},
+    {"name": "ding", "word": "चलेगा", "gain": 0.45}
+   ],
+   "gap": 0.22
+  },
+  {
+   "id": "e1",
+   "scene": "end",
+   "say": "गर्मी चूल्हे में नहीं, बर्तन में ही बनती है। यानी बर्तन खुद चूल्हा है!",
+   "sfx": [
+    {"name": "whoosh", "word": "चूल्हे", "gain": 0.35},
+    {"name": "thud", "word": "नहीं", "gain": 0.6},
+    {"name": "hiss", "word": "बनती", "gain": 0.3},
+    {"name": "pop", "word": "खुद", "gain": 0.5},
+    {"name": "ding", "word": "चूल्हा", "gain": 0.5}
+   ],
+   "gap": 0.16
+  }
+ ]
+}
