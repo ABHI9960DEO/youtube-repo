@@ -1,0 +1,148 @@
+{
+ "slug": "roti-phoolna",
+ "format": "short",
+ "speed": 0.92,
+ "tail": 1.2,
+ "title": "रोटी गुब्बारे जैसी क्यों फूलती है? 🫓 #shorts",
+ "description": "रोटी में न खमीर होता है, न सोडा, फिर भी वह गुब्बारे जैसी फूल जाती है। वजह है आटे में छिपा पानी: आँच पर वह भाप बनकर क़रीब 1,600 गुना जगह घेरता है और नरम आटे को दो परतों में बाँट देता है।\n\n#विज्ञान #रोटी #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "रोटी क्यों फूलती है",
+  "roti kyun phoolti hai",
+  "why roti puffs",
+  "फुल्का",
+  "phulka",
+  "chapati science",
+  "भाप",
+  "kitchen science",
+  "shorts"
+ ],
+ "sources": [
+  "https://www.sciencedirect.com/science/article/abs/pii/S0963996923008955",
+  "https://www.mdpi.com/2076-3417/15/15/8611",
+  "https://www.sciencedirect.com/topics/food-science/pita-bread",
+  "https://en.wikipedia.org/wiki/Chapati",
+  "https://foodcrumbles.com/audience/chefs-cooks/making-chapati-why-puff/",
+  "https://van.physics.illinois.edu/qa/listing.php?id=1734",
+  "https://spiraxsarco.com/learn-about-steam/steam-engineering-principles-and-heat-transfer/what-is-steam",
+  "https://www.scientificamerican.com/article/the-scientific-secret-of-stretchy-dough/",
+  "https://pubmed.ncbi.nlm.nih.gov/11911770/",
+  "https://scuoladimarco.com/en/roti/roti-troubleshooting/",
+  "https://simmeratlas.com/roti-chapati-troubleshooting-guide/"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "phool",
+   "say": "रोटी में न खमीर है, न सोडा, फिर यह गुब्बारे जैसी क्यों फूलती है?",
+   "sfx": [
+    {"name": "pop", "word": "खमीर", "gain": 0.5},
+    {"name": "pop", "word": "सोडा", "gain": 0.5},
+    {"name": "whoosh", "word": "गुब्बारे", "gain": 0.55, "dur": 0.7},
+    {"name": "ding", "word": "क्यों", "gain": 0.4}
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p1",
+   "scene": "paani",
+   "say": "राज़ उस पानी में है, जिससे आटा गूँथा गया।",
+   "sfx": [
+    {"name": "bubble", "word": "पानी", "gain": 0.4, "dur": 0.9},
+    {"name": "thud", "word": "गूँथा", "gain": 0.6},
+    {"name": "thud", "word": "गया", "gain": 0.5}
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "g1",
+   "scene": "jaal",
+   "say": "गूँथने से आटा लचीला बन जाता है। वह खिंचता है, पर आसानी से फटता नहीं।",
+   "sfx": [
+    {"name": "tick", "word": "आटा", "gain": 0.6},
+    {"name": "pop", "word": "लचीला", "gain": 0.5},
+    {"name": "whoosh", "word": "खिंचता", "gain": 0.5, "dur": 0.7},
+    {"name": "thud", "word": "नहीं", "gain": 0.6}
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "t1",
+   "scene": "tava",
+   "say": "तवे पर दोनों तरफ़ सूखी पपड़ी बनती है, पर बीच का आटा नम रहता है।",
+   "sfx": [
+    {"name": "hiss", "at": 0.15, "gain": 0.45},
+    {"name": "whoosh", "word": "दोनों", "gain": 0.5},
+    {"name": "hiss", "word": "सूखी", "gain": 0.4},
+    {"name": "pop", "word": "पपड़ी", "gain": 0.5},
+    {"name": "bubble", "word": "बीच", "gain": 0.3, "dur": 0.7},
+    {"name": "pop", "word": "नम", "gain": 0.45}
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "b1",
+   "scene": "bhaap",
+   "say": "तेज़ आँच पर यही पानी भाप बनकर क़रीब सोलह_सौ गुना जगह घेरता है।",
+   "cap": "तेज़ आँच पर यही पानी भाप बनकर क़रीब 1,600 गुना जगह घेरता है।",
+   "sfx": [
+    {"name": "bubble", "word": "पानी", "gain": 0.35, "dur": 0.6},
+    {"name": "hiss", "word": "भाप", "gain": 0.5, "dur": 1.0},
+    {"name": "whoosh", "word": "क़रीब", "gain": 0.5, "dur": 0.9},
+    {"name": "ding", "word": "1,600", "gain": 0.45}
+   ],
+   "gap": 0.8
+  },
+  {
+   "id": "d1",
+   "scene": "qaid",
+   "say": "पपड़ी भाप को आसानी से निकलने नहीं देती।",
+   "sfx": [
+    {"name": "tick", "word": "भाप", "gain": 0.6},
+    {"name": "tick", "word": "आसानी", "gain": 0.6},
+    {"name": "tick", "word": "निकलने", "gain": 0.7},
+    {"name": "thud", "word": "नहीं", "gain": 0.8}
+   ],
+   "gap": 0.34
+  },
+  {
+   "id": "d2",
+   "scene": "parten",
+   "say": "वह भीतर से धक्का देती है, नरम आटा दो परतों में बँटता है, और रोटी फूल उठती है।",
+   "sfx": [
+    {"name": "thud", "word": "धक्का", "gain": 0.7},
+    {"name": "whoosh", "word": "दो", "gain": 0.5, "dur": 0.6},
+    {"name": "whoosh", "word": "फूल", "gain": 0.55, "dur": 0.5},
+    {"name": "ding", "word": "उठती", "gain": 0.4}
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "n1",
+   "scene": "chapti",
+   "say": "रोटी चपटी क्यों रह जाती है? कहीं छेद हो, या मोटाई बराबर न हो, तो भाप निकल जाती है।",
+   "sfx": [
+    {"name": "pop", "word": "क्यों", "gain": 0.5},
+    {"name": "pop", "word": "छेद", "gain": 0.6},
+    {"name": "hiss", "word": "छेद", "at": 0.2, "gain": 0.4},
+    {"name": "whoosh", "word": "मोटाई", "gain": 0.45},
+    {"name": "hiss", "word": "निकल", "gain": 0.5}
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "scene": "end",
+   "say": "गुब्बारा हवा से फूलता है, और रोटी अपने ही पानी से!",
+   "sfx": [
+    {"name": "whoosh", "word": "हवा", "gain": 0.45, "dur": 0.7},
+    {"name": "whoosh", "word": "रोटी", "gain": 0.5, "dur": 0.6},
+    {"name": "bubble", "word": "अपने", "gain": 0.3, "dur": 0.7},
+    {"name": "ding", "word": "पानी", "gain": 0.5}
+   ],
+   "gap": 0.16
+  }
+ ]
+}
