@@ -1,0 +1,1298 @@
+{
+ "slug": "battery-kamzor",
+ "format": "long",
+ "speed": 0.92,
+ "lead": 0.15,
+ "tail": 1.6,
+ "bpm": 88,
+ "music": 0.26,
+ "sfx": 0.5,
+ "title": "फ़ोन की बैटरी साल भर में कमज़ोर क्यों हो जाती है? 🔋",
+ "description": "फ़ोन वही, चार्जर वही, फिर भी बैटरी पहले जितनी नहीं चलती। असली वजह बैटरी के भीतर बनने वाली एक बहुत पतली परत है, जो थोड़ा-थोड़ा लिथियम फँसा लेती है। इस वीडियो में देखिए कि यह परत कैसे बढ़ती है, गर्मी और पूरा चार्ज इसे कैसे तेज़ करते हैं, और कौन सी चार आदतें सचमुच मदद करती हैं।\n\n0:00 बैटरी शाम तक ख़त्म क्यों?\n0:12 100% का असली मतलब\n0:46 बैटरी के भीतर क्या है?\n1:20 बैटरी कमज़ोर क्यों पड़ती है?\n2:08 कितनी जल्दी कमज़ोर होती है?\n2:53 सबसे बड़े दुश्मन\n3:33 तीन ग़लतफ़हमियाँ\n4:23 चार काम की आदतें\n\n#विज्ञान #बैटरी #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "फ़ोन की बैटरी",
+  "phone battery jaldi khatam",
+  "battery health hindi",
+  "battery kaise bachaye",
+  "lithium ion battery hindi",
+  "mobile battery tips",
+  "80 percent charging",
+  "fast charging battery",
+  "battery life",
+  "how things work"
+ ],
+ "sources": [
+  "https://www.anl.gov/science-101/batteries",
+  "https://explainthatstuff.com/how-lithium-ion-batteries-work.html",
+  "https://www.mcgill.ca/oss/article/did-you-know/pencils-never-contained-lead",
+  "https://www.pnnl.gov/news-media/new-twist-rechargeable-battery-performance",
+  "https://arxiv.org/pdf/2004.01458",
+  "https://arxiv.org/pdf/1811.04667",
+  "https://pubs.rsc.org/en/content/articlepdf/2025/ra/d5ra03735b",
+  "https://iopscience.iop.org/article/10.1149/2.0841702jes",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9709825",
+  "https://portal.fis.tum.de/en/publications/calendar-aging-of-lithium-ion-batteries-i-impact-of-the-graphite-/",
+  "https://support.apple.com/HT208387",
+  "https://www.sammobile.com/news/what-are-the-signs-of-phone-battery-degradation/",
+  "https://www.apple.com/in/batteries/service-and-recycling",
+  "https://support.apple.com/en-sa/106348",
+  "https://www.engadget.com/apple-says-the-iphone-15s-battery-has-double-the-promised-lifespan-213736866.html",
+  "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en",
+  "https://www.apple.com/za/batteries/maximizing-performance/",
+  "https://www.samsung.com/in/support/galaxy-battery/care-and-maintenance",
+  "https://www.sciencedaily.com/releases/2018/05/180524081730.htm",
+  "https://www.livescience.com/62651-how-hot-cars-get.html",
+  "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+  "https://www.popsci.com/diy/4-battery-myths-and-why-theyre-not-true/",
+  "https://support.apple.com/HT213868",
+  "https://support.apple.com/108055",
+  "https://9to5google.com/2024/12/18/charging-optimization-saves-pixel-battery-heres-how/",
+  "https://www.notebookcheck.net/Long-term-battery-test-Does-fast-charging-actually-harm-smartphone-battery-life.1158534.0.html",
+  "https://www.androidcentral.com/phones/fast-charging-phones-battery-health-test",
+  "https://seas.umich.edu/news/tips-extending-lifetime-lithium-ion-batteries",
+  "https://www.ifixit.com/Wiki/What_to_do_with_a_swollen_battery",
+  "https://www.tomsguide.com/reference/smartphone-swollen-battery"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "subah",
+   "say": "सुबह फ़ोन सौ_प्रतिशत था, और शाम होते ही बैटरी ख़त्म!",
+   "cap": "सुबह फ़ोन 100% था, और शाम होते ही बैटरी ख़त्म!",
+   "sfx": [
+    {
+     "name": "ding",
+     "word": "100%",
+     "gain": 0.4
+    },
+    {
+     "name": "whoosh",
+     "word": "शाम",
+     "gain": 0.45,
+     "dur": 0.9
+    },
+    {
+     "name": "thud",
+     "word": "ख़त्म",
+     "gain": 0.7
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "h2",
+   "scene": "saal",
+   "say": "साल भर पहले यही फ़ोन रात तक आराम से चलता था।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "पहले",
+     "gain": 0.4,
+     "dur": 0.7
+    },
+    {
+     "name": "pop",
+     "word": "रात",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "h3",
+   "scene": "saal",
+   "say": "फ़ोन वही, चार्जर वही, फिर बैटरी कमज़ोर क्यों हो गई?",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "वही",
+     "gain": 0.5
+    },
+    {
+     "name": "pop",
+     "word": "चार्जर",
+     "gain": 0.5
+    },
+    {
+     "name": "thud",
+     "word": "कमज़ोर",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "id": "a1",
+   "scene": "bhram",
+   "say": "पहले यह समझते हैं कि स्क्रीन पर लिखे सौ_प्रतिशत का मतलब क्या है।",
+   "cap": "पहले यह समझते हैं कि स्क्रीन पर लिखे 100% का मतलब क्या है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "पहले",
+     "gain": 0.4
+    },
+    {
+     "name": "ding",
+     "word": "100%",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "a2",
+   "scene": "bhram",
+   "say": "वह यह नहीं बताता कि बैटरी में कुल कितनी बिजली है।",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "नहीं",
+     "gain": 0.5
+    },
+    {
+     "name": "pop",
+     "word": "बिजली",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "a3",
+   "scene": "bhram",
+   "say": "वह बस इतना कहता है कि बैटरी आज जितना रख सकती है, उतना भर गया है।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "आज",
+     "gain": 0.4
+    },
+    {
+     "name": "bubble",
+     "word": "भर",
+     "gain": 0.35,
+     "dur": 0.8
+    }
+   ],
+   "gap": 0.55
+  },
+  {
+   "id": "a4",
+   "scene": "tanki",
+   "say": "इसे छत पर रखी पानी की टंकी समझिए। नई टंकी में सौ बाल्टी पानी आता था।",
+   "cap": "इसे छत पर रखी पानी की टंकी समझिए। नई टंकी में 100 बाल्टी पानी आता था।",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "टंकी",
+     "gain": 0.6
+    },
+    {
+     "name": "bubble",
+     "word": "बाल्टी",
+     "gain": 0.4,
+     "dur": 1.0
+    },
+    {
+     "name": "ding",
+     "word": "100",
+     "gain": 0.35
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "a5",
+   "scene": "tanki",
+   "say": "अब मान लीजिए कि टंकी धीरे-धीरे छोटी होती गई, और उसमें अस्सी बाल्टी ही आने लगीं।",
+   "cap": "अब मान लीजिए कि टंकी धीरे-धीरे छोटी होती गई, और उसमें 80 बाल्टी ही आने लगीं।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "छोटी",
+     "gain": 0.45,
+     "dur": 1.0
+    },
+    {
+     "name": "thud",
+     "word": "80",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "a6",
+   "scene": "tanki",
+   "say": "टंकी आज भी पूरी भरती है, पर पानी पहले से कम है।",
+   "sfx": [
+    {
+     "name": "ding",
+     "word": "पूरी",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "word": "कम",
+     "gain": 0.5
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "a7",
+   "scene": "tanki",
+   "say": "पुरानी बैटरी के साथ यही होता है। तो यह टंकी छोटी कैसे हुई?",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "बैटरी",
+     "gain": 0.45
+    },
+    {
+     "name": "pop",
+     "word": "कैसे",
+     "gain": 0.5
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "id": "b1",
+   "scene": "andar",
+   "say": "जवाब के लिए बैटरी के भीतर चलते हैं।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "भीतर",
+     "gain": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "b2",
+   "scene": "andar",
+   "say": "यहाँ आमने-सामने दो घर हैं, और बीच में एक तरल रास्ता।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "दो",
+     "gain": 0.5
+    },
+    {
+     "name": "bubble",
+     "word": "तरल",
+     "gain": 0.35,
+     "dur": 0.8
+    }
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "b3",
+   "scene": "andar",
+   "say": "इन घरों के बीच लिथियम के बहुत छोटे कण आते-जाते रहते हैं।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "लिथियम",
+     "gain": 0.5
+    },
+    {
+     "name": "bubble",
+     "word": "कण",
+     "gain": 0.3,
+     "dur": 0.8
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "b4",
+   "scene": "bharna",
+   "say": "चार्ज करते समय ये कण ग्रेफ़ाइट वाले घर में जाकर बैठ जाते हैं।",
+   "sfx": [
+    {
+     "name": "clank",
+     "word": "चार्ज",
+     "gain": 0.35
+    },
+    {
+     "name": "whoosh",
+     "word": "कण",
+     "gain": 0.4,
+     "dur": 1.0
+    },
+    {
+     "name": "tick",
+     "word": "बैठ",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "b5",
+   "scene": "bharna",
+   "say": "ग्रेफ़ाइट वही चीज़ है, जिससे पेंसिल की नोक बनती है।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "ग्रेफ़ाइट",
+     "gain": 0.4
+    },
+    {
+     "name": "tick",
+     "word": "पेंसिल",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "b6",
+   "scene": "kharch",
+   "say": "फ़ोन चलाते समय कण वापस लौटते हैं, और इसी आने-जाने से फ़ोन को बिजली मिलती है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "वापस",
+     "gain": 0.45,
+     "dur": 1.0
+    },
+    {
+     "name": "ding",
+     "word": "बिजली",
+     "gain": 0.35
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "b7",
+   "scene": "kharch",
+   "say": "जितने ज़्यादा कण घूम सकेंगे, बैटरी उतनी ही देर चलेगी।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "ज़्यादा",
+     "gain": 0.4
+    },
+    {
+     "name": "whoosh",
+     "word": "देर",
+     "gain": 0.35
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "b8",
+   "scene": "fansa",
+   "say": "लेकिन अगर कुछ कण रास्ते में ही फँस जाएँ, तो?",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "फँस",
+     "gain": 0.7
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "id": "c1",
+   "scene": "parat",
+   "say": "यहीं से बैटरी की कमज़ोरी शुरू होती है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "यहीं",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "c2",
+   "scene": "parat",
+   "say": "पहली बार चार्ज होते ही ग्रेफ़ाइट पर एक बहुत पतली परत जम जाती है।",
+   "sfx": [
+    {
+     "name": "clank",
+     "word": "चार्ज",
+     "gain": 0.35
+    },
+    {
+     "name": "hiss",
+     "word": "परत",
+     "gain": 0.3
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "c3",
+   "scene": "parat",
+   "say": "यह टिशू पेपर से भी पतली होती है।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "टिशू",
+     "gain": 0.45
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "c4",
+   "scene": "chhanni",
+   "say": "शुरू में यह परत ज़रूरी है। यह ग्रेफ़ाइट को तरल से बचाती है, पर लिथियम को गुज़रने देती है।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "ज़रूरी",
+     "gain": 0.4
+    },
+    {
+     "name": "thud",
+     "word": "बचाती",
+     "gain": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "गुज़रने",
+     "gain": 0.4,
+     "dur": 0.7
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "c5",
+   "scene": "mota",
+   "say": "मुश्किल यह है कि यह परत मोटी होती रहती है, और थोड़ा-थोड़ा लिथियम अपने भीतर बंद कर लेती है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "मोटी",
+     "gain": 0.4,
+     "dur": 0.9
+    },
+    {
+     "name": "tick",
+     "word": "लिथियम",
+     "gain": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "बंद",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "c6",
+   "scene": "mota",
+   "say": "जो कण वहाँ फँस गया, वह फिर बिजली बनाने के काम नहीं आता।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "फँस",
+     "gain": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "नहीं",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "c7",
+   "scene": "daraar",
+   "say": "ऊपर से, हर चार्ज में ग्रेफ़ाइट थोड़ा फूलता है, और फिर सिकुड़ता है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "फूलता",
+     "gain": 0.4,
+     "dur": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "सिकुड़ता",
+     "gain": 0.4,
+     "dur": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "c8",
+   "scene": "daraar",
+   "say": "इससे परत में दरारें पड़ती हैं, और उन्हें भरने में और लिथियम लग जाता है।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "दरारें",
+     "gain": 0.8
+    },
+    {
+     "name": "clank",
+     "word": "पड़ती",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "word": "भरने",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "c9",
+   "scene": "rukawat",
+   "say": "मोटी परत कणों का रास्ता भी रोकती है।",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "रोकती",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "c10",
+   "scene": "rukawat",
+   "say": "इसीलिए पुराना फ़ोन कभी-कभी बीस_प्रतिशत पर ही अचानक बंद हो जाता है, ख़ासकर ठंड में।",
+   "cap": "इसीलिए पुराना फ़ोन कभी-कभी 20% पर ही अचानक बंद हो जाता है, ख़ासकर ठंड में।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "20%",
+     "gain": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "बंद",
+     "gain": 0.8
+    },
+    {
+     "name": "whoosh",
+     "word": "ठंड",
+     "gain": 0.4,
+     "dur": 0.8
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "id": "d1",
+   "scene": "chakkar",
+   "say": "तो बैटरी कितनी जल्दी कमज़ोर होती है? इसे चार्ज के चक्कर से गिना जाता है।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "जल्दी",
+     "gain": 0.4
+    },
+    {
+     "name": "whoosh",
+     "word": "चक्कर",
+     "gain": 0.45,
+     "dur": 0.9
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "d2",
+   "scene": "chakkar",
+   "say": "जब कुल मिलाकर सौ_प्रतिशत बिजली ख़र्च हो जाए, तब एक चक्कर पूरा होता है।",
+   "cap": "जब कुल मिलाकर 100% बिजली ख़र्च हो जाए, तब एक चक्कर पूरा होता है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "100%",
+     "gain": 0.35,
+     "dur": 0.9
+    },
+    {
+     "name": "ding",
+     "word": "पूरा",
+     "gain": 0.45
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "d3",
+   "scene": "chakkar",
+   "say": "आज आधी बैटरी ख़र्च की और कल आधी, तो दो दिन में एक ही चक्कर हुआ।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "आज",
+     "gain": 0.4
+    },
+    {
+     "name": "pop",
+     "word": "कल",
+     "gain": 0.4
+    },
+    {
+     "name": "ding",
+     "word": "एक",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "d4",
+   "scene": "ginti",
+   "say": "ऐपल के अनुसार, आईफ़ोन चौदह तक की बैटरी पाँच_सौ चक्कर के बाद अस्सी_प्रतिशत क्षमता रखने के लिए बनी है।",
+   "cap": "ऐपल के अनुसार, आईफ़ोन 14 तक की बैटरी 500 चक्कर के बाद 80% क्षमता रखने के लिए बनी है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "500",
+     "gain": 0.4,
+     "dur": 0.8
+    },
+    {
+     "name": "ding",
+     "word": "80%",
+     "gain": 0.35
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "d5",
+   "scene": "ginti",
+   "say": "आईफ़ोन पंद्रह में यही गिनती एक_हज़ार चक्कर है।",
+   "cap": "आईफ़ोन 15 में यही गिनती 1,000 चक्कर है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "1,000",
+     "gain": 0.45,
+     "dur": 0.8
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "d6",
+   "scene": "ginti",
+   "say": "और यूरोप का नियम कहता है कि नए फ़ोन की बैटरी कम से कम आठ_सौ चक्कर टिके।",
+   "cap": "और यूरोप का नियम कहता है कि नए फ़ोन की बैटरी कम से कम 800 चक्कर टिके।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "नियम",
+     "gain": 0.4
+    },
+    {
+     "name": "whoosh",
+     "word": "800",
+     "gain": 0.4,
+     "dur": 0.8
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "d7",
+   "scene": "roz",
+   "say": "रोज़ एक चक्कर लगे, तो पाँच_सौ चक्कर डेढ़ साल से भी पहले पूरे हो जाते हैं।",
+   "cap": "रोज़ एक चक्कर लगे, तो 500 चक्कर डेढ़ साल से भी पहले पूरे हो जाते हैं।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "रोज़",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "500",
+     "gain": 0.4,
+     "dur": 1.0
+    },
+    {
+     "name": "thud",
+     "word": "पहले",
+     "gain": 0.5
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "d8",
+   "scene": "roz",
+   "say": "इसलिए साल भर में बैटरी का थोड़ा कमज़ोर होना ख़राबी नहीं, सामान्य बात है।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "थोड़ा",
+     "gain": 0.4
+    },
+    {
+     "name": "ding",
+     "word": "सामान्य",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "id": "e1",
+   "scene": "jodi",
+   "say": "पर दो एक जैसे फ़ोन भी अलग-अलग रफ़्तार से बूढ़े होते हैं। क्यों?",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "दो",
+     "gain": 0.4
+    },
+    {
+     "name": "whoosh",
+     "word": "रफ़्तार",
+     "gain": 0.4
+    },
+    {
+     "name": "pop",
+     "word": "क्यों",
+     "gain": 0.5
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "scene": "jodi",
+   "say": "पहला कारण है गर्मी। गर्मी में वह परत और तेज़ी से मोटी होती है।",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "गर्मी",
+     "gain": 0.6
+    },
+    {
+     "name": "hiss",
+     "word": "तेज़ी",
+     "gain": 0.35
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "e3",
+   "scene": "paara",
+   "say": "ऐपल और सैमसंग, दोनों कहते हैं कि फ़ोन को पैंतीस डिग्री से ज़्यादा गर्मी से बचाइए।",
+   "cap": "ऐपल और सैमसंग, दोनों कहते हैं कि फ़ोन को 35 डिग्री से ज़्यादा गर्मी से बचाइए।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "फ़ोन",
+     "gain": 0.35,
+     "dur": 0.8
+    },
+    {
+     "name": "ding",
+     "word": "35",
+     "gain": 0.45
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "e4",
+   "scene": "gaadi",
+   "say": "अब धूप में खड़ी गाड़ी देखिए। एक जाँच में उसका डैशबोर्ड घंटे भर में क़रीब सत्तर डिग्री तक गरम हो गया।",
+   "cap": "अब धूप में खड़ी गाड़ी देखिए। एक जाँच में उसका डैशबोर्ड घंटे भर में क़रीब 70 डिग्री तक गरम हो गया।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "गाड़ी",
+     "gain": 0.4
+    },
+    {
+     "name": "hiss",
+     "word": "घंटे",
+     "gain": 0.35,
+     "dur": 1.2
+    },
+    {
+     "name": "ding",
+     "word": "70",
+     "gain": 0.45
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "e5",
+   "scene": "gaadi",
+   "say": "वहाँ रखा फ़ोन बिना चलाए भी बूढ़ा होता रहता है।",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "बूढ़ा",
+     "gain": 0.5
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "e6",
+   "scene": "bhara",
+   "say": "दूसरा कारण है, बैटरी को घंटों पूरा भरा रखना।",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "दूसरा",
+     "gain": 0.5
+    },
+    {
+     "name": "bubble",
+     "word": "भरा",
+     "gain": 0.4,
+     "dur": 0.9
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "e7",
+   "scene": "bhara",
+   "say": "पूरी भरी बैटरी में भी वह परत ज़्यादा तेज़ी से बढ़ती है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "तेज़ी",
+     "gain": 0.4,
+     "dur": 0.8
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "e8",
+   "scene": "bhara",
+   "say": "और अगर गर्मी और पूरा चार्ज साथ मिल जाएँ, तो यह सबसे बुरी जोड़ी है।",
+   "sfx": [
+    {
+     "name": "hiss",
+     "word": "गर्मी",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "word": "पूरा",
+     "gain": 0.4
+    },
+    {
+     "name": "thud",
+     "word": "बुरी",
+     "gain": 0.7
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "id": "f1",
+   "scene": "teen",
+   "say": "अब काम की बात। पहले तीन बातें, जो पूरी तरह सच नहीं हैं।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "तीन",
+     "gain": 0.45
+    },
+    {
+     "name": "pop",
+     "word": "सच",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "f2",
+   "scene": "shunya",
+   "say": "पहली बात, बैटरी को शून्य तक ख़त्म करके ही चार्ज करना चाहिए।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "पहली",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "शून्य",
+     "gain": 0.4,
+     "dur": 0.8
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "f3",
+   "scene": "shunya",
+   "say": "यह सलाह पुराने ज़माने की दूसरी बैटरियों के लिए थी। लिथियम बैटरी को इसकी ज़रूरत नहीं।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "दूसरी",
+     "gain": 0.4
+    },
+    {
+     "name": "thud",
+     "word": "नहीं",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "f4",
+   "scene": "raat",
+   "say": "दूसरी बात, रात भर चार्जर लगा रहा, तो बैटरी ज़रूरत से ज़्यादा भर जाएगी।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "दूसरी",
+     "gain": 0.6
+    },
+    {
+     "name": "bubble",
+     "word": "ज़्यादा",
+     "gain": 0.35,
+     "dur": 0.8
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "f5",
+   "scene": "raat",
+   "say": "ऐसा नहीं होता। भर जाने पर फ़ोन ख़ुद चार्ज लेना रोक देता है।",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "नहीं",
+     "gain": 0.5
+    },
+    {
+     "name": "clank",
+     "word": "रोक",
+     "gain": 0.45
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "f6",
+   "scene": "raat",
+   "say": "कई फ़ोन तो अस्सी_प्रतिशत पर रुक जाते हैं, और बाक़ी आपके उठने से ठीक पहले भरते हैं।",
+   "cap": "कई फ़ोन तो 80% पर रुक जाते हैं, और बाक़ी आपके उठने से ठीक पहले भरते हैं।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "80%",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "उठने",
+     "gain": 0.4,
+     "dur": 0.8
+    },
+    {
+     "name": "ding",
+     "word": "पहले",
+     "gain": 0.35
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "f7",
+   "scene": "tez",
+   "say": "तीसरी बात, तेज़ चार्जर बैटरी को बर्बाद कर देता है।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "तीसरी",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "तेज़",
+     "gain": 0.45,
+     "dur": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "f8",
+   "scene": "tez",
+   "say": "एक जाँच में पाँच_सौ चक्कर के बाद तेज़ और धीमे चार्जर का फ़र्क़ क़रीब आधा प्रतिशत ही निकला।",
+   "cap": "एक जाँच में 500 चक्कर के बाद तेज़ और धीमे चार्जर का फ़र्क़ क़रीब आधा प्रतिशत ही निकला।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "500",
+     "gain": 0.4,
+     "dur": 0.9
+    },
+    {
+     "name": "ding",
+     "word": "आधा",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "f9",
+   "scene": "tez",
+   "say": "थोड़ा असर हो सकता है, इसलिए बस इतना देखिए कि फ़ोन ज़्यादा गरम न हो।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "थोड़ा",
+     "gain": 0.4
+    },
+    {
+     "name": "hiss",
+     "word": "गरम",
+     "gain": 0.35
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "id": "g1",
+   "scene": "thanda",
+   "say": "अब चार आदतें, जो सचमुच मदद करती हैं।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "चार",
+     "gain": 0.45
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "g2",
+   "scene": "thanda",
+   "say": "एक, फ़ोन को ठंडा रखिए। चार्ज करते समय वह गरम लगे, तो कवर उतार दीजिए।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "एक",
+     "gain": 0.6
+    },
+    {
+     "name": "hiss",
+     "word": "गरम",
+     "gain": 0.3
+    },
+    {
+     "name": "whoosh",
+     "word": "उतार",
+     "gain": 0.45
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "g3",
+   "scene": "beech",
+   "say": "दो, हो सके तो बैटरी को बीस और अस्सी प्रतिशत के बीच रखिए।",
+   "cap": "दो, हो सके तो बैटरी को 20 और 80 प्रतिशत के बीच रखिए।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "दो",
+     "gain": 0.6
+    },
+    {
+     "name": "pop",
+     "word": "20",
+     "gain": 0.45
+    },
+    {
+     "name": "pop",
+     "word": "80",
+     "gain": 0.45
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "g4",
+   "scene": "beech",
+   "say": "कई फ़ोन की सेटिंग में अस्सी प्रतिशत की सीमा लगाई जा सकती है।",
+   "cap": "कई फ़ोन की सेटिंग में 80 प्रतिशत की सीमा लगाई जा सकती है।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "सेटिंग",
+     "gain": 0.6
+    },
+    {
+     "name": "ding",
+     "word": "सीमा",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "g7",
+   "scene": "safar",
+   "say": "पर इसकी चिंता मत कीजिए। यात्रा पर जाना हो, तो आराम से पूरा चार्ज कीजिए।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "चिंता",
+     "gain": 0.4
+    },
+    {
+     "name": "whoosh",
+     "word": "यात्रा",
+     "gain": 0.45,
+     "dur": 0.8
+    },
+    {
+     "name": "ding",
+     "word": "पूरा",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "g5",
+   "scene": "daraaz",
+   "say": "तीन, फ़ोन को महीनों तक रखना हो, तो आधा चार्ज करके बंद कर दीजिए।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "तीन",
+     "gain": 0.6
+    },
+    {
+     "name": "pop",
+     "word": "आधा",
+     "gain": 0.4
+    },
+    {
+     "name": "thud",
+     "word": "बंद",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "g6",
+   "scene": "phooli",
+   "say": "चार, अगर बैटरी फूल जाए, तो उसे न चार्ज कीजिए, न दबाइए। सीधे सर्विस सेंटर ले जाइए।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "चार",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "फूल",
+     "gain": 0.45,
+     "dur": 0.8
+    },
+    {
+     "name": "thud",
+     "word": "दबाइए",
+     "gain": 0.5
+    },
+    {
+     "name": "ding",
+     "word": "सर्विस",
+     "gain": 0.35
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "id": "z1",
+   "scene": "ant",
+   "say": "बैटरी बूढ़ी तो होगी ही, क्योंकि थोड़ा-थोड़ा लिथियम हर चार्ज में फँसता है।",
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "लिथियम",
+     "gain": 0.5
+    },
+    {
+     "name": "thud",
+     "word": "फँसता",
+     "gain": 0.5
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "z2",
+   "scene": "ant",
+   "say": "पर कितनी जल्दी, यह काफ़ी हद तक आपके हाथ में है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "जल्दी",
+     "gain": 0.4
+    },
+    {
+     "name": "ding",
+     "word": "हाथ",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "z3",
+   "scene": "ant",
+   "say": "याद रखिए, फ़ोन ठंडा रहेगा, तो बैटरी जवान रहेगी!",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "ठंडा",
+     "gain": 0.35
+    },
+    {
+     "name": "ding",
+     "word": "जवान",
+     "gain": 0.5
+    }
+   ],
+   "gap": 0.16
+  }
+ ]
+}
