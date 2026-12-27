@@ -1,0 +1,295 @@
+{
+ "slug": "dastana-screen",
+ "format": "short",
+ "speed": 0.92,
+ "tail": 1.2,
+ "bpm": 104,
+ "title": "दस्ताने पहनकर फ़ोन की स्क्रीन क्यों नहीं चलती? 🧤 #shorts",
+ "description": "ठंड में दस्ताने पहने और फ़ोन ने उँगली को पहचानना छोड़ दिया? वजह दबाव नहीं, बिजली है: स्क्रीन के काँच के नीचे बारीक तारों का जाल उँगली का असर महसूस करता है, और ऊनी दस्ताना वह असर रोक देता है। काम की बात: कई फ़ोन की सेटिंग में 'Touch sensitivity' होती है, उसे चालू करने पर दस्ताने पहनकर भी स्क्रीन चल सकती है।\n\n#विज्ञान #टचस्क्रीन #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "टचस्क्रीन कैसे काम करती है",
+  "touchscreen kaise kaam karti hai",
+  "capacitive touchscreen",
+  "touchscreen gloves",
+  "दस्ताने",
+  "फ़ोन की स्क्रीन",
+  "banana touchscreen",
+  "how things work",
+  "shorts"
+ ],
+ "sources": [
+  "https://scienceline.org/2012/01/okay-but-how-do-touch-screens-actually-work/comment-page-1/",
+  "https://c3.eecs.umich.edu/techbriefs/tb18.pdf",
+  "https://www.mouser.com/applications/touch_touchscreen_technology/",
+  "https://onlinedocs.microchip.com/oxy/GUID-A8A0085D-58D1-4E41-A07D-B93BFDE11AFE-en-US-4/GUID-9BC67A7A-238C-477A-B237-B80CB68974BC.html",
+  "https://fieldscale.com/blog/touch-screens-with-gloves-on/",
+  "https://askdruniverse.wsu.edu/2021/03/06/touch-screens-work/",
+  "https://www.inkl.com/news/you-could-use-a-banana-to-work-your-touch-screen-if-you-wanted-to",
+  "https://www.livescience.com/62570-potato-battery-conduct-electricity.html",
+  "https://www.gearpatrol.com/outdoors/smartphone-compatible-gloves-explained/",
+  "https://mediadevil.com/blogs/guides/how-do-touchscreen-gloves-actually-work-and-why-cheap-ones-stop-working",
+  "https://www.samsung.com/ca/support/mobile-devices/activate-touch-sensitivity-on-your-samsung-galaxy/"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "thand",
+   "say": "ठंड में दस्ताने पहने, तो फ़ोन की स्क्रीन चलती क्यों नहीं?",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.05,
+     "gain": 0.45,
+     "dur": 0.8
+    },
+    {
+     "name": "thud",
+     "word": "दस्ताने",
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "word": "फ़ोन",
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "word": "स्क्रीन",
+     "gain": 0.7
+    },
+    {
+     "name": "pop",
+     "word": "क्यों",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1",
+   "scene": "dabaav",
+   "say": "ज़ोर से दबाने पर भी अक्सर कुछ नहीं होता, क्योंकि यह स्क्रीन दबाव नहीं नापती।",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "ज़ोर",
+     "gain": 0.7
+    },
+    {
+     "name": "thud",
+     "word": "दबाने",
+     "gain": 0.8
+    },
+    {
+     "name": "pop",
+     "word": "कुछ",
+     "gain": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "दबाव",
+     "gain": 0.45
+    },
+    {
+     "name": "thud",
+     "word": "नापती",
+     "gain": 0.6
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "j1",
+   "scene": "jaal",
+   "say": "काँच के नीचे बारीक तारों का जाल है, और हर चौराहे पर थोड़ी बिजली जमा रहती है।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "काँच",
+     "gain": 0.5,
+     "dur": 0.7
+    },
+    {
+     "name": "tick",
+     "word": "बारीक",
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "word": "तारों",
+     "gain": 0.6
+    },
+    {
+     "name": "ding",
+     "word": "चौराहे",
+     "gain": 0.35
+    },
+    {
+     "name": "bubble",
+     "word": "बिजली",
+     "gain": 0.3,
+     "dur": 0.8
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "u1",
+   "scene": "ungli",
+   "say": "उँगली पास आते ही थोड़ी बिजली खींच लेती है, और फ़ोन जान जाता है कि आपने कहाँ छुआ।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "पास",
+     "gain": 0.45,
+     "dur": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "खींच",
+     "gain": 0.45,
+     "dur": 0.6
+    },
+    {
+     "name": "pop",
+     "word": "जान",
+     "gain": 0.5
+    },
+    {
+     "name": "ding",
+     "word": "कहाँ",
+     "gain": 0.45
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "d1",
+   "scene": "oon",
+   "say": "ऊनी दस्ताने से बिजली नहीं गुज़रती, और उसकी मोटाई उँगली को स्क्रीन से दूर रखती है।",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "दस्ताने",
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "word": "बिजली",
+     "gain": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "नहीं",
+     "gain": 0.7
+    },
+    {
+     "name": "pop",
+     "word": "मोटाई",
+     "gain": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "दूर",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "k1",
+   "scene": "kela",
+   "say": "अब केला लीजिए। उससे स्क्रीन चल पड़ती है, क्योंकि उसके पानी और खनिज से बिजली गुज़र सकती है।",
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "केला",
+     "gain": 0.7
+    },
+    {
+     "name": "whoosh",
+     "word": "स्क्रीन",
+     "gain": 0.5,
+     "dur": 0.6
+    },
+    {
+     "name": "ding",
+     "word": "चल",
+     "gain": 0.5
+    },
+    {
+     "name": "bubble",
+     "word": "पानी",
+     "gain": 0.4,
+     "dur": 0.7
+    },
+    {
+     "name": "tick",
+     "word": "बिजली",
+     "gain": 0.5
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "t1",
+   "scene": "dhaaga",
+   "say": "फ़ोन वाले दस्तानों की उँगलियों में अक्सर धातु के महीन धागे बुने होते हैं।",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "दस्तानों",
+     "gain": 0.4
+    },
+    {
+     "name": "clank",
+     "word": "धातु",
+     "gain": 0.4
+    },
+    {
+     "name": "whoosh",
+     "word": "धागे",
+     "gain": 0.45,
+     "dur": 0.8
+    },
+    {
+     "name": "ding",
+     "word": "बुने",
+     "gain": 0.4
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "e1",
+   "scene": "end",
+   "say": "यानी फ़ोन उँगली का दबाव नहीं, बिजली पर उसका असर पहचानता है।",
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "दबाव",
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "word": "नहीं",
+     "gain": 0.7
+    },
+    {
+     "name": "whoosh",
+     "word": "बिजली",
+     "gain": 0.4
+    },
+    {
+     "name": "ding",
+     "word": "असर",
+     "gain": 0.5
+    }
+   ],
+   "gap": 0.16
+  }
+ ]
+}
