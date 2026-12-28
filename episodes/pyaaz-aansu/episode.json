@@ -1,0 +1,150 @@
+{
+ "slug": "pyaaz-aansu",
+ "format": "short",
+ "speed": 0.92,
+ "tail": 1.2,
+ "bpm": 98,
+ "title": "प्याज़ काटने पर आँसू क्यों आते हैं? 🧅 #shorts",
+ "description": "चाकू प्याज़ पर चलता है, फिर रोना आपको क्यों आता है? वजह एक तीखी गैस है, जो प्याज़ के कटने के बाद ही बनती है और आँख की नसों में जलन जगाती है। काम की बात: कुंद चाकू रस की फुहार बढ़ाता है, इसलिए चाकू की धार तेज़ रखिए और धीरे काटिए। (बच्चे चाकू का काम बड़ों पर छोड़ दें।)\n\n#विज्ञान #प्याज़ #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "प्याज़ काटने पर आँसू क्यों आते हैं",
+  "pyaaz kaatne par aansu kyun aate hain",
+  "why onions make you cry",
+  "onion tears",
+  "प्याज़",
+  "आँसू",
+  "kitchen science",
+  "रसोई का विज्ञान",
+  "shorts"
+ ],
+ "sources": [
+  "https://www.livescience.com/32299-why-does-slicing-onions-make-me-cry.html",
+  "https://www.scientificamerican.com/article/what-is-the-chemical-proc/",
+  "https://arxiv.org/html/2505.06016v1",
+  "https://news.cornell.edu/node/331659",
+  "https://www.smithsonianmag.com/smart-news/whats-the-best-way-to-cut-onions-without-crying-new-research-suggests-that-thin-sharp-blades-are-key-to-minimizing-tears-180986650/",
+  "https://news.wisc.edu/curiosities-why-do-onions-make-us-cry-when-we-cut-them",
+  "https://www.pbs.org/newshour/rundown/why-do-onions-make-us-cry",
+  "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+  "https://www.chm.bris.ac.uk/motm/pso/psoh.htm",
+  "https://vitalrecord.tamu.edu/asked-onions-make-cry",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3989072"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "kataai",
+   "say": "चाकू प्याज़ पर चलता है, तो आँसू आपकी आँखों से क्यों निकलते हैं?",
+   "sfx": [
+    {"name": "tick", "word": "चाकू", "gain": 0.8},
+    {"name": "thud", "word": "प्याज़", "gain": 0.6},
+    {"name": "thud", "word": "चलता", "gain": 0.6},
+    {"name": "whoosh", "word": "आँसू", "gain": 0.45, "dur": 0.7},
+    {"name": "bubble", "word": "आँखों", "gain": 0.35, "dur": 0.8},
+    {"name": "pop", "word": "क्यों", "gain": 0.6}
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "s1",
+   "scene": "saabut",
+   "say": "साबुत प्याज़ हाथ में लीजिए, आँखों को कुछ नहीं होता।",
+   "sfx": [
+    {"name": "pop", "word": "साबुत", "gain": 0.6},
+    {"name": "whoosh", "word": "हाथ", "gain": 0.4},
+    {"name": "ding", "word": "कुछ", "gain": 0.4}
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "k1",
+   "scene": "kosh",
+   "say": "क्योंकि उसकी हर कोशिका में दो रसायन अलग-अलग खानों में बंद रहते हैं।",
+   "sfx": [
+    {"name": "whoosh", "at": 0.05, "gain": 0.5, "dur": 0.8},
+    {"name": "tick", "word": "कोशिका", "gain": 0.6},
+    {"name": "pop", "word": "दो", "gain": 0.6},
+    {"name": "pop", "word": "रसायन", "gain": 0.6},
+    {"name": "clank", "word": "बंद", "gain": 0.4}
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "c1",
+   "scene": "gas",
+   "say": "चाकू ये दीवारें तोड़ देता है। दोनों रसायन मिलते हैं, और तीखी गैस बनती है।",
+   "sfx": [
+    {"name": "whoosh", "word": "चाकू", "gain": 0.5},
+    {"name": "thud", "word": "तोड़", "gain": 0.8},
+    {"name": "bubble", "word": "मिलते", "gain": 0.4, "dur": 0.9},
+    {"name": "hiss", "word": "गैस", "gain": 0.5, "dur": 1.0}
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "g1",
+   "scene": "aankh",
+   "say": "यह गैस उड़कर आँख तक पहुँचती है, और नसों में जलन पैदा करती है।",
+   "sfx": [
+    {"name": "whoosh", "word": "उड़कर", "gain": 0.45, "dur": 0.9},
+    {"name": "tick", "word": "पहुँचती", "gain": 0.6},
+    {"name": "tick", "word": "नसों", "gain": 0.7},
+    {"name": "hiss", "word": "जलन", "gain": 0.45}
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "d1",
+   "scene": "sandesh",
+   "say": "दिमाग़ को संदेश मिलता है, और वह आँसू भेजकर आँख धो देता है।",
+   "sfx": [
+    {"name": "whoosh", "word": "दिमाग़", "gain": 0.4, "dur": 0.5},
+    {"name": "ding", "word": "संदेश", "gain": 0.45},
+    {"name": "tick", "word": "वह", "gain": 0.6},
+    {"name": "bubble", "word": "भेजकर", "gain": 0.45, "dur": 1.1}
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "b1",
+   "scene": "bachaav",
+   "say": "असल में यह प्याज़ का हथियार है, ताकि कीड़े और जानवर उसे न खाएँ।",
+   "sfx": [
+    {"name": "thud", "word": "हथियार", "gain": 0.7},
+    {"name": "tick", "word": "कीड़े", "gain": 0.6},
+    {"name": "tick", "word": "जानवर", "gain": 0.6},
+    {"name": "hiss", "word": "न", "gain": 0.5},
+    {"name": "whoosh", "word": "खाएँ", "gain": 0.45}
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "n1",
+   "scene": "dhaar",
+   "say": "कुंद चाकू प्याज़ को दबाकर रस की फुहार उड़ाता है। धार तेज़ हो, तो फुहार कम उठती है।",
+   "sfx": [
+    {"name": "thud", "word": "कुंद", "gain": 0.6},
+    {"name": "thud", "word": "दबाकर", "gain": 0.7},
+    {"name": "hiss", "word": "फुहार", "gain": 0.5},
+    {"name": "ding", "word": "तेज़", "gain": 0.4},
+    {"name": "whoosh", "word": "कम", "gain": 0.35, "dur": 0.6}
+   ],
+   "gap": 0.55
+  },
+  {
+   "id": "e1",
+   "scene": "end",
+   "say": "यानी प्याज़ आपको रुलाता नहीं, बस अपना बचाव करता है।",
+   "sfx": [
+    {"name": "pop", "word": "प्याज़", "gain": 0.5},
+    {"name": "tick", "word": "नहीं", "gain": 0.7},
+    {"name": "thud", "word": "अपना", "gain": 0.6},
+    {"name": "ding", "word": "बचाव", "gain": 0.5}
+   ],
+   "gap": 0.16
+  }
+ ]
+}
