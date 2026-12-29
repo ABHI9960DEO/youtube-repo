@@ -1,0 +1,25 @@
+{
+ "title": "फटा हुआ QR कोड भी स्कैन कैसे हो जाता है? 📱 #shorts",
+ "description": "दुकान का QR कोड कोने से फटा है, फिर भी फ़ोन उसे पढ़ लेता है। वजह: असली जानकारी के साथ अतिरिक्त अंक भी छपे होते हैं, जिनसे फ़ोन खोया हुआ हिस्सा निकाल लेता है। काम की बात: कोड पर कुछ चिपकाना हो, तो तीन कोनों के बड़े निशान मत ढकिए।\n\n#विज्ञान #QRकोड #science\n\nइस वीडियो की आवाज़ AI से बनी है।\n\nSources:\n- https://www.qrcode.com/en/about/error_correction.html\n- https://www.denso-wave.com/en/system/qr/fundamental/qrcode/qrc/index.html\n- https://www.keyence.com/ss/products/auto_id/barcode_lecture/basic_2d/qr/\n- https://www.csfieldguide.org.nz/en/chapters/coding-error-control/qr-codes/\n- https://en.wikiversity.org/wiki/Reed%E2%80%93Solomon_codes_for_coders\n- https://www.techspot.com/news/76250-qr-codes-explained.html\n- https://maketecheasier.com/how-qr-codes-survive-damage/\n- https://www.pbs.org/wgbh/nova/article/reed-solomon-codes/",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "QR कोड कैसे काम करता है",
+  "फटा हुआ QR कोड",
+  "QR code kaise kaam karta hai",
+  "fata hua QR code scan kaise hota hai",
+  "how QR codes work",
+  "QR code error correction",
+  "Reed Solomon",
+  "QR कोड",
+  "shorts"
+ ],
+ "made_for_kids": false,
+ "default_language": "hi",
+ "default_audio_language": "hi",
+ "category_id": "27",
+ "privacy_status": "private",
+ "video_url": "https://raw.githubusercontent.com/ABHI9960DEO/youtube-repo/5f14e339fb985fd82250bee1564fa6adf127be00/video.mp4",
+ "sha256": "429efecaf760989a1948e7cd755199f76c4ca15aa7da162926538dd907653408"
+}
