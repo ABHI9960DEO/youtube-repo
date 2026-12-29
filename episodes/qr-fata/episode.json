@@ -1,0 +1,433 @@
+{
+ "slug": "qr-fata",
+ "format": "short",
+ "speed": 0.92,
+ "tail": 1.2,
+ "bpm": 102,
+ "title": "फटा हुआ QR कोड भी स्कैन कैसे हो जाता है? 📱 #shorts",
+ "description": "दुकान का QR कोड कोने से फटा है, फिर भी फ़ोन उसे पढ़ लेता है। वजह: असली जानकारी के साथ अतिरिक्त अंक भी छपे होते हैं, जिनसे फ़ोन खोया हुआ हिस्सा निकाल लेता है। काम की बात: कोड पर कुछ चिपकाना हो, तो तीन कोनों के बड़े निशान मत ढकिए।\n\n#विज्ञान #QRकोड #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "QR कोड कैसे काम करता है",
+  "फटा हुआ QR कोड",
+  "QR code kaise kaam karta hai",
+  "fata hua QR code scan kaise hota hai",
+  "how QR codes work",
+  "QR code error correction",
+  "Reed Solomon",
+  "QR कोड",
+  "shorts"
+ ],
+ "sources": [
+  "https://www.qrcode.com/en/about/error_correction.html",
+  "https://www.denso-wave.com/en/system/qr/fundamental/qrcode/qrc/index.html",
+  "https://www.keyence.com/ss/products/auto_id/barcode_lecture/basic_2d/qr/",
+  "https://www.csfieldguide.org.nz/en/chapters/coding-error-control/qr-codes/",
+  "https://en.wikiversity.org/wiki/Reed%E2%80%93Solomon_codes_for_coders",
+  "https://www.techspot.com/news/76250-qr-codes-explained.html",
+  "https://maketecheasier.com/how-qr-codes-survive-damage/",
+  "https://www.pbs.org/wgbh/nova/article/reed-solomon-codes/"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "dukaan",
+   "say": "दुकान का क्यूआर कोड फटा हुआ है, फिर भी भुगतान कैसे हो जाता है?",
+   "cap": "दुकान का QR कोड फटा हुआ है, फिर भी भुगतान कैसे हो जाता है?",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "दुकान",
+     "gain": 0.5
+    },
+    {
+     "name": "hiss",
+     "word": "फटा",
+     "gain": 0.55,
+     "dur": 0.5
+    },
+    {
+     "name": "thud",
+     "word": "फटा",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "है",
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "ding",
+     "word": "भुगतान",
+     "gain": 0.6
+    },
+    {
+     "name": "pop",
+     "word": "कैसे",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": "khaane",
+   "say": "इसमें काला चौकोर खाना यानी एक, और सफ़ेद यानी शून्य।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.5,
+     "dur": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "काला",
+     "gain": 0.5
+    },
+    {
+     "name": "pop",
+     "word": "एक",
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "word": "सफ़ेद",
+     "gain": 0.7
+    },
+    {
+     "name": "pop",
+     "word": "शून्य",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "शून्य",
+     "gain": 0.4,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": "atirikt",
+   "say": "राज़ यह है कि असली जानकारी के साथ अतिरिक्त अंक भी छपे होते हैं।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "tick",
+     "word": "राज़",
+     "gain": 0.6
+    },
+    {
+     "name": "bubble",
+     "word": "असली",
+     "gain": 0.4,
+     "dur": 0.7
+    },
+    {
+     "name": "bubble",
+     "word": "अतिरिक्त",
+     "gain": 0.45,
+     "dur": 0.8
+    },
+    {
+     "name": "whoosh",
+     "word": "छपे",
+     "gain": 0.5,
+     "dur": 0.5
+    },
+    {
+     "name": "thud",
+     "word": "छपे",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "scene": "jod",
+   "say": "मान लीजिए, काग़ज़ पर तीन और पाँच लिखे हैं, और उनका जोड़ आठ भी।",
+   "gap": 0.35,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.5,
+     "dur": 0.5
+    },
+    {
+     "name": "thud",
+     "word": "काग़ज़",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "word": "तीन",
+     "gain": 0.8
+    },
+    {
+     "name": "tick",
+     "word": "पाँच",
+     "gain": 0.8
+    },
+    {
+     "name": "pop",
+     "word": "जोड़",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "word": "आठ",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "scene": "jod",
+   "say": "अब पाँच वाला टुकड़ा फट जाए, तो भी आप उसे निकाल लेंगे।",
+   "gap": 0.6,
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "पाँच",
+     "gain": 0.7
+    },
+    {
+     "name": "hiss",
+     "word": "फट",
+     "gain": 0.6,
+     "dur": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "फट",
+     "gain": 0.6
+    },
+    {
+     "name": "pop",
+     "word": "तो",
+     "gain": 0.45
+    },
+    {
+     "name": "pop",
+     "word": "भी",
+     "gain": 0.45
+    },
+    {
+     "name": "pop",
+     "word": "आप",
+     "gain": 0.45
+    },
+    {
+     "name": "pop",
+     "word": "उसे",
+     "gain": 0.45
+    },
+    {
+     "name": "ding",
+     "word": "निकाल",
+     "gain": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "लेंगे",
+     "gain": 0.4,
+     "dur": 0.4
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "marammat",
+   "say": "फ़ोन भी इसी तरह, पर कठिन गणित से, खोया हुआ हिस्सा वापस बना लेता है।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.5,
+     "dur": 0.6
+    },
+    {
+     "name": "tick",
+     "word": "इसी",
+     "gain": 0.6
+    },
+    {
+     "name": "clank",
+     "word": "कठिन",
+     "gain": 0.4
+    },
+    {
+     "name": "whoosh",
+     "word": "गणित",
+     "gain": 0.4,
+     "dur": 0.7
+    },
+    {
+     "name": "bubble",
+     "word": "खोया",
+     "gain": 0.45,
+     "dur": 2.0
+    },
+    {
+     "name": "ding",
+     "word": "है",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "seema",
+   "say": "सबसे मज़बूत कोड में क़रीब तीस प्रतिशत जानकारी मिट जाए, तब भी वह पढ़ा जा सकता है।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "clank",
+     "word": "मज़बूत",
+     "gain": 0.45
+    },
+    {
+     "name": "thud",
+     "word": "तीस",
+     "gain": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "प्रतिशत",
+     "gain": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "जानकारी",
+     "gain": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "मिट",
+     "gain": 0.7
+    },
+    {
+     "name": "whoosh",
+     "word": "तब",
+     "gain": 0.5,
+     "dur": 0.7
+    },
+    {
+     "name": "ding",
+     "word": "पढ़ा",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "scene": "kone",
+   "say": "पर तीन कोनों के बड़े निशान बचाकर रखिए। फ़ोन इन्हीं से कोड ढूँढता है।",
+   "gap": 0.5,
+   "sfx": [
+    {
+     "name": "tick",
+     "word": "तीन",
+     "gain": 0.8
+    },
+    {
+     "name": "tick",
+     "word": "कोनों",
+     "gain": 0.8
+    },
+    {
+     "name": "tick",
+     "word": "बड़े",
+     "gain": 0.8
+    },
+    {
+     "name": "clank",
+     "word": "बचाकर",
+     "gain": 0.45
+    },
+    {
+     "name": "whoosh",
+     "word": "फ़ोन",
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "tick",
+     "word": "इन्हीं",
+     "gain": 0.7
+    },
+    {
+     "name": "whoosh",
+     "word": "ढूँढता",
+     "gain": 0.4,
+     "dur": 0.4
+    },
+    {
+     "name": "ding",
+     "word": "है",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": "end",
+   "say": "यानी क्यूआर कोड अपनी मरम्मत का सामान साथ लेकर चलता है।",
+   "cap": "यानी QR कोड अपनी मरम्मत का सामान साथ लेकर चलता है।",
+   "gap": 0.16,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "clank",
+     "word": "अपनी",
+     "gain": 0.4
+    },
+    {
+     "name": "pop",
+     "word": "मरम्मत",
+     "gain": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "सामान",
+     "gain": 0.6
+    },
+    {
+     "name": "clank",
+     "word": "साथ",
+     "gain": 0.35
+    },
+    {
+     "name": "ding",
+     "word": "चलता",
+     "gain": 0.5
+    }
+   ]
+  }
+ ]
+}
