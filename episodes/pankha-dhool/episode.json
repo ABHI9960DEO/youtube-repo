@@ -1,0 +1,478 @@
+{
+ "slug": "pankha-dhool",
+ "format": "short",
+ "speed": 0.92,
+ "tail": 1.2,
+ "bpm": 104,
+ "title": "चलते पंखे की पत्ती पर धूल क्यों जमती है? 🌀 #shorts",
+ "description": "पंखा काग़ज़ तक उड़ा देता है, फिर भी उसकी अपनी पत्तियों पर धूल जम जाती है। वजह: पत्ती को छूने वाली हवा उसी के साथ घूमती है, इसलिए महीन धूल तक झोंका पहुँचता ही नहीं। काम की बात: पंखा बंद कीजिए, पत्तियाँ पूरी तरह रुकने दीजिए, फिर नम कपड़े से पोंछिए। (बच्चे यह काम बड़ों पर छोड़ दें।)\n\n#विज्ञान #पंखा #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "पंखे पर धूल क्यों जमती है",
+  "पंखे की पत्ती पर धूल",
+  "pankhe par dhool kyun jamti hai",
+  "fan ki patti par dhool kyun jamti hai",
+  "why fan blades get dusty",
+  "dust on ceiling fan",
+  "boundary layer",
+  "घर का विज्ञान",
+  "पंखा",
+  "shorts"
+ ],
+ "sources": [
+  "https://indianapublicmedia.org/amomentofscience/why-fan-blades-stay-dirty.php",
+  "https://howeverythingworks.org/?p=387",
+  "https://www.scienceabc.com/eyeopeners/why-do-ceiling-fans-get-dusty-if-theyre-always-moving",
+  "https://www.nasa.gov/aeronautics/aero-stem/bga/boundary-layer/",
+  "https://howthingsfly.si.edu/node/85",
+  "https://www.explainthatstuff.com/aerodynamics.html",
+  "https://webspace.clarkson.edu/projects/crcd/public_html/me537/notes/particle_adhesion/particle_adhesion_page1.html",
+  "https://link.springer.com/doi/10.1007/978-1-4615-9531-1_10",
+  "https://stevenabbott.co.uk/practical-adhesion/partical-removal.php",
+  "https://sfera.unife.it/retrieve/c1c91f03-393e-47e6-bc03-c53768cd4017/Zanini_2025_J._Phys.__Conf._Ser._3063_012010.pdf",
+  "https://arxiv.org/abs/2301.01046v1",
+  "https://imponderables.com/why_do_ceiling.php",
+  "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/56.03.html",
+  "https://www.bobvila.com/articles/how-to-clean-ceiling-fans"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "kamra",
+   "say": "जो पंखा काग़ज़ तक उड़ा देता है, उसी की पत्तियों पर धूल क्यों जमती है?",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.45,
+     "dur": 1.0
+    },
+    {
+     "name": "whoosh",
+     "word": "काग़ज़",
+     "gain": 0.5,
+     "dur": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "उड़ा",
+     "gain": 0.55,
+     "dur": 0.7
+    },
+    {
+     "name": "whoosh",
+     "word": "उसी",
+     "gain": 0.5,
+     "dur": 0.7
+    },
+    {
+     "name": "thud",
+     "word": "धूल",
+     "gain": 0.7
+    },
+    {
+     "name": "pop",
+     "word": "क्यों",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": "saath",
+   "say": "पत्ती को छूने वाली हवा उसी से चिपककर साथ घूमती है।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.4,
+     "dur": 0.6
+    },
+    {
+     "name": "pop",
+     "word": "छूने",
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "word": "हवा",
+     "gain": 0.7
+    },
+    {
+     "name": "bubble",
+     "word": "चिपककर",
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "clank",
+     "word": "चिपककर",
+     "gain": 0.3
+    },
+    {
+     "name": "whoosh",
+     "word": "साथ",
+     "gain": 0.5,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "scene": "jhonka",
+   "say": "थोड़ी दूर हवा तेज़ है, पर सतह की महीन धूल को झोंका लगता ही नहीं।",
+   "gap": 0.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.45,
+     "dur": 0.7
+    },
+    {
+     "name": "whoosh",
+     "word": "तेज़",
+     "gain": 0.55,
+     "dur": 0.8
+    },
+    {
+     "name": "pop",
+     "word": "सतह",
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "word": "महीन",
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "word": "धूल",
+     "gain": 0.7
+    },
+    {
+     "name": "whoosh",
+     "word": "झोंका",
+     "gain": 0.65,
+     "dur": 1.0
+    },
+    {
+     "name": "ding",
+     "word": "नहीं",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "scene": "kinara",
+   "say": "पत्ती का अगला किनारा हवा को चीरता है, और कण उससे टकराते हैं।",
+   "gap": 0.3,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "pop",
+     "word": "अगला",
+     "gain": 0.55
+    },
+    {
+     "name": "whoosh",
+     "word": "चीरता",
+     "gain": 0.6,
+     "dur": 0.7
+    },
+    {
+     "name": "tick",
+     "word": "कण",
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "word": "उससे",
+     "gain": 0.7
+    },
+    {
+     "name": "thud",
+     "word": "टकराते",
+     "gain": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "हैं",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "scene": "kinara",
+   "say": "इसलिए सबसे मोटी परत वहीं जमती है।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.45,
+     "dur": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "मोटी",
+     "gain": 0.7
+    },
+    {
+     "name": "pop",
+     "word": "परत",
+     "gain": 0.5
+    },
+    {
+     "name": "ding",
+     "word": "वहीं",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": "chipak",
+   "say": "कण छूते ही चिपक जाते हैं।",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.0,
+     "gain": 0.4,
+     "dur": 0.4
+    },
+    {
+     "name": "thud",
+     "word": "छूते",
+     "gain": 0.8
+    },
+    {
+     "name": "clank",
+     "word": "चिपक",
+     "gain": 0.45
+    },
+    {
+     "name": "thud",
+     "word": "जाते",
+     "gain": 0.5
+    },
+    {
+     "name": "thud",
+     "word": "हैं",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": "bijli",
+   "say": "रगड़ से बनी हल्की बिजली भी उन्हें वैसे ही खींच सकती है, जैसे कंघी काग़ज़ को।",
+   "gap": 0.5,
+   "sfx": [
+    {
+     "name": "hiss",
+     "word": "रगड़",
+     "gain": 0.5,
+     "dur": 0.9
+    },
+    {
+     "name": "hiss",
+     "word": "बिजली",
+     "gain": 0.45,
+     "dur": 0.4
+    },
+    {
+     "name": "tick",
+     "word": "बिजली",
+     "gain": 0.8
+    },
+    {
+     "name": "tick",
+     "word": "भी",
+     "gain": 0.7
+    },
+    {
+     "name": "whoosh",
+     "word": "खींच",
+     "gain": 0.55,
+     "dur": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "सकती",
+     "gain": 0.45
+    },
+    {
+     "name": "whoosh",
+     "word": "जैसे",
+     "gain": 0.45,
+     "dur": 0.4
+    },
+    {
+     "name": "tick",
+     "word": "कंघी",
+     "gain": 0.8
+    },
+    {
+     "name": "bubble",
+     "word": "काग़ज़",
+     "gain": 0.5,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "scene": "mez",
+   "say": "अब धूल भरी मेज़ पर फूँक मारिए। मोटे कण उड़ेंगे, महीन परत वहीं रहेगी।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.03,
+     "gain": 0.4,
+     "dur": 0.4
+    },
+    {
+     "name": "tick",
+     "word": "धूल",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "फूँक",
+     "gain": 0.7,
+     "dur": 1.2
+    },
+    {
+     "name": "pop",
+     "word": "मोटे",
+     "gain": 0.55
+    },
+    {
+     "name": "whoosh",
+     "word": "उड़ेंगे",
+     "gain": 0.6,
+     "dur": 0.7
+    },
+    {
+     "name": "pop",
+     "word": "महीन",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "word": "परत",
+     "gain": 0.7
+    },
+    {
+     "name": "ding",
+     "word": "वहीं",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "scene": "kapda",
+   "say": "उसे छूकर हटाना पड़ेगा, इसलिए पंखा बंद करके नम कपड़े से पोंछिए।",
+   "gap": 0.5,
+   "sfx": [
+    {
+     "name": "thud",
+     "word": "छूकर",
+     "gain": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "हटाना",
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "पंखा",
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "clank",
+     "word": "बंद",
+     "gain": 0.6
+    },
+    {
+     "name": "bubble",
+     "word": "नम",
+     "gain": 0.4,
+     "dur": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "पोंछिए",
+     "gain": 0.6,
+     "dur": 0.7
+    },
+    {
+     "name": "ding",
+     "word": "पोंछिए",
+     "at": 0.65,
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": "end",
+   "say": "यानी पंखा सबको हवा देता है, बस अपनी धूल को नहीं।",
+   "gap": 0.16,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "पंखा",
+     "gain": 0.4,
+     "dur": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "सबको",
+     "gain": 0.5,
+     "dur": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "हवा",
+     "gain": 0.45,
+     "dur": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "बस",
+     "gain": 0.5,
+     "dur": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "धूल",
+     "gain": 0.65
+    },
+    {
+     "name": "ding",
+     "word": "नहीं",
+     "gain": 0.5
+    }
+   ]
+  }
+ ]
+}
