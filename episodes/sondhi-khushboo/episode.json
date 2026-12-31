@@ -1,0 +1,497 @@
+{
+ "slug": "sondhi-khushboo",
+ "format": "short",
+ "speed": 0.92,
+ "tail": 1.5,
+ "bpm": 96,
+ "title": "पहली बारिश की सोंधी खुशबू कहाँ से आती है? 🌧️ #shorts",
+ "description": "बारिश के पानी में महक नहीं होती, फिर भी पहली बूँदें गिरते ही सोंधी खुशबू फैल जाती है। वजह ज़मीन में है: मिट्टी के जीवाणुओं का बनाया रसायन (जियोस्मिन) और सूखे दिनों में जमा हुआ पौधों का तेल। बूँद के भीतर फँसे हवा के बुलबुले फूटते हैं और यह महक फुहार बनकर हवा में उड़ जाती है। कन्नौज में इसी महक का इत्र बनता है, जिसे मिट्टी का इत्र कहते हैं।\n\n#विज्ञान #बारिश #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "पहली बारिश की खुशबू",
+  "सोंधी खुशबू",
+  "मिट्टी की खुशबू",
+  "mitti ki khushboo kyun aati hai",
+  "barish ki khushboo kahan se aati hai",
+  "petrichor in hindi",
+  "petrichor",
+  "geosmin",
+  "smell of rain",
+  "मिट्टी का इत्र",
+  "कन्नौज",
+  "shorts"
+ ],
+ "sources": [
+  "https://meche.mit.edu/node/330",
+  "https://www.eurekalert.org/news-releases/585382",
+  "https://metoffice.gov.uk/learning/precipitation/rain/petrichor",
+  "https://theconversation.com/why-you-can-smell-rain-101507",
+  "https://www.jic.ac.uk/press-release/research-unearths-the-science-behind-the-smell-of-spri",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11261619/",
+  "https://www.popsci.com/science/smell-of-rain-petrichor-science/",
+  "https://www.yumda.com/en/news/1184118/how-we-perceive-earthy-odors.html",
+  "https://en.wikipedia.org/wiki/Petrichor",
+  "https://sciencenotes.org/petrichor-and-geosmin-the-smell-of-rain/",
+  "https://www.usgs.gov/water-science-school/science/water-properties-information-topic",
+  "https://bigthink.com/high-culture/mitti-attar-rain-perfume/",
+  "https://www.nationalgeographic.com/travel/article/how-did-kannauj-become-a-perfume-capital"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "pehli",
+   "say": "पानी में महक नहीं होती, फिर पहली बारिश में सोंधी खुशबू कहाँ से आती है?",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.02,
+     "gain": 0.4,
+     "dur": 0.9
+    },
+    {
+     "name": "bubble",
+     "word": "महक",
+     "gain": 0.35,
+     "dur": 0.4
+    },
+    {
+     "name": "whoosh",
+     "word": "पहली",
+     "gain": 0.55,
+     "dur": 0.35
+    },
+    {
+     "name": "thud",
+     "word": "बारिश",
+     "gain": 0.9
+    },
+    {
+     "name": "tick",
+     "word": "बारिश",
+     "gain": 0.7,
+     "at": 0.22
+    },
+    {
+     "name": "tick",
+     "word": "सोंधी",
+     "gain": 0.7
+    },
+    {
+     "name": "whoosh",
+     "word": "खुशबू",
+     "gain": 0.45,
+     "dur": 0.9
+    },
+    {
+     "name": "pop",
+     "word": "कहाँ",
+     "gain": 0.7
+    },
+    {
+     "name": "tick",
+     "word": "आती",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": "uthti",
+   "say": "यह महक बादल से नहीं, मिट्टी से उठती है।",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.02,
+     "gain": 0.4,
+     "dur": 0.5
+    },
+    {
+     "name": "pop",
+     "word": "बादल",
+     "gain": 0.55
+    },
+    {
+     "name": "clank",
+     "word": "नहीं",
+     "gain": 0.5
+    },
+    {
+     "name": "thud",
+     "word": "मिट्टी",
+     "gain": 0.85
+    },
+    {
+     "name": "whoosh",
+     "word": "उठती",
+     "gain": 0.5,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "scene": "jeevanu",
+   "say": "मिट्टी के नन्हे जीवाणु एक महकदार रसायन बनाते हैं।",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.02,
+     "gain": 0.5,
+     "dur": 0.7
+    },
+    {
+     "name": "tick",
+     "word": "नन्हे",
+     "gain": 0.6
+    },
+    {
+     "name": "pop",
+     "word": "जीवाणु",
+     "gain": 0.55
+    },
+    {
+     "name": "bubble",
+     "word": "महकदार",
+     "gain": 0.45,
+     "dur": 0.8
+    },
+    {
+     "name": "ding",
+     "word": "रसायन",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "word": "बनाते",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "scene": "taal",
+   "say": "दो_सौ ओलंपिक स्विमिंग पूल में घुला इसका एक चम्मच भी हमारी नाक पकड़ लेती है।",
+   "cap": "200 ओलंपिक स्विमिंग पूल में घुला इसका एक चम्मच भी हमारी नाक पकड़ लेती है।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "bubble",
+     "at": 0.02,
+     "gain": 0.35,
+     "dur": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "स्विमिंग",
+     "gain": 0.55,
+     "dur": 0.9
+    },
+    {
+     "name": "pop",
+     "word": "घुला",
+     "gain": 0.5
+    },
+    {
+     "name": "clank",
+     "word": "चम्मच",
+     "gain": 0.45
+    },
+    {
+     "name": "bubble",
+     "word": "भी",
+     "gain": 0.45,
+     "dur": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "नाक",
+     "gain": 0.5,
+     "dur": 0.8
+    },
+    {
+     "name": "ding",
+     "word": "पकड़",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "scene": "sookhe",
+   "say": "सूखे दिनों में पौधों का तेल भी मिट्टी में जमा होता है।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "hiss",
+     "at": 0.05,
+     "gain": 0.4,
+     "dur": 0.9
+    },
+    {
+     "name": "whoosh",
+     "word": "दिनों",
+     "gain": 0.35,
+     "dur": 0.7
+    },
+    {
+     "name": "pop",
+     "word": "पौधों",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "word": "तेल",
+     "gain": 0.7
+    },
+    {
+     "name": "bubble",
+     "word": "तेल",
+     "gain": 0.35,
+     "dur": 0.7
+    },
+    {
+     "name": "thud",
+     "word": "जमा",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "scene": "boond",
+   "say": "अब बूँद गिरती है, और मिट्टी के छेदों की हवा उसमें फँस जाती है।",
+   "gap": 0.3,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "बूँद",
+     "gain": 0.55,
+     "dur": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "गिरती",
+     "gain": 1.0,
+     "at": 0.12
+    },
+    {
+     "name": "pop",
+     "word": "छेदों",
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "word": "हवा",
+     "gain": 0.7
+    },
+    {
+     "name": "bubble",
+     "word": "फँस",
+     "gain": 0.6,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "scene": "phuhaar",
+   "say": "बुलबुले ऊपर भागते हैं, और फूटकर महकती फुहार उड़ाते हैं।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "bubble",
+     "at": 0.02,
+     "gain": 0.6,
+     "dur": 1.3
+    },
+    {
+     "name": "whoosh",
+     "word": "ऊपर",
+     "gain": 0.4,
+     "dur": 0.7
+    },
+    {
+     "name": "pop",
+     "word": "फूटकर",
+     "gain": 1.0
+    },
+    {
+     "name": "tick",
+     "word": "फूटकर",
+     "gain": 0.8,
+     "at": 0.09
+    },
+    {
+     "name": "hiss",
+     "word": "महकती",
+     "gain": 0.4,
+     "dur": 0.9
+    },
+    {
+     "name": "pop",
+     "word": "फुहार",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "उड़ाते",
+     "gain": 0.5,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "halki",
+   "say": "हल्की बारिश में यह फुहार ज़्यादा उठती है, तेज़ में कम।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.05,
+     "gain": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 0.25,
+     "gain": 0.5
+    },
+    {
+     "name": "tick",
+     "at": 0.45,
+     "gain": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "फुहार",
+     "gain": 0.45,
+     "dur": 0.8
+    },
+    {
+     "name": "ding",
+     "word": "ज़्यादा",
+     "gain": 0.35
+    },
+    {
+     "name": "whoosh",
+     "word": "तेज़",
+     "gain": 0.8,
+     "dur": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "तेज़",
+     "gain": 0.8
+    },
+    {
+     "name": "thud",
+     "word": "कम",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": "kannauj",
+   "say": "अब कन्नौज चलिए। वहाँ पकी मिट्टी उबालकर यही महक इत्र में उतारी जाती है।",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.02,
+     "gain": 0.45,
+     "dur": 0.6
+    },
+    {
+     "name": "pop",
+     "word": "कन्नौज",
+     "gain": 0.6
+    },
+    {
+     "name": "clank",
+     "word": "पकी",
+     "gain": 0.45
+    },
+    {
+     "name": "clank",
+     "word": "मिट्टी",
+     "gain": 0.4
+    },
+    {
+     "name": "bubble",
+     "word": "उबालकर",
+     "gain": 0.6,
+     "dur": 1.2
+    },
+    {
+     "name": "hiss",
+     "word": "उबालकर",
+     "gain": 0.35,
+     "dur": 0.8
+    },
+    {
+     "name": "whoosh",
+     "word": "महक",
+     "gain": 0.45,
+     "dur": 0.7
+    },
+    {
+     "name": "ding",
+     "word": "इत्र",
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "word": "उतारी",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": "jaagi",
+   "say": "बारिश खुशबू लाती नहीं, मिट्टी में सोई महक को जगाती है।",
+   "gap": 0.16,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "word": "बारिश",
+     "gain": 0.45,
+     "dur": 0.6
+    },
+    {
+     "name": "tick",
+     "word": "लाती",
+     "gain": 0.5
+    },
+    {
+     "name": "thud",
+     "word": "मिट्टी",
+     "gain": 0.6
+    },
+    {
+     "name": "bubble",
+     "word": "सोई",
+     "gain": 0.25,
+     "dur": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "जगाती",
+     "gain": 0.6,
+     "dur": 1.1
+    },
+    {
+     "name": "ding",
+     "word": "जगाती",
+     "gain": 0.5
+    }
+   ]
+  }
+ ]
+}
