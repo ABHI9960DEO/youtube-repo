@@ -1,0 +1,431 @@
+{
+ "slug": "petrol-nozzle",
+ "format": "short",
+ "speed": 0.92,
+ "tail": 1.6,
+ "bpm": 100,
+ "title": "पेट्रोल पंप का नोज़ल अपने आप बंद कैसे हो जाता है? ⛽ #shorts",
+ "description": "टंकी भरते ही नोज़ल खट से बंद हो जाता है, और इसके लिए बिजली भी नहीं चाहिए। नोज़ल के मुँह के पास एक नन्हा छेद होता है, जिससे वह लगातार हवा खींचता है। पेट्रोल ऊपर आकर इस छेद को ढक दे, तो हवा रुक जाती है, भीतर की लचीली झिल्ली खिंचती है और खटका छूट जाता है। नोज़ल रुकने के बाद और पेट्रोल न भरवाएँ: गरम होने पर पेट्रोल फैलता है, उसे खाली जगह चाहिए।\n\n#विज्ञान #पेट्रोलपंप #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "पेट्रोल पंप",
+  "पेट्रोल पंप का नोज़ल",
+  "petrol pump nozzle auto cut off",
+  "petrol pump nozzle kaise band hota hai",
+  "auto cut off kaise kaam karta hai",
+  "how petrol nozzle stops automatically",
+  "venturi effect in hindi",
+  "वेंचुरी",
+  "टंकी फुल",
+  "how things work hindi",
+  "shorts"
+ ],
+ "sources": [
+  "https://auto.howstuffworks.com/question25.htm",
+  "https://www.mentalfloss.com/article/28113/how-gas-pump-knows-when-shut",
+  "https://www.scienceabc.com/pure-sciences/how-does-the-gas-pump-automatically-shut-off-when-the-tank-is-full.html",
+  "https://patents.google.com/patent/US2582195",
+  "https://www.hagerty.com/media/maintenance-and-tech/how-the-venturi-effect-enables-gas-pump-shutoffs-and-carburetors/",
+  "https://en.wikipedia.org/wiki/Venturi_effect",
+  "https://www.sciencelearn.org.nz/images/4756-if-we-remove-all-the-air-from-a-space-we-can-feel-the-air-outside-pushing-to-get-in",
+  "https://schoolphysics.co.uk/age11-14/Mechanics/Statics/text/Air_pressure/index.html",
+  "https://jalopnik.com/this-is-why-the-gas-pump-keeps-shutting-off-on-you-all-1842036809",
+  "https://www.mentalfloss.com/article/624098/reason-why-gas-pump-nozzle-always-shuts-off",
+  "https://m.hondacarindia.com/ownersmanual/webom/eng/jazz/2016/details/106278046-11688",
+  "https://autocarindia.com/advice/should-you-fill-your-car-suvs-tank-to-the-brim-430039"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "pump",
+   "say": "टंकी भर गई है, यह पेट्रोल पंप के नोज़ल को कैसे पता चलता है?",
+   "gap": 0.52,
+   "sfx": [
+    {
+     "name": "bubble",
+     "at": 0.02,
+     "gain": 0.5,
+     "dur": 1.0
+    },
+    {
+     "name": "clank",
+     "word": "है",
+     "gain": 0.75
+    },
+    {
+     "name": "thud",
+     "word": "है",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "पेट्रोल",
+     "gain": 0.4,
+     "dur": 0.7
+    },
+    {
+     "name": "tick",
+     "word": "नोज़ल",
+     "gain": 0.7
+    },
+    {
+     "name": "pop",
+     "word": "कैसे",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": "chhed",
+   "say": "इसमें कंप्यूटर नहीं, बस मुँह के पास एक नन्हा छेद है।",
+   "gap": 0.52,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.02,
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "pop",
+     "word": "कंप्यूटर",
+     "gain": 0.55
+    },
+    {
+     "name": "clank",
+     "word": "नहीं",
+     "gain": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "मुँह",
+     "gain": 0.45,
+     "dur": 0.6
+    },
+    {
+     "name": "tick",
+     "word": "नन्हा",
+     "gain": 0.7
+    },
+    {
+     "name": "ding",
+     "word": "छेद",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "scene": "nali",
+   "say": "छेद से एक पतली नली हत्थे तक जाती है।",
+   "gap": 0.52,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.02,
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "tick",
+     "word": "छेद",
+     "gain": 0.7
+    },
+    {
+     "name": "whoosh",
+     "word": "पतली",
+     "gain": 0.5,
+     "dur": 1.0
+    },
+    {
+     "name": "pop",
+     "word": "हत्थे",
+     "gain": 0.6
+    },
+    {
+     "name": "ding",
+     "word": "जाती",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "scene": "sankra",
+   "say": "वहाँ सँकरे रास्ते से भागता पेट्रोल नली से हवा खींचता है।",
+   "gap": 0.52,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.02,
+     "gain": 0.5,
+     "dur": 0.6
+    },
+    {
+     "name": "clank",
+     "word": "सँकरे",
+     "gain": 0.4
+    },
+    {
+     "name": "whoosh",
+     "word": "भागता",
+     "gain": 0.6,
+     "dur": 0.9
+    },
+    {
+     "name": "pop",
+     "word": "नली",
+     "gain": 0.5
+    },
+    {
+     "name": "bubble",
+     "word": "हवा",
+     "gain": 0.5,
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": "dhakna",
+   "say": "टंकी भरते ही पेट्रोल छेद ढक देता है, और हवा रुक जाती है।",
+   "gap": 0.52,
+   "sfx": [
+    {
+     "name": "bubble",
+     "at": 0.02,
+     "gain": 0.5,
+     "dur": 1.3
+    },
+    {
+     "name": "whoosh",
+     "word": "पेट्रोल",
+     "gain": 0.4,
+     "dur": 0.8
+    },
+    {
+     "name": "thud",
+     "word": "ढक",
+     "gain": 0.8
+    },
+    {
+     "name": "tick",
+     "word": "हवा",
+     "gain": 0.6
+    },
+    {
+     "name": "clank",
+     "word": "रुक",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": "botal",
+   "say": "अब खाली बोतल से हवा खींचिए। वह पिचक जाती है।",
+   "gap": 0.52,
+   "sfx": [
+    {
+     "name": "pop",
+     "word": "खाली",
+     "gain": 0.5
+    },
+    {
+     "name": "whoosh",
+     "word": "हवा",
+     "gain": 0.55,
+     "dur": 0.9
+    },
+    {
+     "name": "clank",
+     "word": "पिचक",
+     "gain": 0.45
+    },
+    {
+     "name": "tick",
+     "word": "पिचक",
+     "at": 0.08,
+     "gain": 0.9
+    },
+    {
+     "name": "tick",
+     "word": "पिचक",
+     "at": 0.2,
+     "gain": 0.8
+    },
+    {
+     "name": "thud",
+     "word": "जाती",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "scene": "jhilli",
+   "say": "ऐसे ही नोज़ल की झिल्ली खिंचती है, और खटका छूटते ही रास्ता बंद हो जाता है।",
+   "gap": 0.62,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.02,
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "pop",
+     "word": "झिल्ली",
+     "gain": 0.55
+    },
+    {
+     "name": "whoosh",
+     "word": "खिंचती",
+     "gain": 0.5,
+     "dur": 0.6
+    },
+    {
+     "name": "tick",
+     "word": "खटका",
+     "gain": 0.9
+    },
+    {
+     "name": "clank",
+     "word": "छूटते",
+     "gain": 0.6
+    },
+    {
+     "name": "thud",
+     "word": "बंद",
+     "gain": 1.0
+    },
+    {
+     "name": "clank",
+     "word": "बंद",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "chheenta",
+   "say": "तेज़ छींटे भी छेद ढक दें, तो नोज़ल पहले ही रुक जाता है।",
+   "gap": 0.52,
+   "sfx": [
+    {
+     "name": "hiss",
+     "at": 0.02,
+     "gain": 0.4,
+     "dur": 0.9
+    },
+    {
+     "name": "whoosh",
+     "word": "तेज़",
+     "gain": 0.5,
+     "dur": 0.6
+    },
+    {
+     "name": "bubble",
+     "word": "छींटे",
+     "gain": 0.5,
+     "dur": 0.8
+    },
+    {
+     "name": "thud",
+     "word": "ढक",
+     "gain": 0.6
+    },
+    {
+     "name": "clank",
+     "word": "रुक",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "scene": "jagah",
+   "say": "नोज़ल रुकने के बाद और मत भरवाइए। पेट्रोल को फैलने की जगह चाहिए।",
+   "gap": 0.52,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.02,
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "clank",
+     "word": "मत",
+     "gain": 0.55
+    },
+    {
+     "name": "hiss",
+     "word": "पेट्रोल",
+     "gain": 0.3,
+     "dur": 0.8
+    },
+    {
+     "name": "whoosh",
+     "word": "फैलने",
+     "gain": 0.45,
+     "dur": 0.9
+    },
+    {
+     "name": "pop",
+     "word": "की",
+     "gain": 0.6
+    },
+    {
+     "name": "ding",
+     "word": "जगह",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": "ant",
+   "say": "यानी नोज़ल टंकी नहीं देखता। हवा रुकी, तो वह भी रुका।",
+   "gap": 0.16,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.02,
+     "gain": 0.45,
+     "dur": 0.5
+    },
+    {
+     "name": "tick",
+     "word": "नहीं",
+     "gain": 0.6
+    },
+    {
+     "name": "whoosh",
+     "word": "हवा",
+     "gain": 0.4,
+     "dur": 0.4
+    },
+    {
+     "name": "thud",
+     "word": "रुकी",
+     "gain": 0.6
+    },
+    {
+     "name": "clank",
+     "word": "रुका",
+     "gain": 0.75
+    },
+    {
+     "name": "ding",
+     "word": "रुका",
+     "gain": 0.5,
+     "at": 0.35
+    }
+   ]
+  }
+ ]
+}
