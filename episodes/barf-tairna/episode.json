@@ -1,0 +1,50 @@
+{
+ "slug": "barf-tairna",
+ "format": "short",
+ "speed": 0.92,
+ "tail": 1.6,
+ "bpm": 98,
+ "title": "बर्फ़ भी पानी है, फिर पानी में डूबती क्यों नहीं? 🧊 #shorts",
+ "description": "ज़्यादातर चीज़ें जमकर सिकुड़ती हैं, पर पानी जमकर करीब 9 प्रतिशत फैल जाता है। जमते समय उसके नन्हे कण छह कोनों वाले घेरे बनाते हैं और बीच में जगह छूट जाती है। वज़न उतना ही रहता है, जगह बढ़ जाती है, इसलिए बर्फ़ पानी पर तैरती है। काम की बात: फ्रीज़र में बोतल लबालब भरकर न रखें, काँच की बोतल तो बिलकुल नहीं।\n\n#विज्ञान #बर्फ़ #science",
+ "tags": [
+  "विज्ञान",
+  "हिंदी में विज्ञान",
+  "science in hindi",
+  "बर्फ़",
+  "बर्फ़ पानी पर क्यों तैरती है",
+  "barf pani par kyu tairti hai",
+  "why does ice float on water",
+  "ice floats on water in hindi",
+  "पानी जमने पर क्यों फैलता है",
+  "water expands on freezing",
+  "आंचार झील",
+  "density in hindi",
+  "how things work hindi",
+  "shorts"
+ ],
+ "sources": [
+  "https://www.usgs.gov/water-science-school/science/water-density",
+  "https://van.physics.illinois.edu/ask/listing/16809",
+  "https://hyperphysics.phy-astr.gsu.edu/hbase/Chemical/waterdens.html",
+  "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/15:_Water/15.02:_Structure_of_Ice",
+  "https://conceptualacademy.com/sites/default/files/CC0801b.pdf",
+  "https://ntrs.nasa.gov/api/citations/19900016958/downloads/19900016958.pdf",
+  "https://edu.rsc.org/resources/water-expands-when-it-freezes/407.article",
+  "https://nchfp.uga.edu/how/freeze/freeze-general-information/containers-for-freezing/",
+  "https://extension.psu.edu/why-allow-headspace-when-canning-and-freezing-food",
+  "https://www.amarujala.com/video/jammu-and-kashmir/srinagar/video-kashmiri-fishermen-catch-fish-by-cutting-ice-in-anchar-lake",
+  "https://scroll.in/video/948621/scroll_in"
+ ],
+ "lines": [
+  {"id": "h1", "scene": "gilaas", "say": "बर्फ़ भी पानी ही है, तो वह पानी में डूबती क्यों नहीं?", "gap": 0.5, "sfx": [{"name": "whoosh", "at": 0.02, "gain": 0.45, "dur": 0.3}, {"name": "thud", "word": "बर्फ़", "at": -0.1, "gain": 0.6}, {"name": "bubble", "word": "बर्फ़", "at": 0.02, "gain": 0.5, "dur": 0.9}, {"name": "tick", "word": "पानी", "gain": 0.6}, {"name": "whoosh", "word": "डूबती", "at": -0.1, "gain": 0.5, "dur": 0.4}, {"name": "bubble", "word": "डूबती", "at": 0.05, "gain": 0.35, "dur": 0.5}, {"name": "pop", "word": "क्यों", "gain": 0.7}, {"name": "bubble", "word": "नहीं", "at": -0.08, "gain": 0.45, "dur": 0.5}]},
+  {"id": "m1", "scene": "mom", "say": "जमा हुआ मोम तो पिघले मोम में डूब जाता है।", "gap": 0.5, "sfx": [{"name": "whoosh", "at": 0.02, "gain": 0.4, "dur": 0.5}, {"name": "pop", "word": "जमा", "gain": 0.5}, {"name": "pop", "word": "पिघले", "gain": 0.5}, {"name": "whoosh", "word": "डूब", "at": -0.2, "gain": 0.45, "dur": 0.3}, {"name": "bubble", "word": "डूब", "at": 0, "gain": 0.5, "dur": 0.5}, {"name": "thud", "word": "जाता", "gain": 1.0}, {"name": "ding", "word": "जाता", "at": 0.15, "gain": 0.3}]},
+  {"id": "u1", "scene": "ulta", "say": "मोम जमकर सिकुड़ता है, पर पानी जमकर फैलता है।", "gap": 0.5, "sfx": [{"name": "whoosh", "at": 0.0, "gain": 0.55, "dur": 0.4}, {"name": "tick", "word": "मोम", "gain": 0.6}, {"name": "whoosh", "word": "सिकुड़ता", "at": -0.1, "gain": 0.45, "dur": 0.5}, {"name": "thud", "word": "सिकुड़ता", "at": 0.1, "gain": 0.5}, {"name": "tick", "word": "पानी", "gain": 0.6}, {"name": "hiss", "word": "पानी", "at": 0.25, "gain": 0.35, "dur": 0.5}, {"name": "pop", "word": "फैलता", "gain": 0.7}, {"name": "clank", "word": "फैलता", "at": 0.05, "gain": 0.4}]},
+  {"id": "k1", "scene": "kan", "say": "पानी के नन्हे कण पास-पास घूमते रहते हैं।", "gap": 0.45, "sfx": [{"name": "pop", "at": 0.02, "gain": 0.5}, {"name": "whoosh", "word": "नन्हे", "at": -0.2, "gain": 0.65, "dur": 0.6}, {"name": "pop", "word": "कण", "gain": 0.6}, {"name": "bubble", "word": "पास-पास", "at": 0, "gain": 0.5, "dur": 1.6}, {"name": "tick", "word": "पास-पास", "gain": 0.6}]},
+  {"id": "k2", "scene": "jaal", "say": "जमते ही वे छह कोनों वाले घेरे बनाते हैं, और बीच में जगह छूट जाती है।", "gap": 0.5, "sfx": [{"name": "hiss", "at": 0.05, "gain": 0.4, "dur": 0.9}, {"name": "tick", "word": "छह", "gain": 0.9}, {"name": "tick", "word": "छह", "at": 0.085, "gain": 0.9}, {"name": "tick", "word": "छह", "at": 0.17, "gain": 0.9}, {"name": "tick", "word": "छह", "at": 0.255, "gain": 0.9}, {"name": "tick", "word": "छह", "at": 0.34, "gain": 0.9}, {"name": "tick", "word": "छह", "at": 0.425, "gain": 0.9}, {"name": "clank", "word": "घेरे", "gain": 0.45}, {"name": "whoosh", "word": "बीच", "at": -0.1, "gain": 0.45, "dur": 0.6}, {"name": "ding", "word": "जगह", "gain": 0.45}, {"name": "pop", "word": "छूट", "gain": 0.6}]},
+  {"id": "g1", "scene": "ginti", "say": "इसलिए ग्यारह गिलास पानी से करीब बारह गिलास बर्फ़ बनती है।", "cap": "इसलिए 11 गिलास पानी से करीब 12 गिलास बर्फ़ बनती है।", "gap": 0.5, "sfx": [{"name": "tick", "at": 0.05, "gain": 0.6}, {"name": "tick", "at": 0.16, "gain": 0.6}, {"name": "tick", "at": 0.27, "gain": 0.6}, {"name": "tick", "at": 0.38, "gain": 0.6}, {"name": "tick", "at": 0.49, "gain": 0.6}, {"name": "tick", "at": 0.6, "gain": 0.6}, {"name": "hiss", "word": "पानी", "at": 0, "gain": 0.4, "dur": 0.5}, {"name": "whoosh", "word": "करीब", "at": 0, "gain": 0.4, "dur": 0.9}, {"name": "ding", "word": "12", "gain": 0.5}, {"name": "tick", "word": "12", "at": 0.15, "gain": 0.7}, {"name": "tick", "word": "12", "at": 0.3, "gain": 0.7}, {"name": "tick", "word": "12", "at": 0.45, "gain": 0.7}, {"name": "thud", "word": "बर्फ़", "gain": 0.6}]},
+  {"id": "w1", "scene": "tarazu", "say": "वज़न उतना ही, पर जगह ज़्यादा। इसलिए बर्फ़ पानी पर तैरती है।", "gap": 0.5, "sfx": [{"name": "whoosh", "at": 0.02, "gain": 0.35, "dur": 0.5}, {"name": "clank", "word": "वज़न", "gain": 0.45}, {"name": "tick", "word": "उतना", "gain": 0.6}, {"name": "pop", "word": "जगह", "gain": 0.6}, {"name": "ding", "word": "ज़्यादा", "gain": 0.35}, {"name": "whoosh", "word": "इसलिए", "at": -0.1, "gain": 0.55, "dur": 0.5}, {"name": "thud", "word": "बर्फ़", "at": 0.06, "gain": 0.8}, {"name": "bubble", "word": "बर्फ़", "at": 0.1, "gain": 0.55, "dur": 1.0}, {"name": "pop", "word": "तैरती", "gain": 0.5}]},
+  {"id": "b1", "scene": "botal", "say": "यही फैलाव फ्रीज़र में लबालब भरी बोतल फोड़ सकता है। थोड़ी जगह छोड़िए।", "gap": 0.5, "sfx": [{"name": "whoosh", "at": 0.02, "gain": 0.4, "dur": 0.5}, {"name": "hiss", "word": "फैलाव", "at": 0, "gain": 0.3, "dur": 0.9}, {"name": "tick", "word": "फ्रीज़र", "gain": 0.6}, {"name": "pop", "word": "लबालब", "gain": 0.5}, {"name": "tick", "word": "बोतल", "gain": 0.8}, {"name": "tick", "word": "बोतल", "at": 0.18, "gain": 0.9}, {"name": "clank", "word": "फोड़", "gain": 1.0}, {"name": "thud", "word": "फोड़", "gain": 0.9}, {"name": "hiss", "word": "फोड़", "at": 0.03, "gain": 0.5, "dur": 0.5}, {"name": "whoosh", "word": "थोड़ी", "at": -0.25, "gain": 0.45, "dur": 0.4}, {"name": "pop", "word": "जगह", "gain": 0.5}, {"name": "ding", "word": "छोड़िए", "gain": 0.5}]},
+  {"id": "d1", "scene": "jheel", "say": "अब कश्मीर की आंचार झील चलिए। मछुआरे ऊपर जमी बर्फ़ काटकर नीचे से मछली पकड़ते हैं।", "gap": 0.5, "sfx": [{"name": "whoosh", "at": 0.02, "gain": 0.4, "dur": 0.9}, {"name": "pop", "word": "कश्मीर", "gain": 0.5}, {"name": "ding", "word": "आंचार", "gain": 0.35}, {"name": "whoosh", "word": "चलिए", "at": 0.2, "gain": 0.45, "dur": 0.8}, {"name": "tick", "word": "जमी", "gain": 0.6}, {"name": "hiss", "word": "काटकर", "at": -0.1, "gain": 0.5, "dur": 0.4}, {"name": "clank", "word": "काटकर", "at": 0.15, "gain": 0.5}, {"name": "bubble", "word": "नीचे", "at": 0, "gain": 0.5, "dur": 0.9}, {"name": "whoosh", "word": "नीचे", "at": -0.1, "gain": 0.4, "dur": 0.4}, {"name": "pop", "word": "मछली", "gain": 0.5}, {"name": "bubble", "word": "पकड़ते", "at": 0, "gain": 0.5, "dur": 0.7}]},
+  {"id": "e1", "scene": "ant", "say": "यानी बर्फ़ फैला हुआ पानी है। वह डूबती नहीं, झील की छत बनती है।", "gap": 0.16, "sfx": [{"name": "whoosh", "at": 0.02, "gain": 0.35, "dur": 0.5}, {"name": "pop", "word": "बर्फ़", "gain": 0.45}, {"name": "whoosh", "word": "फैला", "at": -0.05, "gain": 0.5, "dur": 0.4}, {"name": "clank", "word": "फैला", "gain": 0.35}, {"name": "whoosh", "word": "वह", "at": -0.3, "gain": 0.5, "dur": 0.5}, {"name": "thud", "word": "डूबती", "gain": 0.7}, {"name": "bubble", "word": "डूबती", "at": 0.05, "gain": 0.45, "dur": 0.8}, {"name": "hiss", "word": "झील", "at": 0, "gain": 0.35, "dur": 0.9}, {"name": "ding", "word": "छत", "gain": 0.5}]}
+ ]
+}
